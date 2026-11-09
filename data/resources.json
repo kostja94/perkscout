@@ -1604,5 +1604,27 @@
     ],
     "status": "verified",
     "checked_on": "2026-11-06"
+  },
+  {
+    "id": "outcrawl",
+    "name": "Outcrawl",
+    "categories": [
+      "web-search",
+      "web-scraping",
+      "url-fetch",
+      "browser-infrastructure"
+    ],
+    "offer": "recurring",
+    "allowance": "1,000 shared credits/month.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "Account and API key required; regional restrictions were not stated in the reviewed public material.",
+    "overage": "Not established in the reviewed public material; confirm billing controls before paid usage.",
+    "notes": "Cloud browser sessions and Scout use the Outcrawl balance. Credit costs by operation, free-tier concurrency and region availability were not established in the reviewed source.",
+    "sources": [
+      "https://github.com/outcrawlai/scout"
+    ],
+    "status": "verified",
+    "checked_on": "2026-11-09"
   }
 ]

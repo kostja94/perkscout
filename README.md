@@ -36,7 +36,7 @@ Free access and signup conditions are independent. Ongoing free access can still
 
 Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. Entries older than 90 days move to pending review when regenerated. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
 
-50 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+51 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
 
 ## Web Search
 
@@ -58,6 +58,7 @@ Verified means the core offer was reviewed in official material on the listed da
 | [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring free quota | Required | Not required | 2026-11-06 |
 | [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring free quota | Required | Unknown | 2026-11-06 |
 | [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring free quota | Required | Not required | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
 | [Parallel Developer API](#parallel) | $5/month per eligible organization, covering up to 5,000 Search or Extract requests. | Recurring free quota | Required | Required | 2026-11-06 |
 | [SerpApi](#serpapi) | 250 searches/month; 50 searches/hour. | Recurring free quota | Required | Not required | 2026-11-06 |
 | [Tavily](#tavily) | $0 plan: 1,000 credits/month; resets on the first day of the month. | Recurring free quota | Required | Not required | 2026-11-06 |
@@ -94,6 +95,7 @@ Verified means the core offer was reviewed in official material on the listed da
 | [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring free quota | Required | Not required | 2026-11-06 |
 | [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring free quota | Required | Unknown | 2026-11-06 |
 | [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring free quota | Required | Not required | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
 | [Tavily](#tavily) | $0 plan: 1,000 credits/month; resets on the first day of the month. | Recurring free quota | Required | Not required | 2026-11-06 |
 | [Browserbeam](#browserbeam) | 5,000 trial credits; no recurring refill or expiry established. | One-time trial | Required | Not required | 2026-11-06 |
 | [Hyperbrowser](#hyperbrowser) | 5,000 starter credits with a free account. | One-time trial | Required | Unknown | 2026-11-06 |
@@ -125,6 +127,7 @@ Verified means the core offer was reviewed in official material on the listed da
 | [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring free quota | Required | Not required | 2026-11-06 |
 | [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring free quota | Required | Unknown | 2026-11-06 |
 | [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring free quota | Required | Not required | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
 | [Parallel Developer API](#parallel) | $5/month per eligible organization, covering up to 5,000 Search or Extract requests. | Recurring free quota | Required | Required | 2026-11-06 |
 | [Andi Search API](#andi) | $5 developer starter credit; one API key and 10 requests/second. | One-time trial | Required | Unknown | 2026-11-06 |
 | [Browserbeam](#browserbeam) | 5,000 trial credits; no recurring refill or expiry established. | One-time trial | Required | Not required | 2026-11-06 |
@@ -147,6 +150,7 @@ Verified means the core offer was reviewed in official material on the listed da
 | [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring free quota | Required | Not required | 2026-11-06 |
 | [Kernel](#kernel) | $5 in browser usage credits/month; five concurrent browsers. | Recurring free quota | Required | Unknown | 2026-11-06 |
 | [Lightpanda Cloud](#lightpanda) | 10 browser hours/month; five concurrent sessions. | Recurring free quota | Required | Unknown | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
 | [Browser Use Cloud](#browser-use) | $1 signup credit per person; never expires. | One-time trial | Required | Unknown | 2026-11-06 |
 | [Browserbeam](#browserbeam) | 5,000 trial credits; no recurring refill or expiry established. | One-time trial | Required | Not required | 2026-11-06 |
 | [Hyperbrowser](#hyperbrowser) | 5,000 starter credits with a free account. | One-time trial | Required | Unknown | 2026-11-06 |
@@ -193,9 +197,9 @@ Verified means the core offer was reviewed in official material on the listed da
 These views link to the same canonical offers; they do not maintain separate quotas.
 
 - **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
-- **No credit card:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data SERP API](#brightdata), [SerpApi](#serpapi), [Serper](#serper), [Google Custom Search JSON API](#google-cse), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Scraper API](#brightdata-scraper)
+- **No credit card:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data SERP API](#brightdata), [SerpApi](#serpapi), [Serper](#serper), [Google Custom Search JSON API](#google-cse), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Scraper API](#brightdata-scraper), [Outcrawl](#outcrawl)
 - **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith)
-- **Recurring free quota:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data SERP API](#brightdata), [Brave Search API](#brave), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Bright Data MCP](#brightdata-mcp), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Unlocker](#brightdata-unlocker), [Bright Data Web Scraper API](#brightdata-scraper)
+- **Recurring free quota:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data SERP API](#brightdata), [Brave Search API](#brave), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Bright Data MCP](#brightdata-mcp), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Unlocker](#brightdata-unlocker), [Bright Data Web Scraper API](#brightdata-scraper), [Outcrawl](#outcrawl)
 - **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Serper](#serper), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Kimi API trial voucher](#kimi-trial)
 - **Application / promotion:** No reviewed entries yet.
 
@@ -650,6 +654,15 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: Paid plans meter successful records; configure spending limits.
 - Notes: Product-specific structured-data scraper tier. A record is not necessarily a page or request. Do not sum SERP, MCP, Unlocker and Scraper grants without verifying account pool sharing.
 - Official sources: [Source 1](https://brightdata.com/pricing/web-scraper)
+
+<a id="outcrawl"></a>
+
+### Outcrawl
+
+- Eligibility: Account and API key required; regional restrictions were not stated in the reviewed public material.
+- Overage: Not established in the reviewed public material; confirm billing controls before paid usage.
+- Notes: Cloud browser sessions and Scout use the Outcrawl balance. Credit costs by operation, free-tier concurrency and region availability were not established in the reviewed source.
+- Official sources: [Source 1](https://github.com/outcrawlai/scout)
 
 ## Pending review
 
