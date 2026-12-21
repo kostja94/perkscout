@@ -24,6 +24,9 @@ An English-language catalog of free APIs and developer offers from around the wo
 - [LLM](#llm)
 - [Multimodal](#multimodal)
 - [Embeddings](#embeddings)
+- [Subscription Perks](#subscription-perks)
+- [Cloud Credits](#cloud-credits)
+- [Developer Tools](#developer-tools)
 - [Browse by conditions](#browse-by-conditions)
 - [Pending review](#pending-review)
 - [No confirmed free offer](#no-confirmed-free-offer)
@@ -32,37 +35,37 @@ An English-language catalog of free APIs and developer offers from around the wo
 
 ## How to read this list
 
-Free access and signup conditions are independent. Ongoing free access can still require registration, have rate limits, or restrict eligible regions. Unknown means not confirmed, not unrestricted.
+Subscription perks require a paid plan. For bundled API credits, card requirements refer to the additional API account. Product credits are usable only as described in each offer. Free access and signup conditions are independent. Ongoing free access can still require registration, have rate limits, or restrict eligible regions. Unknown means not confirmed, not unrestricted.
 
-Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. Entries older than 90 days move to pending review when regenerated. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
+Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. When regenerated, entries move to pending review after 90 days or on a documented end date, whichever comes first. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
 
-51 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+68 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
 
 ## Web Search
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Browserbase Free Plan](#browserbase) | Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour. | Ongoing free access | Required | Unknown | 2026-11-06 |
 | [Keenable keyless access](#keenable-keyless) | Shared pool of 1,000 requests/hour per IP per endpoint; 10 RPS. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [Parallel Personal MCP](#parallel-mcp) | Free personal web search and fetch with variable limits; no fixed public quota. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [TinyFish TinySearch](#tinysearch) | Free: 30 requests/minute and 500 requests/hour. | Ongoing free access | Required | Not required | 2026-11-06 |
-| [Brave Search API](#brave) | $5/month on the Search plan, equivalent to 1,000 searches at $5/1K. | Recurring free quota | Required | Required | 2026-11-06 |
-| [Bright Data MCP](#brightdata-mcp) | 5,000 MCP requests/month. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Bright Data SERP API](#brightdata) | 5,000 SERP requests/records per month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Consensus API](#consensus) | 30 API/MCP calls/month on Free; shared allowance, resets on the first. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Exa](#exa) | $10/month plus a one-time $10 onboarding bonus. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Firecrawl](#firecrawl) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Gemini Flash free-tier grounding](#gemini-grounding-free) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Gemini Google Search grounding](#gemini-grounding) | Gemini 3+ paid tier: first 5,000 search requests/month shared across models; search fee only. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Google Custom Search JSON API](#google-cse) | 100 queries/day for existing customers only, until shutdown on 2027-01-01. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
-| [Parallel Developer API](#parallel) | $5/month per eligible organization, covering up to 5,000 Search or Extract requests. | Recurring free quota | Required | Required | 2026-11-06 |
-| [SerpApi](#serpapi) | 250 searches/month; 50 searches/hour. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Tavily](#tavily) | $0 plan: 1,000 credits/month; resets on the first day of the month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [You.com free MCP](#you) | 100 search queries/day via the free MCP profile. | Recurring free quota | Not required | Not required | 2026-11-06 |
+| [Brave Search API](#brave) | $5/month on the Search plan, equivalent to 1,000 searches at $5/1K. | Recurring allowance | Required | Required | 2026-11-06 |
+| [Bright Data MCP](#brightdata-mcp) | 5,000 MCP requests/month. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Bright Data SERP API](#brightdata) | 5,000 SERP requests/records per month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Consensus API](#consensus) | 30 API/MCP calls/month on Free; shared allowance, resets on the first. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Exa](#exa) | $10/month plus a one-time $10 onboarding bonus. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Firecrawl](#firecrawl) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Gemini Flash free-tier grounding](#gemini-grounding-free) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Gemini Google Search grounding](#gemini-grounding) | Gemini 3+ paid tier: first 5,000 search requests/month shared across models; search fee only. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Google Custom Search JSON API](#google-cse) | 100 queries/day for existing customers only, until shutdown on 2027-01-01. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring allowance | Required | Not required | 2026-11-09 |
+| [Parallel Developer API](#parallel) | $5/month per eligible organization, covering up to 5,000 Search or Extract requests. | Recurring allowance | Required | Required | 2026-11-06 |
+| [SerpApi](#serpapi) | 250 searches/month; 50 searches/hour. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Tavily](#tavily) | $0 plan: 1,000 credits/month; resets on the first day of the month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [You.com free MCP](#you) | 100 search queries/day via the free MCP profile. | Recurring allowance | Not required | Not required | 2026-11-06 |
 | [Andi Search API](#andi) | $5 developer starter credit; one API key and 10 requests/second. | One-time trial | Required | Unknown | 2026-11-06 |
 | [Ceramic Search](#ceramic) | 1,000 free queries at signup; no recurring reset promised. | One-time trial | Required | Not required | 2026-11-06 |
 | [Jina Search Foundation (free key)](#jina-key) | New keys include 10M free tokens shared across products; expiry not confirmed. | One-time trial | Unknown | Unknown | 2026-11-06 |
@@ -74,29 +77,29 @@ Verified means the core offer was reviewed in official material on the listed da
 
 ## Web Scraping
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Browserbase Free Plan](#browserbase) | Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour. | Ongoing free access | Required | Unknown | 2026-11-06 |
 | [Jina Reader (no key)](#jina-reader) | 20 requests/minute without an API key. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [Keenable keyless access](#keenable-keyless) | Shared pool of 1,000 requests/hour per IP per endpoint; 10 RPS. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [Parallel Personal MCP](#parallel-mcp) | Free personal web search and fetch with variable limits; no fixed public quota. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [TinyFish TinyFetch](#tinyfetch) | Free: 150 URLs/minute and 1,000 URLs/day. | Ongoing free access | Required | Not required | 2026-11-06 |
-| [Algolia Free Plan](#algolia) | 10,000 search requests/month; 50,000 records and 5,000 crawls/month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Apify](#apify) | $5 in platform usage each month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Bright Data Browser API](#brightdata-browser) | Free tier lists 1 GB/month (also labeled 5K credits/month). | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Bright Data MCP](#brightdata-mcp) | 5,000 MCP requests/month. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Bright Data Web Scraper API](#brightdata-scraper) | 5,000 records/month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Bright Data Web Unlocker](#brightdata-unlocker) | 5,000 requests/month. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Browse AI](#browse-ai) | 50 credits/month; up to 50 pages or 500 rows. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Browserless](#browserless) | 1,000 units/month; two concurrent browsers, two-minute maximum sessions. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Exa](#exa) | $10/month plus a one-time $10 onboarding bonus. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Firecrawl](#firecrawl) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
-| [Tavily](#tavily) | $0 plan: 1,000 credits/month; resets on the first day of the month. | Recurring free quota | Required | Not required | 2026-11-06 |
+| [Algolia Free Plan](#algolia) | 10,000 search requests/month; 50,000 records and 5,000 crawls/month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Apify](#apify) | $5 in platform usage each month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Bright Data Browser API](#brightdata-browser) | Free tier lists 1 GB/month (also labeled 5K credits/month). | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Bright Data MCP](#brightdata-mcp) | 5,000 MCP requests/month. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Bright Data Web Scraper API](#brightdata-scraper) | 5,000 records/month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Bright Data Web Unlocker](#brightdata-unlocker) | 5,000 requests/month. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Browse AI](#browse-ai) | 50 credits/month; up to 50 pages or 500 rows. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Browserless](#browserless) | 1,000 units/month; two concurrent browsers, two-minute maximum sessions. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Exa](#exa) | $10/month plus a one-time $10 onboarding bonus. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Firecrawl](#firecrawl) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring allowance | Required | Not required | 2026-11-09 |
+| [Tavily](#tavily) | $0 plan: 1,000 credits/month; resets on the first day of the month. | Recurring allowance | Required | Not required | 2026-11-06 |
 | [Browserbeam](#browserbeam) | 5,000 trial credits; no recurring refill or expiry established. | One-time trial | Required | Not required | 2026-11-06 |
 | [Hyperbrowser](#hyperbrowser) | 5,000 starter credits with a free account. | One-time trial | Required | Unknown | 2026-11-06 |
 | [Jina Search Foundation (free key)](#jina-key) | New keys include 10M free tokens shared across products; expiry not confirmed. | One-time trial | Unknown | Unknown | 2026-11-06 |
@@ -108,27 +111,27 @@ Verified means the core offer was reviewed in official material on the listed da
 
 ## URL Fetch
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Browserbase Free Plan](#browserbase) | Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour. | Ongoing free access | Required | Unknown | 2026-11-06 |
 | [Jina Reader (no key)](#jina-reader) | 20 requests/minute without an API key. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [Keenable keyless access](#keenable-keyless) | Shared pool of 1,000 requests/hour per IP per endpoint; 10 RPS. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [Parallel Personal MCP](#parallel-mcp) | Free personal web search and fetch with variable limits; no fixed public quota. | Ongoing free access | Not required | Not required | 2026-11-06 |
 | [TinyFish TinyFetch](#tinyfetch) | Free: 150 URLs/minute and 1,000 URLs/day. | Ongoing free access | Required | Not required | 2026-11-06 |
-| [Bright Data Browser API](#brightdata-browser) | Free tier lists 1 GB/month (also labeled 5K credits/month). | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Bright Data MCP](#brightdata-mcp) | 5,000 MCP requests/month. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Bright Data Web Scraper API](#brightdata-scraper) | 5,000 records/month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Bright Data Web Unlocker](#brightdata-unlocker) | 5,000 requests/month. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Browse AI](#browse-ai) | 50 credits/month; up to 50 pages or 500 rows. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Browserless](#browserless) | 1,000 units/month; two concurrent browsers, two-minute maximum sessions. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Exa](#exa) | $10/month plus a one-time $10 onboarding bonus. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Firecrawl](#firecrawl) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
-| [Parallel Developer API](#parallel) | $5/month per eligible organization, covering up to 5,000 Search or Extract requests. | Recurring free quota | Required | Required | 2026-11-06 |
+| [Bright Data Browser API](#brightdata-browser) | Free tier lists 1 GB/month (also labeled 5K credits/month). | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Bright Data MCP](#brightdata-mcp) | 5,000 MCP requests/month. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Bright Data Web Scraper API](#brightdata-scraper) | 5,000 records/month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Bright Data Web Unlocker](#brightdata-unlocker) | 5,000 requests/month. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Browse AI](#browse-ai) | 50 credits/month; up to 50 pages or 500 rows. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Browserless](#browserless) | 1,000 units/month; two concurrent browsers, two-minute maximum sessions. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Exa](#exa) | $10/month plus a one-time $10 onboarding bonus. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Firecrawl](#firecrawl) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Keenable Search API](#keenable) | 100,000 requests/month per organization; search and fetch each consume one credit. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Linkup](#linkup) | Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches). | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Nimble](#nimble) | 5,000 free requests/month; the free tier advertises access to all APIs. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring allowance | Required | Not required | 2026-11-09 |
+| [Parallel Developer API](#parallel) | $5/month per eligible organization, covering up to 5,000 Search or Extract requests. | Recurring allowance | Required | Required | 2026-11-06 |
 | [Andi Search API](#andi) | $5 developer starter credit; one API key and 10 requests/second. | One-time trial | Required | Unknown | 2026-11-06 |
 | [Browserbeam](#browserbeam) | 5,000 trial credits; no recurring refill or expiry established. | One-time trial | Required | Not required | 2026-11-06 |
 | [Hyperbrowser](#hyperbrowser) | 5,000 starter credits with a free account. | One-time trial | Required | Unknown | 2026-11-06 |
@@ -141,16 +144,16 @@ Verified means the core offer was reviewed in official material on the listed da
 
 ## Browser Infrastructure
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Browserbase Free Plan](#browserbase) | Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour. | Ongoing free access | Required | Unknown | 2026-11-06 |
-| [Apify](#apify) | $5 in platform usage each month. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Bright Data Browser API](#brightdata-browser) | Free tier lists 1 GB/month (also labeled 5K credits/month). | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Browserless](#browserless) | 1,000 units/month; two concurrent browsers, two-minute maximum sessions. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Kernel](#kernel) | $5 in browser usage credits/month; five concurrent browsers. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Lightpanda Cloud](#lightpanda) | 10 browser hours/month; five concurrent sessions. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring free quota | Required | Not required | 2026-11-09 |
+| [Apify](#apify) | $5 in platform usage each month. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Bright Data Browser API](#brightdata-browser) | Free tier lists 1 GB/month (also labeled 5K credits/month). | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Browserless](#browserless) | 1,000 units/month; two concurrent browsers, two-minute maximum sessions. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Cloudflare Browser Run](#cloudflare-browser-run) | Workers Free: 10 browser minutes/day and three concurrent browsers. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Kernel](#kernel) | $5 in browser usage credits/month; five concurrent browsers. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Lightpanda Cloud](#lightpanda) | 10 browser hours/month; five concurrent sessions. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Outcrawl](#outcrawl) | 1,000 shared credits/month. | Recurring allowance | Required | Not required | 2026-11-09 |
 | [Browser Use Cloud](#browser-use) | $1 signup credit per person; never expires. | One-time trial | Required | Unknown | 2026-11-06 |
 | [Browserbeam](#browserbeam) | 5,000 trial credits; no recurring refill or expiry established. | One-time trial | Required | Not required | 2026-11-06 |
 | [Hyperbrowser](#hyperbrowser) | 5,000 starter credits with a free account. | One-time trial | Required | Unknown | 2026-11-06 |
@@ -158,50 +161,102 @@ Verified means the core offer was reviewed in official material on the listed da
 
 ## Site Search
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
-| [Algolia Free Plan](#algolia) | 10,000 search requests/month; 50,000 records and 5,000 crawls/month. | Recurring free quota | Required | Not required | 2026-11-06 |
+| [Algolia Free Plan](#algolia) | 10,000 search requests/month; 50,000 records and 5,000 crawls/month. | Recurring allowance | Required | Not required | 2026-11-06 |
 | [Meilisearch Cloud](#meilisearch) | 14-day cloud trial; no card required. | One-time trial | Required | Not required | 2026-11-06 |
 
 ## Web Data
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [BuiltWith Free API](#builtwith) | Free technology-group summary lookups, limited to one request/second. | Ongoing free access | Required | Unknown | 2026-11-06 |
 
 ## LLM
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
+| [Kimi API first top-up voucher](#kimi-trial) | CNY 15 after first top-up, valid for three months from issue. | Application / promotion | Required | Unknown | 2026-12-21 |
 | [Google Gemini API](#gemini) | Free input/output for selected models, subject to model-specific quotas. | Ongoing free access | Required | Not required | 2026-11-06 |
 | [OpenRouter free models](#openrouter) | Selected models with a listed :free variant; limits and availability vary. | Ongoing free access | Required | Unknown | 2026-11-06 |
 | [Zhipu GLM-4.7-Flash](#glm-flash) | Official announcement offers free API calls; account limits apply. | Ongoing free access | Required | Unknown | 2026-11-06 |
-| [Gemini Flash free-tier grounding](#gemini-grounding-free) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Recurring free quota | Required | Not required | 2026-11-06 |
-| [Gemini Google Search grounding](#gemini-grounding) | Gemini 3+ paid tier: first 5,000 search requests/month shared across models; search fee only. | Recurring free quota | Required | Unknown | 2026-11-06 |
-| [Kimi API trial voucher](#kimi-trial) | CNY 15 signup voucher, valid three months. | One-time trial | Required | Unknown | 2026-11-06 |
+| [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) | Paid Standard and Premium seats contribute USD 20 and 100 respectively per month, pooled up to USD 500. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) | Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) | Paid Max includes USD 100 and Ultra includes USD 200 per month. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Claude Team API credits](#claude-team-api) (paid subscription required) | Paid Team seats contribute USD 20 per Standard or USD 100 per Premium seat monthly, pooled up to USD 500. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Gemini Flash free-tier grounding](#gemini-grounding-free) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Recurring allowance | Required | Not required | 2026-11-06 |
+| [Gemini Google Search grounding](#gemini-grounding) | Gemini 3+ paid tier: first 5,000 search requests/month shared across models; search fee only. | Recurring allowance | Required | Unknown | 2026-11-06 |
+| [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) | Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) | Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) | Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) | One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits. | One-time trial | Required | Not required | 2026-12-21 |
 
 ## Multimodal
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Google Gemini API](#gemini) | Free input/output for selected models, subject to model-specific quotas. | Ongoing free access | Required | Not required | 2026-11-06 |
+| [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) | Paid Standard and Premium seats contribute USD 20 and 100 respectively per month, pooled up to USD 500. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) | Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) | Paid Max includes USD 100 and Ultra includes USD 200 per month. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Claude Team API credits](#claude-team-api) (paid subscription required) | Paid Team seats contribute USD 20 per Standard or USD 100 per Premium seat monthly, pooled up to USD 500. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) | Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) | Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) | Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant. | Recurring allowance | Required | Unknown | 2026-12-21 |
 
 ## Embeddings
 
-| Offer | Free allowance | Offer type | Registration | Credit card | Reviewed |
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Jina Search Foundation (free key)](#jina-key) | New keys include 10M free tokens shared across products; expiry not confirmed. | One-time trial | Unknown | Unknown | 2026-11-06 |
+
+## Subscription Perks
+
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
+|---|---|---|---|---|---|
+| [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) | One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant. | Application / promotion | Required | Unknown | 2026-12-21 |
+| [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) | USD 25 in extra product usage per qualifying referral, up to 20 referrals per calendar month. Credits expire after one year. | Application / promotion | Required | Unknown | 2026-12-21 |
+| [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) | Paid Standard and Premium seats contribute USD 20 and 100 respectively per month, pooled up to USD 500. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) | Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) | Paid Max includes USD 100 and Ultra includes USD 200 per month. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Claude Team API credits](#claude-team-api) (paid subscription required) | Paid Team seats contribute USD 20 per Standard or USD 100 per Premium seat monthly, pooled up to USD 500. | Recurring allowance | Required | Not required | 2026-12-21 |
+| [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) | Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) | Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) | Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) | Weekly Grok Bot usage with paid Grok Build Pro, Pro+, Ultra or eligible Teams seats. Amount varies by plan. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) | Paid Power includes 500 million Muse tokens per week and 10 phone calls per day. Paid Max includes 3 billion per week and 20 calls per day. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) | One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits. | One-time trial | Required | Not required | 2026-12-21 |
+
+## Cloud Credits
+
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
+|---|---|---|---|---|---|
+| [Google Cloud welcome credit](#google-cloud-welcome) | USD 300 for 90 days, once per eligible new customer. | One-time trial | Required | Unknown | 2026-12-21 |
+
+## Developer Tools
+
+| Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
+|---|---|---|---|---|---|
+| [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) | One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant. | Application / promotion | Required | Unknown | 2026-12-21 |
+| [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) | USD 25 in extra product usage per qualifying referral, up to 20 referrals per calendar month. Credits expire after one year. | Application / promotion | Required | Unknown | 2026-12-21 |
+| [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) | Weekly Grok Bot usage with paid Grok Build Pro, Pro+, Ultra or eligible Teams seats. Amount varies by plan. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Lovable workspace grants](#lovable-workspace-grants) | 20 Cloud credits, 4 AI credits and 1 connector credit per workspace each month. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Manus daily credits](#manus-daily) | 300 daily refresh credits. Free accounts can spend at most 1,500 daily refresh credits per month. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) | Paid Power includes 500 million Muse tokens per week and 10 phone calls per day. Paid Max includes 3 billion per week and 20 calls per day. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Meta Muse free weekly usage](#meta-muse-free) | Weekly free usage in Muse. No fixed public token count confirmed. | Recurring allowance | Required | Unknown | 2026-12-21 |
+| [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) | One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits. | One-time trial | Required | Not required | 2026-12-21 |
+| [Manus signup credits](#manus-signup) | 1,000 credits on registration. | One-time trial | Required | Unknown | 2026-12-21 |
 
 ## Browse by conditions
 
 These views link to the same canonical offers; they do not maintain separate quotas.
 
 - **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
-- **No credit card:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data SERP API](#brightdata), [SerpApi](#serpapi), [Serper](#serper), [Google Custom Search JSON API](#google-cse), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Scraper API](#brightdata-scraper), [Outcrawl](#outcrawl)
+- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data SERP API](#brightdata), [SerpApi](#serpapi), [Serper](#serper), [Google Custom Search JSON API](#google-cse), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Scraper API](#brightdata-scraper), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl)
 - **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith)
-- **Recurring free quota:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data SERP API](#brightdata), [Brave Search API](#brave), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Bright Data MCP](#brightdata-mcp), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Unlocker](#brightdata-unlocker), [Bright Data Web Scraper API](#brightdata-scraper), [Outcrawl](#outcrawl)
-- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Serper](#serper), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Kimi API trial voucher](#kimi-trial)
-- **Application / promotion:** No reviewed entries yet.
+- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data SERP API](#brightdata), [Brave Search API](#brave), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Bright Data MCP](#brightdata-mcp), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Unlocker](#brightdata-unlocker), [Bright Data Web Scraper API](#brightdata-scraper), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl)
+- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Serper](#serper), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
+- **Application / promotion:** [Kimi API first top-up voucher](#kimi-trial), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 
 ## Offer details
 
@@ -209,6 +264,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Tavily
 
+- Reported allowance: $0 plan: 1,000 credits/month; resets on the first day of the month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Free-plan requests stop until reset or upgrade.
 - Notes: Search, extract and crawl share credits; request costs vary by operation.
@@ -218,6 +277,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Exa
 
+- Reported allowance: $10/month plus a one-time $10 onboarding bonus.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: Search and content retrieval; do not convert dollar credits to a universal request count.
@@ -227,6 +290,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Firecrawl
 
+- Reported allowance: 1,000 credits/month: up to 500 searches or 1,000 scraped pages.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: Free plan lists two concurrent requests; operations share the same balance.
@@ -236,6 +303,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Jina Reader (no key)
 
+- Reported allowance: 20 requests/minute without an API key.
+- Reported offer type: Ongoing free access
+- Registration: Not required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Rate limits apply; anonymous access has no payment method attached.
 - Notes: Hosted URL-to-text API. Rate-limited, not unlimited. Key-based products have separate balances.
@@ -245,6 +316,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Jina Search Foundation (free key)
 
+- Reported allowance: New keys include 10M free tokens shared across products; expiry not confirmed.
+- Reported offer type: One-time trial
+- Registration: Unknown; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: Reader: 500 RPM; search: 100 RPM; embeddings: 100 RPM and 100K TPM. These are rate ceilings, not recurring token grants. Includes reranking; image embeddings depend on the chosen model.
@@ -254,15 +329,36 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Google Gemini API
 
+- Reported allowance: Free input/output for selected models, subject to model-specific quotas.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Free-tier quotas apply; enabling billing changes applicable rates.
 - Notes: Google account/project required. Supported regions, age restrictions and model availability apply. Free-tier content may be used to improve products. Multimodal input support does not mean every image/audio/video generation API is free.
 - Official sources: [Source 1](https://ai.google.dev/gemini-api/docs/pricing), [Source 2](https://ai.google.dev/gemini-api/docs/billing)
 
+<a id="google-ai-pro-cloud-credit"></a>
+
+### Google AI Pro monthly developer credits
+
+- Reported allowance: Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Link an active Google AI Pro subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method.
+- Overage: Gemini API Prepay requires a positive prepaid balance. Eligible credits are used first. Further usage can consume prepaid funds or incur postpaid charges.
+- Notes: Monthly grants follow the first activation date. In Antigravity, a Gemini API key can fund local Gemini chats on desktop v2.38.0+ or CLI sessions using the Gemini provider. It does not refill plan quotas.
+- Official sources: [Source 1](https://developers.google.com/profile/help/benefits?hl=en), [Source 2](https://support.google.com/googleone/answer/14534406?hl=en), [Source 3](https://developers.google.com/profile/help/faq?hl=en), [Source 4](https://antigravity.google/docs/models/?app=antigravity), [Source 5](https://me.developers.google.com/benefits), [Source 6](https://antigravity.google/docs/gemini-api/)
+
 <a id="openrouter"></a>
 
 ### OpenRouter free models
 
+- Reported allowance: Selected models with a listed :free variant; limits and availability vary.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: Only models with a free catalog entry qualify. Paid fallbacks can incur charges; use only free fallbacks or openrouter/free.
@@ -272,6 +368,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Zhipu GLM-4.7-Flash
 
+- Reported allowance: Official announcement offers free API calls; account limits apply.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: China-based BigModel platform. Text input/output; phone and identity requirements need confirmation. GLM-4.5-Flash has been superseded.
@@ -281,6 +381,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Nimble
 
+- Reported allowance: 5,000 free requests/month; the free tier advertises access to all APIs.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: Search, Extract, Crawl and Map are available. Do not assume the monthly balance is independently repeated for every endpoint.
@@ -290,6 +394,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### You.com free MCP
 
+- Reported allowance: 100 search queries/day via the free MCP profile.
+- Reported offer type: Recurring allowance
+- Registration: Not required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Free MCP profile; no signup required.
 - Overage: The free profile has a daily limit; paid authenticated API usage is separate.
 - Notes: No account or API key. Use https://api.you.com/mcp?profile=free for you-search and you-discover. This is distinct from authenticated REST API trial credits.
@@ -299,6 +407,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Parallel Developer API
 
+- Reported allowance: $5/month per eligible organization, covering up to 5,000 Search or Extract requests.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Required.
+- Last verified: 2026-11-06.
 - Eligibility: Eligible organization with a card on file; one monthly grant per organization.
 - Overage: Usage above $5 is billed at standard rates. Configure spend limits and auto-reload deliberately.
 - Notes: Shared across APIs, not 5,000 calls plus another $5. Unused monthly credit expires; one payment card activates one organization. Marketplace and postpaid organizations are excluded. Signup bonuses are separate.
@@ -308,6 +420,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Linkup
 
+- Reported allowance: Eligible accounts topped back up to $20/month (about 4,000 raw standard/fast searches).
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Sign up with a professional email; monthly refills apply to eligible accounts.
 - Overage: API endpoints deduct from account credits; paid top-ups are separate. Verify spend limits.
 - Notes: Working/professional email required for the automatic signup grant. This is a balance refill to $20, not a cumulative $20 monthly bonus. Search, Fetch and Research share funds; deep search and generated answers cost more.
@@ -317,6 +433,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Bright Data SERP API
 
+- Reported allowance: 5,000 SERP requests/records per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: Product-specific SERP free tier, not a universal monthly grant for every Bright Data API. Pay-as-you-go pricing and spend limits are separate.
@@ -326,6 +446,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Brave Search API
 
+- Reported allowance: $5/month on the Search plan, equivalent to 1,000 searches at $5/1K.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Required.
+- Last verified: 2026-11-06.
 - Eligibility: Register with a credit card; a refundable $0/$1 verification hold may apply. Attribute Brave Search API in the project website/about page.
 - Overage: To stay within the free grant, set prepaid amount to $0 and review usage limits. Additional funded usage is paid.
 - Notes: A standalone free plan is no longer offered. Free monthly credits still exist; the provider asks for project attribution. Do not combine credits across separate plans into one Search allowance.
@@ -335,6 +459,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### SerpApi
 
+- Reported allowance: 250 searches/month; 50 searches/hour.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Create an account and API key; the official 2026 hackathon guide confirms no card is needed.
 - Overage: The pricing FAQ offers manual or automatic early renewal; check account renewal settings.
 - Notes: Successful searches count; cached, failed and errored searches do not. Result count does not change the search unit.
@@ -344,6 +472,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Serper
 
+- Reported allowance: 2,500 starter queries; no recurring reset is promised publicly.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
 - Overage: New queries stop when credits reach zero; only successful responses consume credits.
 - Notes: Budget this as a one-time starter allowance. The public page does not explicitly state renewal or free-credit expiry; do not confuse paid-pack validity with trial expiry.
@@ -353,6 +485,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Google Custom Search JSON API
 
+- Reported allowance: 100 queries/day for existing customers only, until shutdown on 2027-01-01.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
 - Eligibility: Existing Custom Search JSON API customers only; requires a configured engine and API key.
 - Overage: Additional requests require enabling billing: $5/1K, up to 10K/day.
 - Notes: Closed to new customers. This is a legacy Programmable Search API, not Gemini grounding.
@@ -362,6 +498,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Parallel Personal MCP
 
+- Reported allowance: Free personal web search and fetch with variable limits; no fixed public quota.
+- Reported offer type: Ongoing free access
+- Registration: Not required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Personal use through the free hosted MCP server.
 - Overage: Variable personal-use limits apply; paid API access is separate.
 - Notes: Personal MCP access is distinct from Developer API billing and its card-backed monthly credit.
@@ -371,6 +511,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Keenable Search API
 
+- Reported allowance: 100,000 requests/month per organization; search and fetch each consume one credit.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Create an organization and API key; no card needed for the free allowance.
 - Overage: Returns 402 without credits. Optional auto top-up can charge immediately when enabled below its threshold; leave it off for a free-only budget.
 - Notes: Resets on the organization creation day (last day in shorter months). 10 RPS per organization. Paid usage after the allowance is $4/1K; not a guaranteed performance or uptime claim. Credit prices can be organization-specific; read the returned usage rather than assuming every operation always costs one credit.
@@ -380,6 +524,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Keenable keyless access
 
+- Reported allowance: Shared pool of 1,000 requests/hour per IP per endpoint; 10 RPS.
+- Reported offer type: Ongoing free access
+- Registration: Not required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: No API key or account; capacity shared by callers on the same public IP.
 - Overage: Hourly limits apply; 429 responses include retry guidance.
 - Notes: Anonymous access is separate from the account monthly grant and from paid x402 calls. Shared hosting shares the IP pool. HTTP, MCP and CLI can be tried without an account.
@@ -389,6 +537,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Search1API
 
+- Reported allowance: 100 signup credits, no expiry; no monthly replenishment.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Check provider signup and regional terms.
 - Overage: Returns 402 when balance cannot cover a request. Auto top-up is optional and off by default.
 - Notes: Basic search, news or crawl costs one credit; agentic search five; deep crawl twenty. Additional page extraction changes the cost.
@@ -398,6 +550,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Gemini Google Search grounding
 
+- Reported allowance: Gemini 3+ paid tier: first 5,000 search requests/month shared across models; search fee only.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Eligible Gemini paid-tier project and supported model; billing required.
 - Overage: Above the search grant, search fees plus model token fees apply.
 - Notes: This is not a zero-cost LLM pipeline: model tokens are billed. Search queries beyond the grant cost $14/1K. Free-tier availability varies by model; do not apply a legacy model allowance to every Gemini model. Default daily cap: 1,500 search queries/project; one prompt can trigger multiple billed queries.
@@ -407,6 +563,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Gemini Flash free-tier grounding
 
+- Reported allowance: Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Eligible free-tier project, supported Flash/Flash-Lite model and region. Not available for Pro on the free tier; verify current model availability.
 - Overage: Free-tier limits apply; switching to a paid project changes model and grounding billing. Do not assume 500/day applies to every model.
 - Notes: The official tool-pricing table lists a free-tier allowance for Flash/Flash-Lite; Gemini 3+ paid-tier grounding follows a different policy. Model inference has its own free-tier rate limits and data-use terms.
@@ -416,6 +576,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Ceramic Search
 
+- Reported allowance: 1,000 free queries at signup; no recurring reset promised.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Create an account and generate an API key. Regional or identity restrictions not confirmed.
 - Overage: Further pay-as-you-go usage is priced at $0.25/1K queries. Exhaustion behavior and automatic payment settings are not confirmed.
 - Notes: Official quickstart calls the signup grant 1,000 credits; pricing calls it 1,000 queries. Treat it as a one-time starter allowance. Free-credit expiry is not stated; Pro monthly resets do not establish a recurring free grant. Pay-as-you-go plan lists 20 QPS per organization.
@@ -425,6 +589,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Bright Data MCP
 
+- Reported allowance: 5,000 MCP requests/month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: MCP route; do not add this to a SERP API quota without confirming account pool sharing.
@@ -434,6 +602,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### TinyFish TinySearch
 
+- Reported allowance: Free: 30 requests/minute and 500 requests/hour.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Free endpoint limits apply; Wallet-funded products are metered separately.
 - Notes: TinySearch remains free at any Wallet balance. TinyAgent, TinyBrowser and monitoring are separate paid products.
@@ -443,6 +615,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### TinyFish TinyFetch
 
+- Reported allowance: Free: 150 URLs/minute and 1,000 URLs/day.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Free URL limits apply; other TinyFish products can consume paid Wallet funds.
 - Notes: Renders JavaScript pages and returns Markdown, HTML or JSON. No funded Wallet is required for TinyFetch.
@@ -452,6 +628,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browserbase Free Plan
 
+- Reported allowance: Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Free-plan exhaustion behavior and optional paid settings need confirmation.
 - Notes: Browser time resets monthly. The reviewed pricing page does not explicitly establish Search/Fetch replenishment cadence. Three concurrent browsers and 15-minute sessions; Fetch does not execute JavaScript and has a 5 MB limit.
@@ -461,6 +641,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browserbeam
 
+- Reported allowance: 5,000 trial credits; no recurring refill or expiry established.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Runtime, proxy traffic, AI selectors and CAPTCHA operations consume credits at different rates. Not equivalent to 5,000 page fetches.
@@ -470,6 +654,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Apify
 
+- Reported allowance: $5 in platform usage each month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Actor fees, compute, storage and proxies can all consume the balance. An open-source Actor is not necessarily free to run on the hosted platform.
@@ -479,6 +667,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### ScrapingBee
 
+- Reported allowance: 1,000 free API credits to try the service.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Rendering, premium proxies, extraction and dedicated APIs can have different credit multipliers. No recurring trial reset is promised.
@@ -488,6 +680,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### ScraperAPI
 
+- Reported allowance: 5,000 API credits during a 7-day trial.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Credits are not a universal count of successful URLs; request features can change cost. No recurring free API balance established on this page.
@@ -497,6 +693,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browserless
 
+- Reported allowance: 1,000 units/month; two concurrent browsers, two-minute maximum sessions.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Units meter runtime and optional services; proxy use consumes extra units. Not 1,000 guaranteed pages.
@@ -506,6 +706,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browser Use Cloud
 
+- Reported allowance: $1 signup credit per person; never expires.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Cloud browsers, model inference and network traffic are metered. The MIT local harness is a separate self-hosted option, not unlimited hosted API access.
@@ -515,6 +719,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Hyperbrowser
 
+- Reported allowance: 5,000 starter credits with a free account.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Vendor equates this to 50 browser hours or 5,000 fetched pages at base rates; one shared balance, not both. No monthly refill stated.
@@ -524,6 +732,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Kernel
 
+- Reported allowance: $5 in browser usage credits/month; five concurrent browsers.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: The free plan is $0/month plus usage costs beyond included credit. Paid hobbyist allowances are not free-plan grants.
@@ -533,6 +745,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Zyte API
 
+- Reported allowance: $5 credit for a 30-day trial.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Success-based prices depend on the target and whether browser rendering is needed; no fixed request total.
@@ -542,6 +758,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Oxylabs Web API
 
+- Reported allowance: $5 welcome credit toward products.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Search, Scrape, proxies and Agent Browser share a product portfolio. Confirm welcome-credit expiry and product eligibility; not a monthly grant.
@@ -551,6 +771,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browse AI
 
+- Reported allowance: 50 credits/month; up to 50 pages or 500 rows.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: REST endpoints and integrations are included. Page/row accounting can reduce the number of tasks; two websites and three users on Free.
@@ -560,6 +784,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Lightpanda Cloud
 
+- Reported allowance: 10 browser hours/month; five concurrent sessions.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Explorer cloud plan; bring your own proxy. The open-source browser is a separate deployment route.
@@ -569,6 +797,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Cloudflare Browser Run
 
+- Reported allowance: Workers Free: 10 browser minutes/day and three concurrent browsers.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Free plan limits apply; paid Workers browser overages have separate rates.
 - Notes: Browser hours are shared by Quick Actions and browser sessions. Paid Workers includes a different allowance; model-driven extraction may involve other charges. This is distinct from Cloudflare Web Search API.
@@ -578,6 +810,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Andi Search API
 
+- Reported allowance: $5 developer starter credit; one API key and 10 requests/second.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: The consumer search site is free separately. API credits are prepaid; auto top-up is available. No recurring developer starter grant established.
@@ -587,6 +823,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Algolia Free Plan
 
+- Reported allowance: 10,000 search requests/month; 50,000 records and 5,000 crawls/month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Application/site search over your indexed data, not an unrestricted public-web search engine. Grow plans have separate included usage and overage billing.
@@ -596,6 +836,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Meilisearch Cloud
 
+- Reported allowance: 14-day cloud trial; no card required.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Managed indexing/search over your own data. Self-hosted software and hosted cloud billing are separate.
@@ -605,6 +849,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### BuiltWith Free API
 
+- Reported allowance: Free technology-group summary lookups, limited to one request/second.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Returns group/category counts and update dates, not the full paid technology profile or lead-list API. Requires an API key; no universal unlimited-use claim.
@@ -612,17 +860,25 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 <a id="kimi-trial"></a>
 
-### Kimi API trial voucher
+### Kimi API first top-up voucher
 
-- Eligibility: New users registering with a mainland China mobile number.
-- Overage: Top-up balance is used after voucher exhaustion; requests return 403 if no balance remains.
-- Notes: Voucher is consumed before top-up balance. Do not count it as a guaranteed free Search API request quota.
+- Reported allowance: CNY 15 after first top-up, valid for three months from issue.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: China platform only. Complete individual or enterprise verification and make a first top-up before claiming the voucher.
+- Overage: Eligible usage draws on the voucher first, then the cash balance. Insufficient balance returns HTTP 429.
+- Notes: Registration alone does not qualify. Check the console for eligible models. Search fees may be separate.
 - Official sources: [Source 1](https://www.kimi.com/en/help/kimi-api/api-free-trial)
 
 <a id="consensus"></a>
 
 ### Consensus API
 
+- Reported allowance: 30 API/MCP calls/month on Free; shared allowance, resets on the first.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Free plan is capped at 30 calls with no additional paid usage; paid plans have different caps.
 - Notes: Academic paper search. API and MCP share the same plan balance; request complexity and paper count can affect consumption.
@@ -632,6 +888,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Bright Data Browser API
 
+- Reported allowance: Free tier lists 1 GB/month (also labeled 5K credits/month).
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Account/API activation required; confirm product-specific account eligibility.
 - Overage: Check billing and spend limits; paid usage is a separate choice.
 - Notes: Bandwidth is the relevant browser unit; do not convert 5K credits into 5K browser sessions. Confirm whether product grants share an account pool.
@@ -641,6 +901,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Bright Data Web Unlocker
 
+- Reported allowance: 5,000 requests/month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-11-06.
 - Eligibility: Account/API activation required; confirm product-specific account eligibility.
 - Overage: Check billing and spend limits; paid usage is a separate choice.
 - Notes: Product-specific monthly free tier. Do not sum quotas across Bright Data products without confirming account pool sharing.
@@ -650,15 +914,231 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Bright Data Web Scraper API
 
+- Reported allowance: 5,000 records/month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-06.
 - Eligibility: Register and activate the product; confirm eligible scrapers and account pool rules.
 - Overage: Paid plans meter successful records; configure spending limits.
 - Notes: Product-specific structured-data scraper tier. A record is not necessarily a page or request. Do not sum SERP, MCP, Unlocker and Scraper grants without verifying account pool sharing.
 - Official sources: [Source 1](https://brightdata.com/pricing/web-scraper)
 
+<a id="google-ai-ultra-5x"></a>
+
+### Google AI Ultra 5x developer credits
+
+- Reported allowance: Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Link an active Google AI Ultra 5x subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method.
+- Overage: Gemini API Prepay requires a positive prepaid balance. Eligible credits are used first. Further usage can consume prepaid funds or incur postpaid charges.
+- Notes: Monthly grants follow the first activation date. In Antigravity, a Gemini API key can fund local Gemini chats on desktop v2.38.0+ or CLI sessions using the Gemini provider. It does not refill plan quotas.
+- Official sources: [Source 1](https://developers.google.com/profile/help/benefits?hl=en), [Source 2](https://support.google.com/googleone/answer/14534406?hl=en), [Source 3](https://developers.google.com/profile/help/faq?hl=en), [Source 4](https://antigravity.google/docs/models/?app=antigravity), [Source 5](https://me.developers.google.com/benefits), [Source 6](https://antigravity.google/docs/gemini-api/)
+
+<a id="google-ai-ultra-20x"></a>
+
+### Google AI Ultra 20x developer credits
+
+- Reported allowance: Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Link an active Google AI Ultra 20x subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method.
+- Overage: Gemini API Prepay requires a positive prepaid balance. Eligible credits are used first. Further usage can consume prepaid funds or incur postpaid charges.
+- Notes: Monthly grants follow the first activation date. In Antigravity, a Gemini API key can fund local Gemini chats on desktop v2.38.0+ or CLI sessions using the Gemini provider. It does not refill plan quotas.
+- Official sources: [Source 1](https://developers.google.com/profile/help/benefits?hl=en), [Source 2](https://support.google.com/googleone/answer/14534406?hl=en), [Source 3](https://developers.google.com/profile/help/faq?hl=en), [Source 4](https://antigravity.google/docs/models/?app=antigravity), [Source 5](https://me.developers.google.com/benefits), [Source 6](https://antigravity.google/docs/gemini-api/)
+
+<a id="google-ai-ultra-agent-pilot"></a>
+
+### Google AI Ultra third-party coding agent pilot
+
+- Reported allowance: One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: In Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode or Pi, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible.
+- Overage: At the monthly cap, switch to a Gemini API key to continue under API billing. Eligible [Ultra 5x](#google-ai-ultra-5x) or [Ultra 20x](#google-ai-ultra-20x) developer credits can cover eligible API usage.
+- Notes: No API key is needed for plan sign-in. Requests follow Gemini API Unpaid Services terms. Prompts, code context, tool calls and responses may be used to improve Google products. Google advises against sending confidential enterprise code through this connection.
+- Official sources: [Source 1](https://aistudio.google.com/docs/google-ai-plan-in-other-apps), [Source 2](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+
+<a id="chatgpt-pro-api"></a>
+
+### ChatGPT Pro API credits
+
+- Reported allowance: Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Linking disables Codex access through all API keys in the selected organization, including use funded by purchased credits. Remove the benefit to restore that access. Subscription sign-in to Codex and ordinary API calls remain available. Subscription owner. Plus and free trials excluded. Eligible paid plan for at least seven days. Use the same email and own the receiving API organization with billing access. Availability varies.
+- Overage: Promotional credits apply first. Purchased credits or auto-recharge may then cover usage. Requests stop without funds.
+- Notes: Claim in Billing under API credits. One linked organization. First grant prorated, renewals automatic while eligible, no rollover. No additional API payment method required. Excludes Codex, including API-key use.
+- Official sources: [Source 1](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), [Source 2](https://developers.openai.com/api/docs/guides/chatgpt-api-credits), [Source 3](https://chatgpt.com/settings/billing)
+
+<a id="chatgpt-business-api"></a>
+
+### ChatGPT Business API credits
+
+- Reported allowance: Paid Standard and Premium seats contribute USD 20 and 100 respectively per month, pooled up to USD 500.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Workspace owner. Annual prepaid workspaces receive an annual grant capped at USD 6,000. Eligible paid plan for at least seven days. Use the same email and own the receiving API organization with billing access. Availability varies.
+- Overage: Promotional credits apply first. Purchased credits or auto-recharge may then cover usage. Requests stop without funds.
+- Notes: Claim in Billing under API credits. One linked organization. First grant prorated, renewals automatic while eligible, no rollover. No additional API payment method required. Excludes Codex, including API-key use.
+- Official sources: [Source 1](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), [Source 2](https://developers.openai.com/api/docs/guides/chatgpt-api-credits), [Source 3](https://chatgpt.com/settings/billing)
+
+<a id="claude-individual-api"></a>
+
+### Claude Max and Ultra API credits
+
+- Reported allowance: Paid Max includes USD 100 and Ultra includes USD 200 per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Subscription holder. Pro excluded. Seven days on an eligible plan. Console Owner, Admin or Billing role required. No additional API card needed.
+- Overage: Monthly grant first, then purchased credits or auto-reload if configured. Requests stop without funds.
+- Notes: Link one Console organization in Billing. No rollover. Supports the Claude API and API-key runs of claude -p. Does not extend signed-in Claude Code limits.
+- Official sources: [Source 1](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)
+
+<a id="claude-team-api"></a>
+
+### Claude Team API credits
+
+- Reported allowance: Paid Team seats contribute USD 20 per Standard or USD 100 per Premium seat monthly, pooled up to USD 500.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Team Owner or Primary Owner. Seven days on an eligible plan. Console Owner, Admin or Billing role required. No additional API card needed.
+- Overage: Monthly grant first, then purchased credits or auto-reload if configured. Requests stop without funds.
+- Notes: Link one Console organization in Billing. No rollover. Supports the Claude API and API-key runs of claude -p. Does not extend signed-in Claude Code limits.
+- Official sources: [Source 1](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)
+
+<a id="google-cloud-welcome"></a>
+
+### Google Cloud welcome credit
+
+- Reported allowance: USD 300 for 90 days, once per eligible new customer.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: New Google Cloud customers subject to verification and trial terms.
+- Overage: Trial accounts close when exhausted or expired. Upgrading allows paid usage beyond coverage and retains eligible credits only until the original expiry.
+- Notes: Excludes Gemini API, Antigravity and managed partner models. Gemini platform services are excluded for trial signup or upgrade on or after November 16, 2026.
+- Official sources: [Source 1](https://docs.cloud.google.com/free/docs/free-cloud-features), [Source 2](https://aistudio.google.com/docs/billing)
+
+<a id="lovable-workspace-grants"></a>
+
+### Lovable workspace grants
+
+- Reported allowance: 20 Cloud credits, 4 AI credits and 1 connector credit per workspace each month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Free, Pro and Business workspaces. Enterprise terms vary.
+- Overage: Dedicated grants apply first. General credits and configured top-ups may then be consumed.
+- Notes: Separate monthly pools for Lovable-hosted usage. No rollover or transfer to third-party API accounts.
+- Official sources: [Source 1](https://docs.lovable.dev/introduction/subscription-plans), [Source 2](https://docs.lovable.dev/introduction/credits-and-usage)
+
+<a id="grok-bot-build"></a>
+
+### Grok Bot with legacy Cursor / Grok Build
+
+- Reported allowance: Weekly Grok Bot usage with paid Grok Build Pro, Pro+, Ultra or eligible Teams seats. Amount varies by plan.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Sign in to Grok Bot with the same Grok Build account. No X subscription required for eligible Build accounts.
+- Overage: Enabled on-demand billing can charge for additional usage up to the configured limit.
+- Notes: Product usage only. Linking a separate SuperGrok or X Premium+ account does not stack allowances and cannot be undone.
+- Official sources: [Source 1](https://grok.com/help/grok-bot/plans), [Source 2](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans)
+
+<a id="grok-bot-referral"></a>
+
+### Grok Bot referral credits
+
+- Reported allowance: USD 25 in extra product usage per qualifying referral, up to 20 referrals per calendar month. Credits expire after one year.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Eligible US X Subscription Plus or higher, at least 24 hours after first payment. Legacy Grok Build and SuperGrok plans excluded. US invitee with a US card required.
+- Overage: No additional referral award past the cap. Regular product usage terms apply.
+- Notes: Qualifying new users must connect an established Gmail or Outlook account in Grok Bot or remain eligible seven days after the first payment. No external API grant established.
+- Official sources: [Source 1](https://docs.grok.com/x-subscription/referral-program), [Source 2](https://grok.com/dashboard/referrals)
+
+<a id="meta-muse-free"></a>
+
+### Meta Muse free weekly usage
+
+- Reported allowance: Weekly free usage in Muse. No fixed public token count confirmed.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Limited availability by location and account.
+- Overage: Wait for the weekly refresh, subscribe or purchase additional tokens.
+- Notes: Personal agent usage. No independent API credit confirmed.
+- Official sources: [Source 1](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), [Source 2](https://www.meta.com/help/subscriptions/28153473374286914/)
+
+<a id="meta-muse-paid"></a>
+
+### Meta Muse Power and Max
+
+- Reported allowance: Paid Power includes 500 million Muse tokens per week and 10 phone calls per day. Paid Max includes 3 billion per week and 20 calls per day.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Eligible adult Meta accounts in supported locations. Power costs USD 20 per month and Max USD 100 per month.
+- Overage: Weekly plan usage does not carry over. Separately purchased additional tokens do not expire.
+- Notes: Muse usage only. No transferable API allowance established.
+- Official sources: [Source 1](https://www.meta.com/en-gb/help/subscriptions/1021145227643680/), [Source 2](https://www.meta.com/help/subscriptions/28153473374286914/)
+
+<a id="manus-signup"></a>
+
+### Manus signup credits
+
+- Reported allowance: 1,000 credits on registration.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: New free users.
+- Overage: The signup grant does not refresh. Other credit pools have separate conditions.
+- Notes: Expiry and API eligibility for this grant are unconfirmed.
+- Official sources: [Source 1](https://help.manus.im/en/articles/11813668-are-there-any-discounts-or-special-offers), [Source 2](https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them)
+
+<a id="manus-daily"></a>
+
+### Manus daily credits
+
+- Reported allowance: 300 daily refresh credits. Free accounts can spend at most 1,500 daily refresh credits per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Manus 2.0 Lite only.
+- Overage: The monthly consumption cap for daily credits does not apply to paid users.
+- Notes: Separate from signup credits. No independent API grant confirmed.
+- Official sources: [Source 1](https://help.manus.im/en/articles/11813668-are-there-any-discounts-or-special-offers), [Source 2](https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them)
+
+<a id="chatgpt-adobe-promo"></a>
+
+### ChatGPT Adobe plugin promotion
+
+- Reported allowance: One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Eligible US personal Plus or Pro accounts while the offer is displayed and supplies last.
+- Overage: No recurring award. Standard ChatGPT usage limits apply after depletion.
+- Notes: Accept before installing or connecting Adobe. Complete a successful Adobe task in ChatGPT or Codex on the same account within seven days. These are not API credits.
+- Official sources: [Source 1](https://help.openai.com/en/articles/20001729-chatgpt-plus-and-pro-plugin-credit-promotions)
+
 <a id="outcrawl"></a>
 
 ### Outcrawl
 
+- Reported allowance: 1,000 shared credits/month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-11-09.
 - Eligibility: Account and API key required; regional restrictions were not stated in the reviewed public material.
 - Overage: Not established in the reviewed public material; confirm billing controls before paid usage.
 - Notes: Cloud browser sessions and Scout use the Outcrawl balance. Credit costs by operation, free-tier concurrency and region availability were not established in the reviewed source.
@@ -690,7 +1170,7 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 **Pending review — not a confirmed current free offer.**
 
 - Reported allowance: 3,000 queries/day (about 90K/month).
-- Reported offer type: Recurring free quota
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Not required.
 - Last verified: Not verified.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
@@ -705,7 +1185,7 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 **Pending review — not a confirmed current free offer.**
 
 - Reported allowance: 5,000 queries/month.
-- Reported offer type: Recurring free quota
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Not required.
 - Last verified: Not verified.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
@@ -735,7 +1215,7 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 **Pending review — not a confirmed current free offer.**
 
 - Reported allowance: Earlier notes: 100 search.list calls/day plus 10,000 units/day for other operations.
-- Reported offer type: Recurring free quota
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
 - Eligibility: Not confirmed; consult provider signup and regional terms.
@@ -825,7 +1305,7 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 **Pending review — not a confirmed current free offer.**
 
 - Reported allowance: Reported official allowance: 500 calls/month shared per Volcengine account.
-- Reported offer type: Recurring free quota
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
 - Eligibility: Volcengine account and service activation; identity checks and account eligibility require confirmation.
@@ -1071,10 +1551,10 @@ Reviewed services without an established standing free offer. Account-specific p
 - Reported allowance: No recurring free search-tool quota established.
 - Reported offer type: No free offer reported
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-21.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
-- Notes: Web search adds CNY 0.03/call plus model tokens. A CNY 15 new-user voucher is offered to mainland-China mobile registrations for three months; coverage of the search surcharge is not explicitly established.
+- Notes: Successful web search calls are billed separately. Failed or empty responses are not charged. Do not assume the [first top-up voucher](#kimi-trial) covers search fees.
 - Official sources: [Source 1](https://www.kimi.com/en/help/kimi-api/api-pricing), [Source 2](https://www.kimi.com/en/help/kimi-api/api-free-trial)
 
 <a id="octoparse"></a>
@@ -1154,9 +1634,9 @@ Scope: public-web search, URL retrieval, scraping, browser infrastructure and ad
 | iAsk | no-free-api-established: Free consumer answer interface; no public developer API allowance established. [Official source](https://iask.ai/) |
 | Jina AI | [Jina Search Foundation (free key)](#jina-key) |
 | Jina Reader | [Jina Reader (no key)](#jina-reader), [Jina Search Foundation (free key)](#jina-key) |
-| Keenable | [Keenable Search API](#keenable) |
+| Keenable | [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless) |
 | Kernel | [Kernel](#kernel) |
-| Kimi Search API | [Kimi Web Search](#kimi-search), [Kimi API trial voucher](#kimi-trial) |
+| Kimi Search API | [Kimi Web Search](#kimi-search), [Kimi API first top-up voucher](#kimi-trial) |
 | Komo | no-free-api-established: Consumer daily credits do not establish developer API entitlement. [Official source](https://komo.ai/pricing) |
 | Lightpanda | [Lightpanda Cloud](#lightpanda) |
 | Liner | [Liner Search API](#liner) |
@@ -1170,7 +1650,7 @@ Scope: public-web search, URL retrieval, scraping, browser infrastructure and ad
 | OpenAI Web Search | [OpenAI Web Search](#openai-search) |
 | OpenRouter Web Search | [OpenRouter Web Search](#openrouter-search) |
 | Oxylabs | [Oxylabs Web API](#oxylabs) |
-| Parallel AI | [Parallel Developer API](#parallel) |
+| Parallel AI | [Parallel Developer API](#parallel), [Parallel Personal MCP](#parallel-mcp) |
 | Perplexity | [Perplexity Search API](#perplexity) |
 | Perplexity Comet | no-free-api-established: Consumer browser; use the separately reviewed Perplexity Search API for developer pricing. [Official source](https://www.perplexity.ai/comet) |
 | Perplexity Search API | [Perplexity Search API](#perplexity) |

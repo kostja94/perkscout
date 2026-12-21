@@ -125,6 +125,32 @@
     "checked_on": "2026-11-06"
   },
   {
+    "id": "google-ai-pro-cloud-credit",
+    "name": "Google AI Pro monthly developer credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Link an active Google AI Pro subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method.",
+    "overage": "Gemini API Prepay requires a positive prepaid balance. Eligible credits are used first. Further usage can consume prepaid funds or incur postpaid charges.",
+    "notes": "Monthly grants follow the first activation date. In Antigravity, a Gemini API key can fund local Gemini chats on desktop v2.38.0+ or CLI sessions using the Gemini provider. It does not refill plan quotas.",
+    "sources": [
+      "https://developers.google.com/profile/help/benefits?hl=en",
+      "https://support.google.com/googleone/answer/14534406?hl=en",
+      "https://developers.google.com/profile/help/faq?hl=en",
+      "https://antigravity.google/docs/models/?app=antigravity",
+      "https://me.developers.google.com/benefits",
+      "https://antigravity.google/docs/gemini-api/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
     "id": "openrouter",
     "name": "OpenRouter free models",
     "categories": [
@@ -458,7 +484,8 @@
       "https://developers.google.com/custom-search/v1/overview"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-12-21",
+    "ends_on": "2027-01-01"
   },
   {
     "id": "perplexity",
@@ -1354,32 +1381,32 @@
     "credit_card": "unknown",
     "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
     "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Web search adds CNY 0.03/call plus model tokens. A CNY 15 new-user voucher is offered to mainland-China mobile registrations for three months; coverage of the search surcharge is not explicitly established.",
+    "notes": "Successful web search calls are billed separately. Failed or empty responses are not charged. Do not assume the [first top-up voucher](#kimi-trial) covers search fees.",
     "sources": [
       "https://www.kimi.com/en/help/kimi-api/api-pricing",
       "https://www.kimi.com/en/help/kimi-api/api-free-trial"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-12-21"
   },
   {
     "id": "kimi-trial",
-    "name": "Kimi API trial voucher",
+    "name": "Kimi API first top-up voucher",
     "categories": [
       "llm"
     ],
-    "offer": "trial",
-    "allowance": "CNY 15 signup voucher, valid three months.",
+    "offer": "application",
+    "allowance": "CNY 15 after first top-up, valid for three months from issue.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "New users registering with a mainland China mobile number.",
-    "overage": "Top-up balance is used after voucher exhaustion; requests return 403 if no balance remains.",
-    "notes": "Voucher is consumed before top-up balance. Do not count it as a guaranteed free Search API request quota.",
+    "eligibility": "China platform only. Complete individual or enterprise verification and make a first top-up before claiming the voucher.",
+    "overage": "Eligible usage draws on the voucher first, then the cash balance. Insufficient balance returns HTTP 429.",
+    "notes": "Registration alone does not qualify. Check the console for eligible models. Search fees may be separate.",
     "sources": [
       "https://www.kimi.com/en/help/kimi-api/api-free-trial"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-12-21"
   },
   {
     "id": "baidu-search",
@@ -1604,6 +1631,352 @@
     ],
     "status": "verified",
     "checked_on": "2026-11-06"
+  },
+  {
+    "id": "google-ai-ultra-5x",
+    "name": "Google AI Ultra 5x developer credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Link an active Google AI Ultra 5x subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method.",
+    "overage": "Gemini API Prepay requires a positive prepaid balance. Eligible credits are used first. Further usage can consume prepaid funds or incur postpaid charges.",
+    "notes": "Monthly grants follow the first activation date. In Antigravity, a Gemini API key can fund local Gemini chats on desktop v2.38.0+ or CLI sessions using the Gemini provider. It does not refill plan quotas.",
+    "sources": [
+      "https://developers.google.com/profile/help/benefits?hl=en",
+      "https://support.google.com/googleone/answer/14534406?hl=en",
+      "https://developers.google.com/profile/help/faq?hl=en",
+      "https://antigravity.google/docs/models/?app=antigravity",
+      "https://me.developers.google.com/benefits",
+      "https://antigravity.google/docs/gemini-api/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "google-ai-ultra-20x",
+    "name": "Google AI Ultra 20x developer credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Link an active Google AI Ultra 20x subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method.",
+    "overage": "Gemini API Prepay requires a positive prepaid balance. Eligible credits are used first. Further usage can consume prepaid funds or incur postpaid charges.",
+    "notes": "Monthly grants follow the first activation date. In Antigravity, a Gemini API key can fund local Gemini chats on desktop v2.38.0+ or CLI sessions using the Gemini provider. It does not refill plan quotas.",
+    "sources": [
+      "https://developers.google.com/profile/help/benefits?hl=en",
+      "https://support.google.com/googleone/answer/14534406?hl=en",
+      "https://developers.google.com/profile/help/faq?hl=en",
+      "https://antigravity.google/docs/models/?app=antigravity",
+      "https://me.developers.google.com/benefits",
+      "https://antigravity.google/docs/gemini-api/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "google-ai-ultra-agent-pilot",
+    "name": "Google AI Ultra third-party coding agent pilot",
+    "categories": [
+      "developer-tools",
+      "llm",
+      "subscription-perks"
+    ],
+    "offer": "trial",
+    "allowance": "One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "In Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode or Pi, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible.",
+    "overage": "At the monthly cap, switch to a Gemini API key to continue under API billing. Eligible [Ultra 5x](#google-ai-ultra-5x) or [Ultra 20x](#google-ai-ultra-20x) developer credits can cover eligible API usage.",
+    "notes": "No API key is needed for plan sign-in. Requests follow Gemini API Unpaid Services terms. Prompts, code context, tool calls and responses may be used to improve Google products. Google advises against sending confidential enterprise code through this connection.",
+    "sources": [
+      "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "ends_on": "2027-01-10"
+  },
+  {
+    "id": "chatgpt-pro-api",
+    "name": "ChatGPT Pro API credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "Linking disables Codex access through all API keys in the selected organization, including use funded by purchased credits. Remove the benefit to restore that access. Subscription sign-in to Codex and ordinary API calls remain available. Subscription owner. Plus and free trials excluded. Eligible paid plan for at least seven days. Use the same email and own the receiving API organization with billing access. Availability varies.",
+    "overage": "Promotional credits apply first. Purchased credits or auto-recharge may then cover usage. Requests stop without funds.",
+    "notes": "Claim in Billing under API credits. One linked organization. First grant prorated, renewals automatic while eligible, no rollover. No additional API payment method required. Excludes Codex, including API-key use.",
+    "sources": [
+      "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "https://developers.openai.com/api/docs/guides/chatgpt-api-credits",
+      "https://chatgpt.com/settings/billing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "chatgpt-business-api",
+    "name": "ChatGPT Business API credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Standard and Premium seats contribute USD 20 and 100 respectively per month, pooled up to USD 500.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "Workspace owner. Annual prepaid workspaces receive an annual grant capped at USD 6,000. Eligible paid plan for at least seven days. Use the same email and own the receiving API organization with billing access. Availability varies.",
+    "overage": "Promotional credits apply first. Purchased credits or auto-recharge may then cover usage. Requests stop without funds.",
+    "notes": "Claim in Billing under API credits. One linked organization. First grant prorated, renewals automatic while eligible, no rollover. No additional API payment method required. Excludes Codex, including API-key use.",
+    "sources": [
+      "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "https://developers.openai.com/api/docs/guides/chatgpt-api-credits",
+      "https://chatgpt.com/settings/billing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "claude-individual-api",
+    "name": "Claude Max and Ultra API credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Max includes USD 100 and Ultra includes USD 200 per month.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "Subscription holder. Pro excluded. Seven days on an eligible plan. Console Owner, Admin or Billing role required. No additional API card needed.",
+    "overage": "Monthly grant first, then purchased credits or auto-reload if configured. Requests stop without funds.",
+    "notes": "Link one Console organization in Billing. No rollover. Supports the Claude API and API-key runs of claude -p. Does not extend signed-in Claude Code limits.",
+    "sources": [
+      "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "claude-team-api",
+    "name": "Claude Team API credits",
+    "categories": [
+      "llm",
+      "multimodal",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Team seats contribute USD 20 per Standard or USD 100 per Premium seat monthly, pooled up to USD 500.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "Team Owner or Primary Owner. Seven days on an eligible plan. Console Owner, Admin or Billing role required. No additional API card needed.",
+    "overage": "Monthly grant first, then purchased credits or auto-reload if configured. Requests stop without funds.",
+    "notes": "Link one Console organization in Billing. No rollover. Supports the Claude API and API-key runs of claude -p. Does not extend signed-in Claude Code limits.",
+    "sources": [
+      "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "google-cloud-welcome",
+    "name": "Google Cloud welcome credit",
+    "categories": [
+      "cloud-credits"
+    ],
+    "offer": "trial",
+    "allowance": "USD 300 for 90 days, once per eligible new customer.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "New Google Cloud customers subject to verification and trial terms.",
+    "overage": "Trial accounts close when exhausted or expired. Upgrading allows paid usage beyond coverage and retains eligible credits only until the original expiry.",
+    "notes": "Excludes Gemini API, Antigravity and managed partner models. Gemini platform services are excluded for trial signup or upgrade on or after November 16, 2026.",
+    "sources": [
+      "https://docs.cloud.google.com/free/docs/free-cloud-features",
+      "https://aistudio.google.com/docs/billing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "lovable-workspace-grants",
+    "name": "Lovable workspace grants",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "20 Cloud credits, 4 AI credits and 1 connector credit per workspace each month.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Free, Pro and Business workspaces. Enterprise terms vary.",
+    "overage": "Dedicated grants apply first. General credits and configured top-ups may then be consumed.",
+    "notes": "Separate monthly pools for Lovable-hosted usage. No rollover or transfer to third-party API accounts.",
+    "sources": [
+      "https://docs.lovable.dev/introduction/subscription-plans",
+      "https://docs.lovable.dev/introduction/credits-and-usage"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "grok-bot-build",
+    "name": "Grok Bot with legacy Cursor / Grok Build",
+    "categories": [
+      "developer-tools",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Weekly Grok Bot usage with paid Grok Build Pro, Pro+, Ultra or eligible Teams seats. Amount varies by plan.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Sign in to Grok Bot with the same Grok Build account. No X subscription required for eligible Build accounts.",
+    "overage": "Enabled on-demand billing can charge for additional usage up to the configured limit.",
+    "notes": "Product usage only. Linking a separate SuperGrok or X Premium+ account does not stack allowances and cannot be undone.",
+    "sources": [
+      "https://grok.com/help/grok-bot/plans",
+      "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "grok-bot-referral",
+    "name": "Grok Bot referral credits",
+    "categories": [
+      "developer-tools",
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "USD 25 in extra product usage per qualifying referral, up to 20 referrals per calendar month. Credits expire after one year.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible US X Subscription Plus or higher, at least 24 hours after first payment. Legacy Grok Build and SuperGrok plans excluded. US invitee with a US card required.",
+    "overage": "No additional referral award past the cap. Regular product usage terms apply.",
+    "notes": "Qualifying new users must connect an established Gmail or Outlook account in Grok Bot or remain eligible seven days after the first payment. No external API grant established.",
+    "sources": [
+      "https://docs.grok.com/x-subscription/referral-program",
+      "https://grok.com/dashboard/referrals"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "meta-muse-free",
+    "name": "Meta Muse free weekly usage",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "Weekly free usage in Muse. No fixed public token count confirmed.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Limited availability by location and account.",
+    "overage": "Wait for the weekly refresh, subscribe or purchase additional tokens.",
+    "notes": "Personal agent usage. No independent API credit confirmed.",
+    "sources": [
+      "https://www.meta.com/en-gb/help/subscriptions/1021145227643680/",
+      "https://www.meta.com/help/subscriptions/28153473374286914/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "meta-muse-paid",
+    "name": "Meta Muse Power and Max",
+    "categories": [
+      "developer-tools",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Paid Power includes 500 million Muse tokens per week and 10 phone calls per day. Paid Max includes 3 billion per week and 20 calls per day.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible adult Meta accounts in supported locations. Power costs USD 20 per month and Max USD 100 per month.",
+    "overage": "Weekly plan usage does not carry over. Separately purchased additional tokens do not expire.",
+    "notes": "Muse usage only. No transferable API allowance established.",
+    "sources": [
+      "https://www.meta.com/en-gb/help/subscriptions/1021145227643680/",
+      "https://www.meta.com/help/subscriptions/28153473374286914/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "manus-signup",
+    "name": "Manus signup credits",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "trial",
+    "allowance": "1,000 credits on registration.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "New free users.",
+    "overage": "The signup grant does not refresh. Other credit pools have separate conditions.",
+    "notes": "Expiry and API eligibility for this grant are unconfirmed.",
+    "sources": [
+      "https://help.manus.im/en/articles/11813668-are-there-any-discounts-or-special-offers",
+      "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "manus-daily",
+    "name": "Manus daily credits",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "300 daily refresh credits. Free accounts can spend at most 1,500 daily refresh credits per month.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Manus 2.0 Lite only.",
+    "overage": "The monthly consumption cap for daily credits does not apply to paid users.",
+    "notes": "Separate from signup credits. No independent API grant confirmed.",
+    "sources": [
+      "https://help.manus.im/en/articles/11813668-are-there-any-discounts-or-special-offers",
+      "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "chatgpt-adobe-promo",
+    "name": "ChatGPT Adobe plugin promotion",
+    "categories": [
+      "developer-tools",
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible US personal Plus or Pro accounts while the offer is displayed and supplies last.",
+    "overage": "No recurring award. Standard ChatGPT usage limits apply after depletion.",
+    "notes": "Accept before installing or connecting Adobe. Complete a successful Adobe task in ChatGPT or Codex on the same account within seven days. These are not API credits.",
+    "sources": [
+      "https://help.openai.com/en/articles/20001729-chatgpt-plus-and-pro-plugin-credit-promotions"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
   },
   {
     "id": "outcrawl",
