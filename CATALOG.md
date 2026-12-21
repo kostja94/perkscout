@@ -25,7 +25,7 @@ Subscription perks require a paid plan. For bundled API credits, card requiremen
 
 Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. When regenerated, entries move to pending review after 90 days or on a documented end date, whichever comes first. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
 
-78 reviewed offers; 2 pending; 13 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+102 reviewed offers; 2 pending; 13 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
 
 ## Providers
 
@@ -33,11 +33,15 @@ Verified means the core offer was reviewed in official material on the listed da
 |---|---|---|
 | <a id="provider-ahrefs"></a>Ahrefs | Ahrefs API | [Ahrefs API test queries](#ahrefs-test) (paid subscription required) |
 | <a id="provider-algolia"></a>Algolia | Algolia | [Algolia Free Plan](#algolia) |
+| <a id="provider-alibaba-cloud"></a>Alibaba Cloud | Model Studio free inference (Beijing) | [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio) |
+| <a id="provider-amazon-web-services"></a>Amazon Web Services | Activate credits for Bedrock | [Amazon Web Services Activate credits for Bedrock](#aws-activate) |
 | <a id="provider-andi"></a>Andi | Andi Search API | [Andi Search API](#andi) |
 | <a id="provider-anthropic"></a>Anthropic | Claude | [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) |
 |  | Claude API | [Claude Web Search](#claude-search) (no confirmed free offer) |
 | <a id="provider-apify"></a>Apify | Apify | [Apify](#apify) |
 | <a id="provider-baidu"></a>Baidu | AI Search | [Baidu AI Search](#baidu-search) (pending review) |
+| <a id="provider-baidu-ai-cloud"></a>Baidu AI Cloud | Qianfan new-user inference | [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan) |
+| <a id="provider-baseten"></a>Baseten | Startup Model API credits | [Baseten Startup Model API credits](#baseten-startups) |
 | <a id="provider-bocha"></a>Bocha | Bocha Search API | [Bocha (博查)](#bocha) |
 | <a id="provider-brave"></a>Brave | Brave Search API | [Brave Search API](#brave) |
 | <a id="provider-bright-data"></a>Bright Data | Account free tier | [Bright Data shared account credits](#brightdata) |
@@ -48,7 +52,10 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-browserless"></a>Browserless | Browserless | [Browserless](#browserless) |
 | <a id="provider-builtwith"></a>BuiltWith | BuiltWith API | [BuiltWith Free API](#builtwith) |
 | <a id="provider-ceramic"></a>Ceramic | Ceramic Search | [Ceramic Search](#ceramic) |
+| <a id="provider-cerebras"></a>Cerebras | Inference trial | [Cerebras Inference trial](#cerebras-trial) |
 | <a id="provider-cloudflare"></a>Cloudflare | Browser Run | [Cloudflare Browser Run](#cloudflare-browser-run) |
+|  | Workers AI | [Cloudflare Workers AI](#cloudflare-workers-ai) |
+| <a id="provider-cohere"></a>Cohere | Trial API key | [Cohere Trial API key](#cohere-trial-key) |
 | <a id="provider-consensus"></a>Consensus | Consensus API | [Consensus API](#consensus) |
 | <a id="provider-deepseek"></a>DeepSeek | DeepSeek API | [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer) |
 | <a id="provider-exa"></a>Exa | Exa | [Exa](#exa) |
@@ -61,7 +68,11 @@ Verified means the core offer was reviewed in official material on the listed da
 |  | Google Cloud | [Google Cloud welcome credit](#google-cloud-welcome) |
 |  | Programmable Search Engine | [Google Custom Search JSON API](#google-cse) |
 |  | YouTube | [YouTube Data API v3](#youtube) |
+| <a id="provider-groq"></a>Groq | GroqCloud Free | [GroqCloud Free](#groqcloud) |
+| <a id="provider-hugging-face"></a>Hugging Face | Subscription compute credits | [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required) |
 | <a id="provider-hyperbrowser"></a>Hyperbrowser | Hyperbrowser | [Hyperbrowser](#hyperbrowser) |
+| <a id="provider-inference.net"></a>Inference.net | First-payment bonus | [Inference.net First-payment bonus](#inference-net-welcome) |
+|  | Open-source compute grant | [Inference.net Open-source compute grant](#inference-net-oss) |
 | <a id="provider-jina-ai"></a>Jina AI | Reader | [Jina Reader (no key)](#jina-reader) |
 |  | Search Foundation | [Jina Search Foundation (free key)](#jina-key) |
 | <a id="provider-keenable"></a>Keenable | Keenable Search API | [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) |
@@ -76,10 +87,15 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-meta"></a>Meta | Meta Muse | [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) · [Meta Muse free weekly usage](#meta-muse-free) |
 | <a id="provider-microsoft"></a>Microsoft | Bing Search APIs | [Bing Search APIs](#bing-search) (retired) |
 | <a id="provider-mistral-ai"></a>Mistral AI | Mistral Agents API | [Mistral Websearch](#mistral-search) (no confirmed free offer) |
+| <a id="provider-modelscope"></a>ModelScope | API Inference | [ModelScope API Inference](#modelscope-inference) |
 | <a id="provider-moonshot-ai"></a>Moonshot AI | Kimi API | [Kimi API first top-up voucher](#kimi-trial) · [Kimi Web Search](#kimi-search) (no confirmed free offer) |
+| <a id="provider-nebius"></a>Nebius | Token Factory trial | [Nebius Token Factory trial](#nebius-token-factory) |
+| <a id="provider-netlify"></a>Netlify | AI Gateway | [Netlify AI Gateway](#netlify-ai-gateway) |
 | <a id="provider-nimble"></a>Nimble | Nimble | [Nimble](#nimble) |
+| <a id="provider-nvidia"></a>NVIDIA | Build developer API | [NVIDIA Build developer API](#nvidia-build) |
 | <a id="provider-octoparse"></a>Octoparse | Octoparse | [Octoparse](#octoparse) (no confirmed free offer) |
-| <a id="provider-openai"></a>OpenAI | ChatGPT | [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) |
+| <a id="provider-openai"></a>OpenAI | API data-sharing incentive | [OpenAI API data-sharing incentive](#openai-data-sharing) |
+|  | ChatGPT | [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) |
 |  | Codex for Open Source | [OpenAI Codex for Open Source](#openai-codex-for-oss) |
 |  | OpenAI API | [OpenAI Web Search](#openai-search) (no confirmed free offer) |
 | <a id="provider-openrouter"></a>OpenRouter | OpenRouter API | [OpenRouter Web Search](#openrouter-search) (no confirmed free offer) · [OpenRouter free models](#openrouter) |
@@ -88,6 +104,8 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-parallel"></a>Parallel | Parallel Developer API | [Parallel Developer API](#parallel) |
 |  | Parallel Personal MCP | [Parallel Personal MCP](#parallel-mcp) |
 | <a id="provider-perplexity"></a>Perplexity | Search API | [Perplexity Search API](#perplexity) (no confirmed free offer) |
+| <a id="provider-sambanova"></a>SambaNova | Cloud Free | [SambaNova Cloud Free](#sambanova-cloud) |
+| <a id="provider-sarvam-ai"></a>Sarvam AI | Model APIs signup credit | [Sarvam AI Model APIs signup credit](#sarvam-signup) |
 | <a id="provider-scraperapi"></a>ScraperAPI | ScraperAPI | [ScraperAPI](#scraperapi) |
 | <a id="provider-scrapingbee"></a>ScrapingBee | ScrapingBee | [ScrapingBee](#scrapingbee) |
 | <a id="provider-search1api"></a>Search1API | Search1API | [Search1API](#search1) |
@@ -95,13 +113,19 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-searlo"></a>Searlo | Searlo | [Searlo](#searlo) |
 | <a id="provider-serpapi"></a>SerpApi | SerpApi | [SerpApi](#serpapi) |
 | <a id="provider-serper"></a>Serper | Serper | [Serper](#serper) |
+| <a id="provider-siliconflow"></a>SiliconFlow | Free inference models (China) | [SiliconFlow Free inference models (China)](#siliconflow-free) |
 | <a id="provider-tavily"></a>Tavily | Tavily | [Tavily](#tavily) |
-| <a id="provider-tencent-cloud"></a>Tencent Cloud | Web Search API | [Tencent Yuanbao Search / WSA](#tencent-search) (no confirmed free offer) |
+| <a id="provider-tencent-cloud"></a>Tencent Cloud | TokenHub new-user trial | [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub) |
+|  | Web Search API | [Tencent Yuanbao Search / WSA](#tencent-search) (no confirmed free offer) |
 | <a id="provider-tinyfish"></a>TinyFish | TinyFetch | [TinyFish TinyFetch](#tinyfetch) |
 |  | TinySearch | [TinyFish TinySearch](#tinysearch) |
 | <a id="provider-unifuncs"></a>UniFuncs | UniFuncs | [UniFuncs](#unifuncs) (no confirmed free offer) |
 | <a id="provider-unsearch"></a>UnSearch | UnSearch | [UnSearch](#unsearch) |
-| <a id="provider-volcengine"></a>Volcengine | Doubao Search | [Doubao Search (豆包搜索)](#doubao-search) |
+| <a id="provider-upstage"></a>Upstage | Startup Solar API credits | [Upstage Startup Solar API credits](#upstage-startups) |
+| <a id="provider-vercel"></a>Vercel | AI Gateway | [Vercel AI Gateway](#vercel-ai-gateway) |
+|  | AI Gateway free Nemotron endpoint | [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) |
+| <a id="provider-volcengine"></a>Volcengine | Ark free inference | [Volcengine Ark free inference](#volcengine-ark) |
+|  | Doubao Search | [Doubao Search (豆包搜索)](#doubao-search) |
 | <a id="provider-voyage-ai"></a>Voyage AI | Voyage AI API | [Voyage AI retrieval models](#voyage-ai) |
 | <a id="provider-webpeel"></a>WebPeel | WebPeel | [WebPeel](#webpeel) (pending review) |
 | <a id="provider-xai"></a>xAI | Grok Bot | [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) |
@@ -267,11 +291,18 @@ Verified means the core offer was reviewed in official material on the listed da
 
 ## LLM
 
+- [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio)
+- [Amazon Web Services Activate credits for Bedrock](#aws-activate)
+- [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan)
+- [Baseten Startup Model API credits](#baseten-startups)
+- [Cerebras Inference trial](#cerebras-trial)
 - [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required)
 - [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required)
 - [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required)
 - [Claude Team API credits](#claude-team-api) (paid subscription required)
 - [Claude Web Search](#claude-search) (no confirmed free offer)
+- [Cloudflare Workers AI](#cloudflare-workers-ai)
+- [Cohere Trial API key](#cohere-trial-key)
 - [Felo v2 search-grounded chat and web extraction](#felo-api)
 - [GLM Web Search](#glm-search) (no confirmed free offer)
 - [Gemini Flash free-tier grounding](#gemini-grounding-free)
@@ -281,13 +312,30 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
 - [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required)
 - [Google Gemini API](#gemini)
+- [GroqCloud Free](#groqcloud)
+- [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required)
+- [Inference.net First-payment bonus](#inference-net-welcome)
+- [Inference.net Open-source compute grant](#inference-net-oss)
 - [Kimi API first top-up voucher](#kimi-trial)
 - [Kimi Web Search](#kimi-search) (no confirmed free offer)
 - [Mistral Websearch](#mistral-search) (no confirmed free offer)
+- [ModelScope API Inference](#modelscope-inference)
+- [NVIDIA Build developer API](#nvidia-build)
+- [Nebius Token Factory trial](#nebius-token-factory)
+- [Netlify AI Gateway](#netlify-ai-gateway)
+- [OpenAI API data-sharing incentive](#openai-data-sharing)
 - [OpenAI Codex for Open Source](#openai-codex-for-oss)
 - [OpenAI Web Search](#openai-search) (no confirmed free offer)
 - [OpenRouter Web Search](#openrouter-search) (no confirmed free offer)
 - [OpenRouter free models](#openrouter)
+- [SambaNova Cloud Free](#sambanova-cloud)
+- [Sarvam AI Model APIs signup credit](#sarvam-signup)
+- [SiliconFlow Free inference models (China)](#siliconflow-free)
+- [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub)
+- [Upstage Startup Solar API credits](#upstage-startups)
+- [Vercel AI Gateway](#vercel-ai-gateway)
+- [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free)
+- [Volcengine Ark free inference](#volcengine-ark)
 - [Zhipu GLM-4.7-Flash](#glm-flash)
 - [xAI Web Search](#xai-search) (no confirmed free offer)
 
@@ -323,10 +371,12 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required)
 - [Grok Bot referral credits](#grok-bot-referral) (paid subscription required)
 - [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required)
+- [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required)
 - [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required)
 
 ## Cloud Credits
 
+- [Amazon Web Services Activate credits for Bedrock](#aws-activate)
 - [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required)
 - [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required)
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
@@ -351,11 +401,11 @@ Verified means the core offer was reviewed in official material on the listed da
 These views link to the same canonical offers; they do not maintain separate quotas.
 
 - **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
-- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl)
-- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
-- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl)
-- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
-- **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
+- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl), [SambaNova Cloud Free](#sambanova-cloud)
+- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required), [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free), [SiliconFlow Free inference models (China)](#siliconflow-free)
+- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [OpenRouter free models](#openrouter), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl), [Vercel AI Gateway](#vercel-ai-gateway), [Cloudflare Workers AI](#cloudflare-workers-ai), [Netlify AI Gateway](#netlify-ai-gateway), [GroqCloud Free](#groqcloud), [ModelScope API Inference](#modelscope-inference), [Cohere Trial API key](#cohere-trial-key), [SambaNova Cloud Free](#sambanova-cloud), [OpenAI API data-sharing incentive](#openai-data-sharing), [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required)
+- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup), [NVIDIA Build developer API](#nvidia-build), [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub), [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio), [Volcengine Ark free inference](#volcengine-ark), [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan), [Cerebras Inference trial](#cerebras-trial), [Sarvam AI Model APIs signup credit](#sarvam-signup), [Nebius Token Factory trial](#nebius-token-factory), [Inference.net First-payment bonus](#inference-net-welcome)
+- **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required), [Inference.net Open-source compute grant](#inference-net-oss), [Baseten Startup Model API credits](#baseten-startups), [Upstage Startup Solar API credits](#upstage-startups), [Amazon Web Services Activate credits for Bedrock](#aws-activate)
 
 ## Offer details
 
@@ -428,14 +478,14 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Google Gemini API
 
-- Reported allowance: Free input/output for selected models, subject to model-specific quotas.
+- Reported allowance: Selected models have free input and output with model-specific minute and daily limits. Check the active project in AI Studio.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Not required.
-- Last verified: 2026-11-06.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Free-tier quotas apply; enabling billing changes applicable rates.
+- Last verified: 2026-12-21.
+- Eligibility: Create a project API key in Google AI Studio in a supported region. Age and model restrictions apply.
+- Overage: Free-tier calls above the project limit are rate-limited. A project switched to paid billing uses the paid rates.
 - Notes: Google account/project required. Supported regions, age restrictions and model availability apply. Free-tier content may be used to improve products. Multimodal input support does not mean every image/audio/video generation API is free.
-- Official sources: [Source 1](https://ai.google.dev/gemini-api/docs/pricing), [Source 2](https://ai.google.dev/gemini-api/docs/billing)
+- Official sources: [Source 1](https://ai.google.dev/gemini-api/docs/pricing), [Source 2](https://ai.google.dev/gemini-api/docs/billing), [Source 3](https://aistudio.google.com/apikey), [Source 4](https://ai.google.dev/gemini-api/docs/rate-limits)
 
 <a id="google-ai-pro-cloud-credit"></a>
 
@@ -455,27 +505,27 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### OpenRouter free models
 
-- Reported allowance: Selected models with a listed :free variant; limits and availability vary.
-- Reported offer type: Ongoing free access
+- Reported allowance: Up to 20 free requests per minute and 50 per day. Purchasing at least USD 10 in credits raises the daily free-model limit to 1,000.
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
+- Last verified: 2026-12-21.
+- Eligibility: Generate an OpenRouter API key and select openrouter/free or an explicit :free model.
+- Overage: Excess free requests are rate-limited. Routing to a paid model or paid fallback can consume purchased credits.
 - Notes: Only models with a free catalog entry qualify. Paid fallbacks can incur charges; use only free fallbacks or openrouter/free.
-- Official sources: [Source 1](https://openrouter.ai/docs/guides/routing/model-variants/free)
+- Official sources: [Source 1](https://openrouter.ai/docs/guides/routing/model-variants/free), [Source 2](https://openrouter.ai/settings/keys), [Source 3](https://openrouter.ai/docs/faq), [Source 4](https://openrouter.ai/docs/api/reference/limits)
 
 <a id="glm-flash"></a>
 
 ### Zhipu GLM-4.7-Flash
 
-- Reported allowance: Official announcement offers free API calls; account limits apply.
+- Reported allowance: GLM-4.7-Flash text inference has zero token cost, subject to account limits. No fixed end date published.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
+- Last verified: 2026-12-21.
+- Eligibility: Create a BigModel China API key and specify glm-4.7-flash.
+- Overage: Free model calls are subject to rate limits. Other models and separately priced tools can incur charges.
 - Notes: China-based BigModel platform. Text input/output; phone and identity requirements need confirmation. GLM-4.5-Flash has been superseded.
-- Official sources: [Source 1](https://www.zhipuai.cn/zh/news/148), [Source 2](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash)
+- Official sources: [Source 1](https://www.zhipuai.cn/zh/news/148), [Source 2](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash), [Source 3](https://bigmodel.cn/usercenter/proj-mgmt/apikeys)
 
 <a id="bocha"></a>
 
@@ -1095,10 +1145,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Reported offer type: Application / promotion
 - Registration: Required; credit card: Unknown.
 - Last verified: 2026-12-21.
-- Eligibility: China platform only. Complete individual or enterprise verification and make a first top-up before claiming the voucher.
+- Eligibility: On the China platform, complete identity verification, make the first top-up (minimum CNY 10) and claim the voucher in the account console.
 - Overage: Eligible usage draws on the voucher first, then the cash balance. Insufficient balance returns HTTP 429.
-- Notes: Registration alone does not qualify. Check the console for eligible models. Search fees may be separate.
-- Official sources: [Source 1](https://www.kimi.com/en/help/kimi-api/api-free-trial)
+- Notes: The voucher covers Kimi K3.1 Pro. The Highspeed variant is excluded. Search fees may be separate.
+- Official sources: [Source 1](https://www.kimi.com/en/help/kimi-api/api-free-trial), [Source 2](https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart)
 
 <a id="consensus"></a>
 
@@ -1390,6 +1440,318 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: Not established in the reviewed public material; confirm billing controls before paid usage.
 - Notes: Cloud browser sessions and Scout use the Outcrawl balance. Credit costs by operation, free-tier concurrency and region availability were not established in the reviewed source.
 - Official sources: [Source 1](https://github.com/outcrawlai/scout)
+
+<a id="vercel-ai-gateway"></a>
+
+### Vercel AI Gateway
+
+- Reported allowance: USD 5 per team per month, starting with its first request.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Create an AI Gateway key in the team dashboard and call an eligible free-tier model. Examples include meta/muse-ember and spacexai/grok-4.1-fast-reasoning. Check the free-tier filter for the exact model version. Hosting Pro alone does not purchase Gateway credits.
+- Overage: Wait for refresh when the free balance runs out. Purchasing Gateway credits ends the recurring grant and enables paid usage.
+- Notes: The team shares one grant across eligible models.
+- Official sources: [Source 1](https://vercel.com/docs/ai-gateway/pricing), [Source 2](https://vercel.com/ai-gateway/models?freeTier=true)
+
+<a id="vercel-nemotron-free"></a>
+
+### Vercel AI Gateway free Nemotron endpoint
+
+- Reported allowance: Zero-priced developer inference on nvidia/nemotron-3.5-lightning-free. No fixed end date published.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Use a team Gateway key with the exact free model ID. Inputs and outputs are retained by the provider.
+- Overage: The listed endpoint has zero token cost. Other model routes and paid Gateway features have separate prices.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://vercel.com/ai-gateway/models/nvidia/nemotron-3.5-lightning-free)
+
+<a id="cloudflare-workers-ai"></a>
+
+### Cloudflare Workers AI
+
+- Reported allowance: 10,000 neurons per account per day on Free and Paid. Resets at 00:00 UTC.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Create an account API token with Workers AI access and call the REST endpoint using the account ID.
+- Overage: Free requests fail after the allowance. Workers Paid bills USD 0.011 per additional 1,000 neurons.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://developers.cloudflare.com/workers-ai/get-started/rest-api/), [Source 2](https://developers.cloudflare.com/workers-ai/platform/pricing/)
+
+<a id="netlify-ai-gateway"></a>
+
+### Netlify AI Gateway
+
+- Reported allowance: The credit-based Free plan includes 300 shared team credits monthly. Eligible AI inference consumes 180 credits per USD of model usage.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Deploy the project to production at least once and use the linked project credentials through Netlify's documented Gateway workflow.
+- Overage: Free team projects pause when credits run out. Paid plans can buy credits and may enable auto-recharge.
+- Notes: Builds, bandwidth and other Netlify services draw from the same team pool.
+- Official sources: [Source 1](https://docs.netlify.com/build/ai-gateway/overview/), [Source 2](https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/pricing-for-ai-features/), [Source 3](https://www.netlify.com/pricing/personal-vs-free/)
+
+<a id="groqcloud"></a>
+
+### GroqCloud Free
+
+- Reported allowance: Organization-wide, model-specific limits across minute and daily windows. See the console for the current request and token limits.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Generate a GroqCloud API key on the Free plan.
+- Overage: Requests exceeding the rate limit return HTTP 429. Paid usage requires a paid plan.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://console.groq.com/keys), [Source 2](https://console.groq.com/docs/rate-limits)
+
+<a id="modelscope-inference"></a>
+
+### ModelScope API Inference
+
+- Reported allowance: Up to 2,000 calls per day across supported models, with lower per-model limits.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Create a ModelScope access token and select a model supporting API Inference.
+- Overage: The published allowance does not establish the billing behavior of every provider-backed route. Check the selected route before enabling paid inference.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://modelscope.cn/my/myaccesstoken), [Source 2](https://modelscope.cn/posts/1409)
+
+<a id="siliconflow-free"></a>
+
+### SiliconFlow Free inference models (China)
+
+- Reported allowance: Zero-priced models carry account and model rate limits. No fixed end date published.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Complete real-name verification on the China platform, generate an API key and select a free model.
+- Overage: Free models are rate-limited. Calling a priced model incurs its listed charge.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://cloud.siliconflow.cn/account/ak), [Source 2](https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation)
+
+<a id="cohere-trial-key"></a>
+
+### Cohere Trial API key
+
+- Reported allowance: Trial keys generally allow 1,000 calls per month, with endpoint-specific limits.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Create a trial key in the Cohere dashboard for evaluation and development.
+- Overage: Trial traffic is rate-limited. Production keys have separate pricing.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://dashboard.cohere.com/api-keys), [Source 2](https://docs.cohere.com/docs/cohere-faqs)
+
+<a id="sambanova-cloud"></a>
+
+### SambaNova Cloud Free
+
+- Reported allowance: Free preview limits vary by model. GPT-OSS-120B allows 20 requests and 200,000 tokens per day.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Create a Cloud account and a free API key without adding a payment method.
+- Overage: Free requests are rate-limited. Adding a payment method switches the account to Developer billing.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://cloud.sambanova.ai/), [Source 2](https://docs.sambanova.ai/docs/en/models/rate-limits)
+
+<a id="nvidia-build"></a>
+
+### NVIDIA Build developer API
+
+- Reported allowance: Free evaluation access on selected hosted endpoints. A universal grant amount and expiry are unpublished.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Sign in to the NVIDIA developer catalog, select a hosted model and generate an API key for development.
+- Overage: Free access is limited. Consult the selected endpoint for exhaustion behavior and production licensing.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://build.nvidia.com/explore/discover?modal=api-key)
+
+<a id="tencent-tokenhub"></a>
+
+### Tencent Cloud TokenHub new-user trial
+
+- Reported allowance: Up to 1 million text-model tokens under the event through December 31, 2026. Claimed quotas last one year.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Claim the new-user trial in Model Square. First use can claim eligible models automatically. Check the main account's shared balance before summing model grants.
+- Overage: Without postpaid billing, service stops at exhaustion. With postpaid enabled, subsequent use is billed.
+- Notes: The campaign claim deadline and the validity of an issued grant are separate.
+- Official sources: [Source 1](https://cloud.tencent.com/document/product/1823/130053)
+
+<a id="aliyun-model-studio"></a>
+
+### Alibaba Cloud Model Studio free inference (Beijing)
+
+- Reported allowance: Typically 1 million tokens per eligible model for 90 days. The clock starts at the latest applicable activation, release or approval date.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Activate Model Studio in mainland China (Beijing). Check each model's automatic grant in the console and create a regional API key.
+- Overage: Excess calls are billed by default. Enable the model's stop-on-exhaustion switch before quota runs out to reject further calls.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://help.aliyun.com/zh/model-studio/new-free-quota/)
+
+<a id="volcengine-ark"></a>
+
+### Volcengine Ark free inference
+
+- Reported allowance: Model-specific trial quotas for online token inference. Check the console for grant size and expiry.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Open Ark in the Beijing console, check the eligible model and enable free-quota-only mode for the relevant inference service.
+- Overage: Trial calls stop at exhaustion unless the account activates paid inference. Free-quota-only mode stops eligible inference near exhaustion. Paid inference, tools and cache storage may incur separate charges.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://console.volcengine.com/ark/region%3Acn-beijing/docs/free-inference-quota), [Source 2](https://console.volcengine.com/ark/region%3Acn-beijing/docs/free-tokens-only-mode)
+
+<a id="baidu-qianfan"></a>
+
+### Baidu AI Cloud Qianfan new-user inference
+
+- Reported allowance: The documented promotion grants 1 million tokens per listed model for three months. Check the console for the active model list and expiry.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Activate eligible online inference in the Qianfan console under the published new-user terms.
+- Overage: Automatic cutoff after exhaustion is unconfirmed. Verify postpaid status in Qianfan before using the last tokens.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3mh3fw81w)
+
+<a id="cerebras-trial"></a>
+
+### Cerebras Inference trial
+
+- Reported allowance: USD 5 of inference credit valid for 30 days.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-21.
+- Eligibility: Create a Cerebras Cloud account, verify a payment method and generate an inference API key.
+- Overage: Trial inference stops at exhaustion until additional credit is purchased.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://cloud.cerebras.ai/), [Source 2](https://inference-docs.cerebras.ai/support/rate-limits)
+
+<a id="sarvam-signup"></a>
+
+### Sarvam AI Model APIs signup credit
+
+- Reported allowance: INR 100 once per verified signup, shared across APIs. Credits do not expire.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Verify the account in the Sarvam dashboard and generate a Model API key.
+- Overage: After exhaustion, add credits or upgrade in the dashboard to continue.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://indus.sarvam.ai/), [Source 2](https://docs.sarvam.ai/api/getting-started/pricing)
+
+<a id="nebius-token-factory"></a>
+
+### Nebius Token Factory trial
+
+- Reported allowance: New accounts receive trial credits. The public billing guide does not specify a universal amount or expiry.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Create a Token Factory account and inspect the grant in Billing before creating a key.
+- Overage: A negative balance causes API errors. Optional automatic top-up charges the configured payment method.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://docs.tokenfactory.nebius.com/other-capabilities/billing)
+
+<a id="openai-data-sharing"></a>
+
+### OpenAI API data-sharing incentive
+
+- Reported allowance: Two model groups have separate daily token pools. Build gets 250,000 and 2.5 million. Launch and Grow get 1 million and 10 million. Resets at 00:00 UTC.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: An eligible organization owner with a positive balance opts participating projects into sharing API inputs and outputs in Data Controls.
+- Overage: The entire request crossing its group's daily limit is billed at standard rates. Subsequent usage in that group is billed until reset.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://platform.openai.com/settings/organization/data-controls/sharing), [Source 2](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai)
+
+<a id="huggingface-compute"></a>
+
+### Hugging Face Subscription compute credits
+
+- Reported allowance: PRO includes USD 2 monthly. Team and Enterprise get USD 2 per seat monthly, pooled. The credit is shared with other compute services.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Use a Hugging Face token with routed inference. Specify the billed organization to use its pool. Free accounts receive no included credits.
+- Overage: Additional usage uses paid credits or pay-as-you-go billing according to account settings.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://huggingface.co/settings/tokens), [Source 2](https://huggingface.co/docs/inference-providers/main/pricing)
+
+<a id="inference-net-welcome"></a>
+
+### Inference.net First-payment bonus
+
+- Reported allowance: USD 5 once on the first eligible payment. Pay-as-you-go starts at USD 10. Bonus expiry is unpublished.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Use the self-serve API link on the grants page and make the qualifying payment.
+- Overage: Further calls use paid funds at catalog rates. Automatic recharge behavior is unpublished.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://inference.net/grants/)
+
+<a id="inference-net-oss"></a>
+
+### Inference.net Open-source compute grant
+
+- Reported allowance: Up to USD 10,000 on approval. Expiry depends on the award.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Developers and researchers submit their open-source project through the grant application form.
+- Overage: Post-grant charging is unspecified. Check the award terms and account billing settings.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://inference.net/grants/)
+
+<a id="baseten-startups"></a>
+
+### Baseten Startup Model API credits
+
+- Reported allowance: Up to USD 2,500 in Model API credit on approval. Check the award for expiry.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Apply through the startup program and request Model API credits. The larger compute award has different coverage.
+- Overage: Automatic cutoff is unconfirmed. Check the grant agreement and workspace billing settings.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://www.baseten.co/talk-to-us/startup-program/)
+
+<a id="upstage-startups"></a>
+
+### Upstage Startup Solar API credits
+
+- Reported allowance: USD 1,000 for eligible Solar API models, valid for 90 days from approval.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Apply with company details through the startup program for Solar Pro 4 and Solar Mini 4.5.
+- Overage: The program moves to standard billing with notice after the promotional credit period. Check the notice before continuing calls.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://www.upstage.ai/startups)
+
+<a id="aws-activate"></a>
+
+### Amazon Web Services Activate credits for Bedrock
+
+- Reported allowance: Award size and expiry depend on the approved Activate package. Grants cover eligible third-party models on Bedrock.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Apply through AWS Activate, then inspect the credit and expiry in the receiving AWS billing account. Enable eligible Bedrock model access.
+- Overage: AWS bills uncovered services and usage exceeding the remaining eligible credits or incurred after expiry.
+- Notes: Use the linked provider documentation for current model eligibility and account limits.
+- Official sources: [Source 1](https://aws.amazon.com/startups/credits), [Source 2](https://aws.amazon.com/blogs/startups/aws-activate-credits-now-accepted-for-third-party-models-on-amazon-bedrock/)
 
 ## Pending review
 

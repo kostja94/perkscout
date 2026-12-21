@@ -121,18 +121,20 @@
       "multimodal"
     ],
     "offer": "ongoing",
-    "allowance": "Free input/output for selected models, subject to model-specific quotas.",
+    "allowance": "Selected models have free input and output with model-specific minute and daily limits. Check the active project in AI Studio.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Free-tier quotas apply; enabling billing changes applicable rates.",
+    "eligibility": "Create a project API key in Google AI Studio in a supported region. Age and model restrictions apply.",
+    "overage": "Free-tier calls above the project limit are rate-limited. A project switched to paid billing uses the paid rates.",
     "notes": "Google account/project required. Supported regions, age restrictions and model availability apply. Free-tier content may be used to improve products. Multimodal input support does not mean every image/audio/video generation API is free.",
     "sources": [
       "https://ai.google.dev/gemini-api/docs/pricing",
-      "https://ai.google.dev/gemini-api/docs/billing"
+      "https://ai.google.dev/gemini-api/docs/billing",
+      "https://aistudio.google.com/apikey",
+      "https://ai.google.dev/gemini-api/docs/rate-limits"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-21",
     "provider": "Google",
     "product": "Gemini API"
   },
@@ -174,18 +176,21 @@
     "categories": [
       "llm"
     ],
-    "offer": "ongoing",
-    "allowance": "Selected models with a listed :free variant; limits and availability vary.",
+    "offer": "recurring",
+    "allowance": "Up to 20 free requests per minute and 50 per day. Purchasing at least USD 10 in credits raises the daily free-model limit to 1,000.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
+    "eligibility": "Generate an OpenRouter API key and select openrouter/free or an explicit :free model.",
+    "overage": "Excess free requests are rate-limited. Routing to a paid model or paid fallback can consume purchased credits.",
     "notes": "Only models with a free catalog entry qualify. Paid fallbacks can incur charges; use only free fallbacks or openrouter/free.",
     "sources": [
-      "https://openrouter.ai/docs/guides/routing/model-variants/free"
+      "https://openrouter.ai/docs/guides/routing/model-variants/free",
+      "https://openrouter.ai/settings/keys",
+      "https://openrouter.ai/docs/faq",
+      "https://openrouter.ai/docs/api/reference/limits"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-21",
     "provider": "OpenRouter",
     "product": "OpenRouter API"
   },
@@ -196,18 +201,19 @@
       "llm"
     ],
     "offer": "ongoing",
-    "allowance": "Official announcement offers free API calls; account limits apply.",
+    "allowance": "GLM-4.7-Flash text inference has zero token cost, subject to account limits. No fixed end date published.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
+    "eligibility": "Create a BigModel China API key and specify glm-4.7-flash.",
+    "overage": "Free model calls are subject to rate limits. Other models and separately priced tools can incur charges.",
     "notes": "China-based BigModel platform. Text input/output; phone and identity requirements need confirmation. GLM-4.5-Flash has been superseded.",
     "sources": [
       "https://www.zhipuai.cn/zh/news/148",
-      "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash"
+      "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash",
+      "https://bigmodel.cn/usercenter/proj-mgmt/apikeys"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-21",
     "provider": "Zhipu AI",
     "product": "BigModel API"
   },
@@ -1550,11 +1556,12 @@
     "allowance": "CNY 15 after first top-up, valid for three months from issue.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "China platform only. Complete individual or enterprise verification and make a first top-up before claiming the voucher.",
+    "eligibility": "On the China platform, complete identity verification, make the first top-up (minimum CNY 10) and claim the voucher in the account console.",
     "overage": "Eligible usage draws on the voucher first, then the cash balance. Insufficient balance returns HTTP 429.",
-    "notes": "Registration alone does not qualify. Check the console for eligible models. Search fees may be separate.",
+    "notes": "The voucher covers Kimi K3.1 Pro. The Highspeed variant is excluded. Search fees may be separate.",
     "sources": [
-      "https://www.kimi.com/en/help/kimi-api/api-free-trial"
+      "https://www.kimi.com/en/help/kimi-api/api-free-trial",
+      "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart"
     ],
     "status": "verified",
     "checked_on": "2026-12-21",
@@ -2194,5 +2201,527 @@
     "checked_on": "2026-11-09",
     "provider": "Outcrawl",
     "product": "Outcrawl"
+  },
+  {
+    "id": "vercel-ai-gateway",
+    "name": "Vercel AI Gateway",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "USD 5 per team per month, starting with its first request.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Create an AI Gateway key in the team dashboard and call an eligible free-tier model. Examples include meta/muse-ember and spacexai/grok-4.1-fast-reasoning. Check the free-tier filter for the exact model version. Hosting Pro alone does not purchase Gateway credits.",
+    "overage": "Wait for refresh when the free balance runs out. Purchasing Gateway credits ends the recurring grant and enables paid usage.",
+    "notes": "The team shares one grant across eligible models.",
+    "sources": [
+      "https://vercel.com/docs/ai-gateway/pricing",
+      "https://vercel.com/ai-gateway/models?freeTier=true"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Vercel",
+    "product": "AI Gateway"
+  },
+  {
+    "id": "vercel-nemotron-free",
+    "name": "Vercel AI Gateway free Nemotron endpoint",
+    "categories": [
+      "llm"
+    ],
+    "offer": "ongoing",
+    "allowance": "Zero-priced developer inference on nvidia/nemotron-3.5-lightning-free. No fixed end date published.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Use a team Gateway key with the exact free model ID. Inputs and outputs are retained by the provider.",
+    "overage": "The listed endpoint has zero token cost. Other model routes and paid Gateway features have separate prices.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://vercel.com/ai-gateway/models/nvidia/nemotron-3.5-lightning-free"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Vercel",
+    "product": "AI Gateway free Nemotron endpoint"
+  },
+  {
+    "id": "cloudflare-workers-ai",
+    "name": "Cloudflare Workers AI",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "10,000 neurons per account per day on Free and Paid. Resets at 00:00 UTC.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Create an account API token with Workers AI access and call the REST endpoint using the account ID.",
+    "overage": "Free requests fail after the allowance. Workers Paid bills USD 0.011 per additional 1,000 neurons.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://developers.cloudflare.com/workers-ai/get-started/rest-api/",
+      "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Cloudflare",
+    "product": "Workers AI"
+  },
+  {
+    "id": "netlify-ai-gateway",
+    "name": "Netlify AI Gateway",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "The credit-based Free plan includes 300 shared team credits monthly. Eligible AI inference consumes 180 credits per USD of model usage.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Deploy the project to production at least once and use the linked project credentials through Netlify's documented Gateway workflow.",
+    "overage": "Free team projects pause when credits run out. Paid plans can buy credits and may enable auto-recharge.",
+    "notes": "Builds, bandwidth and other Netlify services draw from the same team pool.",
+    "sources": [
+      "https://docs.netlify.com/build/ai-gateway/overview/",
+      "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/pricing-for-ai-features/",
+      "https://www.netlify.com/pricing/personal-vs-free/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Netlify",
+    "product": "AI Gateway"
+  },
+  {
+    "id": "groqcloud",
+    "name": "GroqCloud Free",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "Organization-wide, model-specific limits across minute and daily windows. See the console for the current request and token limits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Generate a GroqCloud API key on the Free plan.",
+    "overage": "Requests exceeding the rate limit return HTTP 429. Paid usage requires a paid plan.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://console.groq.com/keys",
+      "https://console.groq.com/docs/rate-limits"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Groq",
+    "product": "GroqCloud Free"
+  },
+  {
+    "id": "modelscope-inference",
+    "name": "ModelScope API Inference",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "Up to 2,000 calls per day across supported models, with lower per-model limits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Create a ModelScope access token and select a model supporting API Inference.",
+    "overage": "The published allowance does not establish the billing behavior of every provider-backed route. Check the selected route before enabling paid inference.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://modelscope.cn/my/myaccesstoken",
+      "https://modelscope.cn/posts/1409"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "ModelScope",
+    "product": "API Inference"
+  },
+  {
+    "id": "siliconflow-free",
+    "name": "SiliconFlow Free inference models (China)",
+    "categories": [
+      "llm"
+    ],
+    "offer": "ongoing",
+    "allowance": "Zero-priced models carry account and model rate limits. No fixed end date published.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Complete real-name verification on the China platform, generate an API key and select a free model.",
+    "overage": "Free models are rate-limited. Calling a priced model incurs its listed charge.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://cloud.siliconflow.cn/account/ak",
+      "https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "SiliconFlow",
+    "product": "Free inference models (China)"
+  },
+  {
+    "id": "cohere-trial-key",
+    "name": "Cohere Trial API key",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "Trial keys generally allow 1,000 calls per month, with endpoint-specific limits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Create a trial key in the Cohere dashboard for evaluation and development.",
+    "overage": "Trial traffic is rate-limited. Production keys have separate pricing.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://dashboard.cohere.com/api-keys",
+      "https://docs.cohere.com/docs/cohere-faqs"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Cohere",
+    "product": "Trial API key"
+  },
+  {
+    "id": "sambanova-cloud",
+    "name": "SambaNova Cloud Free",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "Free preview limits vary by model. GPT-OSS-120B allows 20 requests and 200,000 tokens per day.",
+    "registration": "required",
+    "credit_card": "not-required",
+    "eligibility": "Create a Cloud account and a free API key without adding a payment method.",
+    "overage": "Free requests are rate-limited. Adding a payment method switches the account to Developer billing.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://cloud.sambanova.ai/",
+      "https://docs.sambanova.ai/docs/en/models/rate-limits"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "SambaNova",
+    "product": "Cloud Free"
+  },
+  {
+    "id": "nvidia-build",
+    "name": "NVIDIA Build developer API",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "Free evaluation access on selected hosted endpoints. A universal grant amount and expiry are unpublished.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Sign in to the NVIDIA developer catalog, select a hosted model and generate an API key for development.",
+    "overage": "Free access is limited. Consult the selected endpoint for exhaustion behavior and production licensing.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://build.nvidia.com/explore/discover?modal=api-key"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "NVIDIA",
+    "product": "Build developer API"
+  },
+  {
+    "id": "tencent-tokenhub",
+    "name": "Tencent Cloud TokenHub new-user trial",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "Up to 1 million text-model tokens under the event through December 31, 2026. Claimed quotas last one year.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Claim the new-user trial in Model Square. First use can claim eligible models automatically. Check the main account's shared balance before summing model grants.",
+    "overage": "Without postpaid billing, service stops at exhaustion. With postpaid enabled, subsequent use is billed.",
+    "notes": "The campaign claim deadline and the validity of an issued grant are separate.",
+    "sources": [
+      "https://cloud.tencent.com/document/product/1823/130053"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Tencent Cloud",
+    "product": "TokenHub new-user trial",
+    "ends_on": "2027-01-01"
+  },
+  {
+    "id": "aliyun-model-studio",
+    "name": "Alibaba Cloud Model Studio free inference (Beijing)",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "Typically 1 million tokens per eligible model for 90 days. The clock starts at the latest applicable activation, release or approval date.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Activate Model Studio in mainland China (Beijing). Check each model's automatic grant in the console and create a regional API key.",
+    "overage": "Excess calls are billed by default. Enable the model's stop-on-exhaustion switch before quota runs out to reject further calls.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://help.aliyun.com/zh/model-studio/new-free-quota/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Alibaba Cloud",
+    "product": "Model Studio free inference (Beijing)"
+  },
+  {
+    "id": "volcengine-ark",
+    "name": "Volcengine Ark free inference",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "Model-specific trial quotas for online token inference. Check the console for grant size and expiry.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Open Ark in the Beijing console, check the eligible model and enable free-quota-only mode for the relevant inference service.",
+    "overage": "Trial calls stop at exhaustion unless the account activates paid inference. Free-quota-only mode stops eligible inference near exhaustion. Paid inference, tools and cache storage may incur separate charges.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://console.volcengine.com/ark/region%3Acn-beijing/docs/free-inference-quota",
+      "https://console.volcengine.com/ark/region%3Acn-beijing/docs/free-tokens-only-mode"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Volcengine",
+    "product": "Ark free inference"
+  },
+  {
+    "id": "baidu-qianfan",
+    "name": "Baidu AI Cloud Qianfan new-user inference",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "The documented promotion grants 1 million tokens per listed model for three months. Check the console for the active model list and expiry.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Activate eligible online inference in the Qianfan console under the published new-user terms.",
+    "overage": "Automatic cutoff after exhaustion is unconfirmed. Verify postpaid status in Qianfan before using the last tokens.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3mh3fw81w"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Baidu AI Cloud",
+    "product": "Qianfan new-user inference"
+  },
+  {
+    "id": "cerebras-trial",
+    "name": "Cerebras Inference trial",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "USD 5 of inference credit valid for 30 days.",
+    "registration": "required",
+    "credit_card": "required",
+    "eligibility": "Create a Cerebras Cloud account, verify a payment method and generate an inference API key.",
+    "overage": "Trial inference stops at exhaustion until additional credit is purchased.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://cloud.cerebras.ai/",
+      "https://inference-docs.cerebras.ai/support/rate-limits"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Cerebras",
+    "product": "Inference trial"
+  },
+  {
+    "id": "sarvam-signup",
+    "name": "Sarvam AI Model APIs signup credit",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "INR 100 once per verified signup, shared across APIs. Credits do not expire.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Verify the account in the Sarvam dashboard and generate a Model API key.",
+    "overage": "After exhaustion, add credits or upgrade in the dashboard to continue.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://indus.sarvam.ai/",
+      "https://docs.sarvam.ai/api/getting-started/pricing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Sarvam AI",
+    "product": "Model APIs signup credit"
+  },
+  {
+    "id": "nebius-token-factory",
+    "name": "Nebius Token Factory trial",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "New accounts receive trial credits. The public billing guide does not specify a universal amount or expiry.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Create a Token Factory account and inspect the grant in Billing before creating a key.",
+    "overage": "A negative balance causes API errors. Optional automatic top-up charges the configured payment method.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://docs.tokenfactory.nebius.com/other-capabilities/billing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Nebius",
+    "product": "Token Factory trial"
+  },
+  {
+    "id": "openai-data-sharing",
+    "name": "OpenAI API data-sharing incentive",
+    "categories": [
+      "llm"
+    ],
+    "offer": "recurring",
+    "allowance": "Two model groups have separate daily token pools. Build gets 250,000 and 2.5 million. Launch and Grow get 1 million and 10 million. Resets at 00:00 UTC.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "An eligible organization owner with a positive balance opts participating projects into sharing API inputs and outputs in Data Controls.",
+    "overage": "The entire request crossing its group's daily limit is billed at standard rates. Subsequent usage in that group is billed until reset.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://platform.openai.com/settings/organization/data-controls/sharing",
+      "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "OpenAI",
+    "product": "API data-sharing incentive"
+  },
+  {
+    "id": "huggingface-compute",
+    "name": "Hugging Face Subscription compute credits",
+    "categories": [
+      "llm",
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "PRO includes USD 2 monthly. Team and Enterprise get USD 2 per seat monthly, pooled. The credit is shared with other compute services.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Use a Hugging Face token with routed inference. Specify the billed organization to use its pool. Free accounts receive no included credits.",
+    "overage": "Additional usage uses paid credits or pay-as-you-go billing according to account settings.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://huggingface.co/settings/tokens",
+      "https://huggingface.co/docs/inference-providers/main/pricing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Hugging Face",
+    "product": "Subscription compute credits"
+  },
+  {
+    "id": "inference-net-welcome",
+    "name": "Inference.net First-payment bonus",
+    "categories": [
+      "llm"
+    ],
+    "offer": "trial",
+    "allowance": "USD 5 once on the first eligible payment. Pay-as-you-go starts at USD 10. Bonus expiry is unpublished.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Use the self-serve API link on the grants page and make the qualifying payment.",
+    "overage": "Further calls use paid funds at catalog rates. Automatic recharge behavior is unpublished.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://inference.net/grants/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Inference.net",
+    "product": "First-payment bonus"
+  },
+  {
+    "id": "inference-net-oss",
+    "name": "Inference.net Open-source compute grant",
+    "categories": [
+      "llm"
+    ],
+    "offer": "application",
+    "allowance": "Up to USD 10,000 on approval. Expiry depends on the award.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Developers and researchers submit their open-source project through the grant application form.",
+    "overage": "Post-grant charging is unspecified. Check the award terms and account billing settings.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://inference.net/grants/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Inference.net",
+    "product": "Open-source compute grant"
+  },
+  {
+    "id": "baseten-startups",
+    "name": "Baseten Startup Model API credits",
+    "categories": [
+      "llm"
+    ],
+    "offer": "application",
+    "allowance": "Up to USD 2,500 in Model API credit on approval. Check the award for expiry.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Apply through the startup program and request Model API credits. The larger compute award has different coverage.",
+    "overage": "Automatic cutoff is unconfirmed. Check the grant agreement and workspace billing settings.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://www.baseten.co/talk-to-us/startup-program/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Baseten",
+    "product": "Startup Model API credits"
+  },
+  {
+    "id": "upstage-startups",
+    "name": "Upstage Startup Solar API credits",
+    "categories": [
+      "llm"
+    ],
+    "offer": "application",
+    "allowance": "USD 1,000 for eligible Solar API models, valid for 90 days from approval.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Apply with company details through the startup program for Solar Pro 4 and Solar Mini 4.5.",
+    "overage": "The program moves to standard billing with notice after the promotional credit period. Check the notice before continuing calls.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://www.upstage.ai/startups"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Upstage",
+    "product": "Startup Solar API credits"
+  },
+  {
+    "id": "aws-activate",
+    "name": "Amazon Web Services Activate credits for Bedrock",
+    "categories": [
+      "llm",
+      "cloud-credits"
+    ],
+    "offer": "application",
+    "allowance": "Award size and expiry depend on the approved Activate package. Grants cover eligible third-party models on Bedrock.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Apply through AWS Activate, then inspect the credit and expiry in the receiving AWS billing account. Enable eligible Bedrock model access.",
+    "overage": "AWS bills uncovered services and usage exceeding the remaining eligible credits or incurred after expiry.",
+    "notes": "Use the linked provider documentation for current model eligibility and account limits.",
+    "sources": [
+      "https://aws.amazon.com/startups/credits",
+      "https://aws.amazon.com/blogs/startups/aws-activate-credits-now-accepted-for-third-party-models-on-amazon-bedrock/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Amazon Web Services",
+    "product": "Activate credits for Bedrock"
   }
 ]
