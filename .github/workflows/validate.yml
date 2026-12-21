@@ -42,7 +42,10 @@ jobs:
         with:
           branch: automation/refresh-catalog-readme
           base: ${{ github.event.repository.default_branch }}
-          add-paths: README.md
+          add-paths: |
+            README.md
+            CATALOG.md
+            AUDIT.md
           title: Refresh catalog review status
           commit-message: Refresh catalog review status
           body: Review the offers moved out of the active catalog. Update review dates only after checking official sources.

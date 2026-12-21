@@ -133,11 +133,7 @@
         "awesome-ai-tools"
       ],
       "offer_ids": [
-        "brightdata",
-        "brightdata-mcp",
-        "brightdata-browser",
-        "brightdata-unlocker",
-        "brightdata-scraper"
+        "brightdata"
       ]
     },
     {
@@ -148,7 +144,7 @@
       ],
       "offer_ids": [
         "brightdata-agent-browser",
-        "brightdata-browser"
+        "brightdata"
       ]
     },
     {

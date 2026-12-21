@@ -17,7 +17,9 @@
       "https://www.tavily.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Tavily",
+    "product": "Tavily"
   },
   {
     "id": "exa",
@@ -38,7 +40,9 @@
       "https://exa.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Exa",
+    "product": "Exa"
   },
   {
     "id": "firecrawl",
@@ -59,7 +63,9 @@
       "https://www.firecrawl.dev/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Firecrawl",
+    "product": "Firecrawl"
   },
   {
     "id": "jina-reader",
@@ -79,7 +85,9 @@
       "https://jina.ai/reader/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Jina AI",
+    "product": "Reader"
   },
   {
     "id": "jina-key",
@@ -101,7 +109,9 @@
       "https://jina.ai/reader/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Jina AI",
+    "product": "Search Foundation"
   },
   {
     "id": "gemini",
@@ -122,7 +132,9 @@
       "https://ai.google.dev/gemini-api/docs/billing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Google",
+    "product": "Gemini API"
   },
   {
     "id": "google-ai-pro-cloud-credit",
@@ -130,7 +142,8 @@
     "categories": [
       "llm",
       "multimodal",
-      "subscription-perks"
+      "subscription-perks",
+      "cloud-credits"
     ],
     "offer": "recurring",
     "allowance": "Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year.",
@@ -148,7 +161,12 @@
       "https://antigravity.google/docs/gemini-api/"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Google",
+    "product": "Google AI Pro",
+    "clients": [
+      "Antigravity CLI"
+    ]
   },
   {
     "id": "openrouter",
@@ -167,7 +185,9 @@
       "https://openrouter.ai/docs/guides/routing/model-variants/free"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "OpenRouter",
+    "product": "OpenRouter API"
   },
   {
     "id": "glm-flash",
@@ -187,7 +207,9 @@
       "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Zhipu AI",
+    "product": "BigModel API"
   },
   {
     "id": "bocha",
@@ -207,7 +229,9 @@
       "https://open.bochaai.com/"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Bocha",
+    "product": "Bocha Search API"
   },
   {
     "id": "searchx",
@@ -226,7 +250,9 @@
       "https://searchx.dev"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "SearchX",
+    "product": "SearchX"
   },
   {
     "id": "unsearch",
@@ -245,7 +271,9 @@
       "https://unsearch.dev"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "UnSearch",
+    "product": "UnSearch"
   },
   {
     "id": "nimble",
@@ -266,7 +294,9 @@
       "https://www.nimbleway.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Nimble",
+    "product": "Nimble"
   },
   {
     "id": "you",
@@ -286,7 +316,9 @@
       "https://you.com/docs/agents/mcp-server"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "You.com",
+    "product": "You.com MCP"
   },
   {
     "id": "parallel",
@@ -307,7 +339,9 @@
       "https://parallel.ai/blog/free-tier-parallel"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Parallel",
+    "product": "Parallel Developer API"
   },
   {
     "id": "linkup",
@@ -329,26 +363,49 @@
       "https://www.linkup.so/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Linkup",
+    "product": "Linkup"
   },
   {
     "id": "brightdata",
-    "name": "Bright Data SERP API",
+    "name": "Bright Data shared account credits",
     "categories": [
-      "web-search"
+      "web-search",
+      "web-scraping",
+      "url-fetch",
+      "browser-infrastructure"
     ],
     "offer": "recurring",
-    "allowance": "5,000 SERP requests/records per month.",
+    "allowance": "5,000 credits per account each month, shared across supported products and MCP. The balance resets on the first of the month.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "Product-specific SERP free tier, not a universal monthly grant for every Bright Data API. Pay-as-you-go pricing and spend limits are separate.",
+    "eligibility": "New Bright Data accounts receive the free tier without a payment card. Team members share the account balance.",
+    "overage": "Without deposited funds, requests stop when credits run out. Funded accounts can incur usage charges.",
+    "notes": "Unused credits do not roll over. Proxy products are excluded. The separate Agent Browser trial is under review.",
     "sources": [
-      "https://brightdata.com/pricing/serp"
+      "https://brightdata.com/blog/comparison/bright-data-cli-vs-python-sdk",
+      "https://docs.brightdata.com/products/mcp-server/overview",
+      "https://brightdata.com/blog/web-data/best-free-web-scrapers"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-12-21",
+    "provider": "Bright Data",
+    "product": "Account free tier",
+    "aliases": [
+      "brightdata-mcp",
+      "brightdata-browser",
+      "brightdata-unlocker",
+      "brightdata-scraper"
+    ],
+    "routes": {
+      "SERP API": "1 credit per request",
+      "Web Unlocker": "1 credit per request",
+      "Web Scraper API": "1 credit per record",
+      "Scraper Studio": "1 credit per page load",
+      "Browser API": "5 credits per MB",
+      "MCP Server": "Uses the same account balance"
+    }
   },
   {
     "id": "searlo",
@@ -367,7 +424,9 @@
       "https://searlo.tech/pricing"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Searlo",
+    "product": "Searlo"
   },
   {
     "id": "brave",
@@ -388,7 +447,9 @@
       "https://brave.com/blog/most-powerful-search-api-for-ai/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Brave",
+    "product": "Brave Search API"
   },
   {
     "id": "youtube",
@@ -407,7 +468,9 @@
       "https://developers.google.com/youtube/v3/getting-started"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Google",
+    "product": "YouTube"
   },
   {
     "id": "serpapi",
@@ -427,7 +490,9 @@
       "https://serpapi.github.io/serpapi-pyconza-hackathon-2026/index.html"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "SerpApi",
+    "product": "SerpApi"
   },
   {
     "id": "serper",
@@ -446,7 +511,9 @@
       "https://serper.dev/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Serper",
+    "product": "Serper"
   },
   {
     "id": "llmlayer",
@@ -465,7 +532,9 @@
       "https://llmlayer.com"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "LLMLayer",
+    "product": "LLMLayer"
   },
   {
     "id": "google-cse",
@@ -485,7 +554,9 @@
     ],
     "status": "verified",
     "checked_on": "2026-12-21",
-    "ends_on": "2027-01-01"
+    "ends_on": "2027-01-01",
+    "provider": "Google",
+    "product": "Programmable Search Engine"
   },
   {
     "id": "perplexity",
@@ -504,7 +575,9 @@
       "https://docs.perplexity.ai/docs/getting-started/pricing"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Perplexity",
+    "product": "Search API"
   },
   {
     "id": "fal",
@@ -523,7 +596,9 @@
       "https://fal.ai"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "fal.ai",
+    "product": "fal.ai"
   },
   {
     "id": "unifuncs",
@@ -544,7 +619,9 @@
       "https://unifuncs.com"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "UniFuncs",
+    "product": "UniFuncs"
   },
   {
     "id": "you-signup",
@@ -566,7 +643,9 @@
       "https://about.you.com/pricing"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "You.com",
+    "product": "You.com API"
   },
   {
     "id": "parallel-mcp",
@@ -587,7 +666,9 @@
       "https://parallel.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Parallel",
+    "product": "Parallel Personal MCP"
   },
   {
     "id": "keenable",
@@ -609,7 +690,9 @@
       "https://docs.keenable.ai/credits"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Keenable",
+    "product": "Keenable Search API"
   },
   {
     "id": "keenable-keyless",
@@ -631,7 +714,9 @@
       "https://keenable.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Keenable",
+    "product": "Keenable Search API"
   },
   {
     "id": "search1",
@@ -653,7 +738,9 @@
       "https://s1.dev/docs/essentials/credits-and-limits"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Search1API",
+    "product": "Search1API"
   },
   {
     "id": "gemini-grounding",
@@ -674,7 +761,9 @@
       "https://ai.google.dev/gemini-api/docs/google-search"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Google",
+    "product": "Gemini API"
   },
   {
     "id": "claude-search",
@@ -694,7 +783,9 @@
       "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Anthropic",
+    "product": "Claude API"
   },
   {
     "id": "openai-search",
@@ -714,7 +805,9 @@
       "https://developers.openai.com/api/docs/pricing"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "OpenAI",
+    "product": "OpenAI API"
   },
   {
     "id": "xai-search",
@@ -734,7 +827,9 @@
       "https://docs.x.ai/developers/pricing"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "xAI",
+    "product": "xAI API"
   },
   {
     "id": "glm-search",
@@ -755,7 +850,9 @@
       "https://docs.bigmodel.cn/cn/guide/tools/web-search"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Zhipu AI",
+    "product": "BigModel API"
   },
   {
     "id": "mistral-search",
@@ -776,7 +873,9 @@
       "https://docs.mistral.ai/inference/pricing"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Mistral AI",
+    "product": "Mistral Agents API"
   },
   {
     "id": "bing-search",
@@ -795,7 +894,9 @@
       "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement"
     ],
     "status": "retired",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Microsoft",
+    "product": "Bing Search APIs"
   },
   {
     "id": "gemini-grounding-free",
@@ -816,7 +917,9 @@
       "https://ai.google.dev/gemini-api/docs/google-search"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Google",
+    "product": "Gemini API"
   },
   {
     "id": "openrouter-search",
@@ -836,7 +939,9 @@
       "https://openrouter.ai/docs/guides/features/plugins/web-search"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "OpenRouter",
+    "product": "OpenRouter API"
   },
   {
     "id": "ceramic",
@@ -856,28 +961,9 @@
       "https://docs.ceramic.ai/api/search/quickstart"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
-  },
-  {
-    "id": "brightdata-mcp",
-    "name": "Bright Data MCP",
-    "categories": [
-      "web-search",
-      "web-scraping",
-      "url-fetch"
-    ],
-    "offer": "recurring",
-    "allowance": "5,000 MCP requests/month.",
-    "registration": "required",
-    "credit_card": "unknown",
-    "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "MCP route; do not add this to a SERP API quota without confirming account pool sharing.",
-    "sources": [
-      "https://brightdata.com/ai/mcp-server"
-    ],
-    "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Ceramic",
+    "product": "Ceramic Search"
   },
   {
     "id": "tinysearch",
@@ -896,7 +982,9 @@
       "https://www.tinyfish.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "TinyFish",
+    "product": "TinySearch"
   },
   {
     "id": "tinyfetch",
@@ -917,7 +1005,9 @@
       "https://www.tinyfish.ai/fetch"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "TinyFish",
+    "product": "TinyFetch"
   },
   {
     "id": "browserbase",
@@ -941,7 +1031,9 @@
       "https://docs.browserbase.com/platform/fetch/overview"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Browserbase",
+    "product": "Browserbase"
   },
   {
     "id": "browserbeam",
@@ -962,7 +1054,9 @@
       "https://browserbeam.com/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Browserbeam",
+    "product": "Browserbeam"
   },
   {
     "id": "apify",
@@ -982,7 +1076,9 @@
       "https://apify.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Apify",
+    "product": "Apify"
   },
   {
     "id": "scrapingbee",
@@ -1003,7 +1099,9 @@
       "https://www.scrapingbee.com/pricing/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "ScrapingBee",
+    "product": "ScrapingBee"
   },
   {
     "id": "scraperapi",
@@ -1024,7 +1122,9 @@
       "https://www.scraperapi.com/pricing/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "ScraperAPI",
+    "product": "ScraperAPI"
   },
   {
     "id": "browserless",
@@ -1045,7 +1145,9 @@
       "https://www.browserless.io/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Browserless",
+    "product": "Browserless"
   },
   {
     "id": "browser-use",
@@ -1064,7 +1166,9 @@
       "https://browser-use.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Browser Use",
+    "product": "Browser Use Cloud"
   },
   {
     "id": "hyperbrowser",
@@ -1085,7 +1189,9 @@
       "https://www.hyperbrowser.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Hyperbrowser",
+    "product": "Hyperbrowser"
   },
   {
     "id": "kernel",
@@ -1104,7 +1210,9 @@
       "https://www.kernel.sh/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Kernel",
+    "product": "Kernel"
   },
   {
     "id": "zyte",
@@ -1124,7 +1232,9 @@
       "https://www.zyte.com/pricing/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Zyte",
+    "product": "Zyte API"
   },
   {
     "id": "oxylabs",
@@ -1146,7 +1256,9 @@
       "https://oxylabs.io/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Oxylabs",
+    "product": "Web API"
   },
   {
     "id": "browse-ai",
@@ -1167,7 +1279,9 @@
       "https://help.browse.ai/en/articles/11429429-how-do-plans-and-pricing-work"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Browse AI",
+    "product": "Browse AI"
   },
   {
     "id": "lightpanda",
@@ -1186,7 +1300,9 @@
       "https://lightpanda.io/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Lightpanda",
+    "product": "Lightpanda Cloud"
   },
   {
     "id": "cloudflare-browser-run",
@@ -1207,7 +1323,9 @@
       "https://developers.cloudflare.com/browser-run/pricing/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Cloudflare",
+    "product": "Browser Run"
   },
   {
     "id": "doubao-search",
@@ -1227,7 +1345,9 @@
       "https://docs.volcengine.com/docs/ark/agent-plan-personal-search?lang=zh"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Volcengine",
+    "product": "Doubao Search"
   },
   {
     "id": "andi",
@@ -1248,7 +1368,9 @@
       "https://docs.andiai.com/"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Andi",
+    "product": "Andi Search API"
   },
   {
     "id": "algolia",
@@ -1268,7 +1390,9 @@
       "https://www.algolia.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Algolia",
+    "product": "Algolia"
   },
   {
     "id": "meilisearch",
@@ -1287,7 +1411,9 @@
       "https://www.meilisearch.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Meilisearch",
+    "product": "Meilisearch Cloud"
   },
   {
     "id": "voyage-ai",
@@ -1307,7 +1433,9 @@
       "https://docs.voyageai.com/docs/pricing"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Voyage AI",
+    "product": "Voyage AI API"
   },
   {
     "id": "builtwith",
@@ -1326,7 +1454,9 @@
       "https://api.builtwith.com/free-api"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "BuiltWith",
+    "product": "BuiltWith API"
   },
   {
     "id": "deepseek-search",
@@ -1347,7 +1477,9 @@
       "https://api-docs.deepseek.com/guides/search/"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "DeepSeek",
+    "product": "DeepSeek API"
   },
   {
     "id": "tencent-search",
@@ -1366,7 +1498,9 @@
       "https://cloud.tencent.com/document/product/1806/121798"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Tencent Cloud",
+    "product": "Web Search API"
   },
   {
     "id": "kimi-search",
@@ -1387,7 +1521,9 @@
       "https://www.kimi.com/en/help/kimi-api/api-free-trial"
     ],
     "status": "not-free",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Moonshot AI",
+    "product": "Kimi API"
   },
   {
     "id": "kimi-trial",
@@ -1406,7 +1542,9 @@
       "https://www.kimi.com/en/help/kimi-api/api-free-trial"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Moonshot AI",
+    "product": "Kimi API"
   },
   {
     "id": "baidu-search",
@@ -1426,7 +1564,9 @@
       "https://cloud.baidu.com/product/AI-SEARCH/campaign.html"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Baidu",
+    "product": "AI Search"
   },
   {
     "id": "liner",
@@ -1446,7 +1586,9 @@
       "https://liner.com/developers/docs/quick-start"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Liner",
+    "product": "Liner Search API"
   },
   {
     "id": "webpeel",
@@ -1467,7 +1609,9 @@
       "https://www.npmjs.com/package/webpeel"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "WebPeel",
+    "product": "WebPeel"
   },
   {
     "id": "consensus",
@@ -1487,7 +1631,9 @@
       "https://help.consensus.app/en/articles/17680317-how-to-connect-consensus-to-other-ai-tools"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Consensus",
+    "product": "Consensus API"
   },
   {
     "id": "octoparse",
@@ -1506,7 +1652,9 @@
       "https://www.octoparse.com/pricing"
     ],
     "status": "not-free",
-    "checked_on": "2026-11-06"
+    "checked_on": "2026-11-06",
+    "provider": "Octoparse",
+    "product": "Octoparse"
   },
   {
     "id": "ahrefs-test",
@@ -1526,7 +1674,9 @@
       "https://docs.ahrefs.com/en/api/docs/free-test-queries"
     ],
     "status": "pending",
-    "checked_on": null
+    "checked_on": null,
+    "provider": "Ahrefs",
+    "product": "Ahrefs API"
   },
   {
     "id": "felo-api",
@@ -1549,28 +1699,9 @@
       "https://openapi.felo.ai/docs"
     ],
     "status": "pending",
-    "checked_on": null
-  },
-  {
-    "id": "brightdata-browser",
-    "name": "Bright Data Browser API",
-    "categories": [
-      "browser-infrastructure",
-      "url-fetch",
-      "web-scraping"
-    ],
-    "offer": "recurring",
-    "allowance": "Free tier lists 1 GB/month (also labeled 5K credits/month).",
-    "registration": "required",
-    "credit_card": "not-required",
-    "eligibility": "Account/API activation required; confirm product-specific account eligibility.",
-    "overage": "Check billing and spend limits; paid usage is a separate choice.",
-    "notes": "Bandwidth is the relevant browser unit; do not convert 5K credits into 5K browser sessions. Confirm whether product grants share an account pool.",
-    "sources": [
-      "https://brightdata.com/pricing/scraping-browser"
-    ],
-    "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": null,
+    "provider": "Felo",
+    "product": "Felo API"
   },
   {
     "id": "brightdata-agent-browser",
@@ -1578,7 +1709,7 @@
     "categories": [
       "browser-infrastructure"
     ],
-    "offer": "none",
+    "offer": "trial",
     "allowance": "Free trial advertised, but its specific amount and recurring eligibility are not established.",
     "registration": "required",
     "credit_card": "not-required",
@@ -1590,47 +1721,9 @@
       "https://brightdata.com/pricing/scraping-browser"
     ],
     "status": "pending",
-    "checked_on": null
-  },
-  {
-    "id": "brightdata-unlocker",
-    "name": "Bright Data Web Unlocker",
-    "categories": [
-      "url-fetch",
-      "web-scraping"
-    ],
-    "offer": "recurring",
-    "allowance": "5,000 requests/month.",
-    "registration": "required",
-    "credit_card": "unknown",
-    "eligibility": "Account/API activation required; confirm product-specific account eligibility.",
-    "overage": "Check billing and spend limits; paid usage is a separate choice.",
-    "notes": "Product-specific monthly free tier. Do not sum quotas across Bright Data products without confirming account pool sharing.",
-    "sources": [
-      "https://brightdata.com/pricing/web-unlocker"
-    ],
-    "status": "verified",
-    "checked_on": "2026-11-06"
-  },
-  {
-    "id": "brightdata-scraper",
-    "name": "Bright Data Web Scraper API",
-    "categories": [
-      "web-scraping",
-      "url-fetch"
-    ],
-    "offer": "recurring",
-    "allowance": "5,000 records/month.",
-    "registration": "required",
-    "credit_card": "not-required",
-    "eligibility": "Register and activate the product; confirm eligible scrapers and account pool rules.",
-    "overage": "Paid plans meter successful records; configure spending limits.",
-    "notes": "Product-specific structured-data scraper tier. A record is not necessarily a page or request. Do not sum SERP, MCP, Unlocker and Scraper grants without verifying account pool sharing.",
-    "sources": [
-      "https://brightdata.com/pricing/web-scraper"
-    ],
-    "status": "verified",
-    "checked_on": "2026-11-06"
+    "checked_on": null,
+    "provider": "Bright Data",
+    "product": "Agent Browser"
   },
   {
     "id": "google-ai-ultra-5x",
@@ -1638,7 +1731,8 @@
     "categories": [
       "llm",
       "multimodal",
-      "subscription-perks"
+      "subscription-perks",
+      "cloud-credits"
     ],
     "offer": "recurring",
     "allowance": "Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant.",
@@ -1656,7 +1750,12 @@
       "https://antigravity.google/docs/gemini-api/"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Google",
+    "product": "Google AI Ultra",
+    "clients": [
+      "Antigravity CLI"
+    ]
   },
   {
     "id": "google-ai-ultra-20x",
@@ -1664,7 +1763,8 @@
     "categories": [
       "llm",
       "multimodal",
-      "subscription-perks"
+      "subscription-perks",
+      "cloud-credits"
     ],
     "offer": "recurring",
     "allowance": "Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant.",
@@ -1682,7 +1782,12 @@
       "https://antigravity.google/docs/gemini-api/"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Google",
+    "product": "Google AI Ultra",
+    "clients": [
+      "Antigravity CLI"
+    ]
   },
   {
     "id": "google-ai-ultra-agent-pilot",
@@ -1696,7 +1801,7 @@
     "allowance": "One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "In Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode or Pi, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible.",
+    "eligibility": "In a supported client, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible.",
     "overage": "At the monthly cap, switch to a Gemini API key to continue under API billing. Eligible [Ultra 5x](#google-ai-ultra-5x) or [Ultra 20x](#google-ai-ultra-20x) developer credits can cover eligible API usage.",
     "notes": "No API key is needed for plan sign-in. Requests follow Gemini API Unpaid Services terms. Prompts, code context, tool calls and responses may be used to improve Google products. Google advises against sending confidential enterprise code through this connection.",
     "sources": [
@@ -1705,7 +1810,18 @@
     ],
     "status": "verified",
     "checked_on": "2026-12-21",
-    "ends_on": "2027-01-10"
+    "ends_on": "2027-01-10",
+    "provider": "Google",
+    "product": "Google AI Ultra",
+    "clients": [
+      "Amp",
+      "fx",
+      "Hermes Agent",
+      "omp",
+      "OpenClaw",
+      "OpenCode",
+      "Pi"
+    ]
   },
   {
     "id": "openai-codex-for-oss",
@@ -1720,13 +1836,18 @@
     "credit_card": "unknown",
     "eligibility": "Maintainers of active open-source projects can apply. OpenAI reviews applications on a rolling basis and considers project adoption, ecosystem importance and evidence of ongoing maintenance.",
     "overage": "The fund sets each project grant individually. Check the award terms for its expiry and the receiving API organization for billing after the grant is exhausted.",
-    "notes": "Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately.",
+    "notes": "Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately. The Codex client tag refers to the included Pro subscription. Project API grants are approved separately.",
     "sources": [
       "https://openai.com/form/codex-for-oss/",
       "https://openai.com/form/codex-open-source-fund/"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "OpenAI",
+    "product": "Codex for Open Source",
+    "clients": [
+      "Codex"
+    ]
   },
   {
     "id": "chatgpt-pro-api",
@@ -1749,7 +1870,9 @@
       "https://chatgpt.com/settings/billing"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "OpenAI",
+    "product": "ChatGPT"
   },
   {
     "id": "chatgpt-business-api",
@@ -1772,7 +1895,9 @@
       "https://chatgpt.com/settings/billing"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "OpenAI",
+    "product": "ChatGPT"
   },
   {
     "id": "claude-individual-api",
@@ -1793,7 +1918,9 @@
       "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Anthropic",
+    "product": "Claude"
   },
   {
     "id": "claude-team-api",
@@ -1814,7 +1941,9 @@
       "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Anthropic",
+    "product": "Claude"
   },
   {
     "id": "google-cloud-welcome",
@@ -1834,7 +1963,9 @@
       "https://aistudio.google.com/docs/billing"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Google",
+    "product": "Google Cloud"
   },
   {
     "id": "lovable-workspace-grants",
@@ -1852,6 +1983,29 @@
     "sources": [
       "https://docs.lovable.dev/introduction/subscription-plans",
       "https://docs.lovable.dev/introduction/credits-and-usage"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21",
+    "provider": "Lovable",
+    "product": "Lovable"
+  },
+  {
+    "id": "lovable-referral",
+    "name": "Lovable referral rewards",
+    "provider": "Lovable",
+    "product": "Lovable",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "An inviter can earn up to 400 general workspace credits per qualifying referral. A new invitee receives 10 build-and-chat credits at signup.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "The new user must sign up through the workspace invite link. Their first paid plan must include at least 100 monthly credits and their first month must be paid. Later upgrades cannot qualify an initially ineligible referral.",
+    "overage": "After the referral award is used or expires, ordinary workspace plan limits and billing apply.",
+    "notes": "Monthly payments earn the inviter 100 credits on the first qualifying payment and 25 on each later qualifying payment up to the cap. Annual payment grants the remaining entitlement immediately. Each reward expires 12 months after issue. The invitee bonus covers building and chatting only.",
+    "sources": [
+      "https://docs.lovable.dev/introduction/referral-program"
     ],
     "status": "verified",
     "checked_on": "2026-12-21"
@@ -1875,7 +2029,9 @@
       "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "xAI",
+    "product": "Grok Bot"
   },
   {
     "id": "grok-bot-referral",
@@ -1896,7 +2052,9 @@
       "https://grok.com/dashboard/referrals"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "xAI",
+    "product": "Grok Bot"
   },
   {
     "id": "meta-muse-free",
@@ -1916,7 +2074,9 @@
       "https://www.meta.com/help/subscriptions/28153473374286914/"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Meta",
+    "product": "Meta Muse"
   },
   {
     "id": "meta-muse-paid",
@@ -1937,7 +2097,9 @@
       "https://www.meta.com/help/subscriptions/28153473374286914/"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Meta",
+    "product": "Meta Muse"
   },
   {
     "id": "manus-signup",
@@ -1957,7 +2119,9 @@
       "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Manus",
+    "product": "Manus"
   },
   {
     "id": "manus-daily",
@@ -1977,7 +2141,9 @@
       "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "Manus",
+    "product": "Manus"
   },
   {
     "id": "chatgpt-adobe-promo",
@@ -1997,7 +2163,13 @@
       "https://help.openai.com/en/articles/20001729-chatgpt-plus-and-pro-plugin-credit-promotions"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-21",
+    "provider": "OpenAI",
+    "product": "ChatGPT",
+    "clients": [
+      "ChatGPT",
+      "Codex"
+    ]
   },
   {
     "id": "outcrawl",
@@ -2019,6 +2191,8 @@
       "https://github.com/outcrawlai/scout"
     ],
     "status": "verified",
-    "checked_on": "2026-11-09"
+    "checked_on": "2026-11-09",
+    "provider": "Outcrawl",
+    "product": "Outcrawl"
   }
 ]

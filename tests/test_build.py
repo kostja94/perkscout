@@ -1,5 +1,9 @@
+import io
 import json
+import subprocess
+import sys
 import unittest
+from contextlib import redirect_stdout
 from datetime import date, timedelta
 from unittest.mock import patch
 
@@ -72,3 +76,97 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('**Recurring allowance:**', page)
         self.assertNotIn('Recurring free quota', page)
         self.assertNotIn('paid subscription required', build.offer_link(dict(self.row, categories=['llm'])))
+
+    def test_home_preserves_offer_links_without_copying_allowances(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        for row in rows:
+            row['allowance'] = f"Test allowance for {row['id']}"
+        home = build.render_home(rows)
+        catalog = build.render(rows)
+        for row in rows:
+            with self.subTest(offer=row['id']):
+                anchor = f'id="{row["id"]}"'
+                self.assertIn(anchor, home)
+                self.assertIn(anchor, catalog)
+                self.assertIn(f'CATALOG.md#{row["id"]}', home)
+                self.assertNotIn(row['allowance'], home)
+
+    def test_provider_and_task_indexes_cover_each_record(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        catalog = build.render(rows)
+        providers, tasks = catalog.split('## Providers\n', 1)[1].split('## Tasks\n', 1)
+        tasks = tasks.split('## Browse by conditions\n', 1)[0]
+        for row in rows:
+            link = f'](#{row["id"]})'
+            with self.subTest(offer=row['id']):
+                self.assertEqual(providers.count(link), 1)
+                for category in row['categories']:
+                    heading = build.CATEGORIES[category]
+                    section = tasks.split(f'## {heading}\n', 1)[1].split('\n## ', 1)[0]
+                    self.assertIn(link, section)
+
+    def test_audit_links_every_referenced_offer_to_catalog(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        audit = build.read_audit(rows)
+        page = build.render_audit(rows, audit)
+        for item in audit['items']:
+            for offer_id in item['offer_ids']:
+                with self.subTest(candidate=item['registry_id'], offer=offer_id):
+                    self.assertIn(f'CATALOG.md#{offer_id}', page)
+
+    def query(self, *filters):
+        output = subprocess.check_output(
+            [sys.executable, '-B', str(build.ROOT / 'scripts/build.py'), '--query', *filters],
+            cwd=build.ROOT,
+        )
+        return json.loads(output)
+
+    def test_cloud_credit_and_codex_filters(self):
+        google = self.query('--provider', 'Google', '--category', 'cloud-credits', '--status', 'all')
+        self.assertTrue({'google-cloud-welcome', 'google-ai-pro-cloud-credit', 'google-ai-ultra-5x',
+                         'google-ai-ultra-20x'} <= {r['id'] for r in google})
+        codex = self.query('--provider', 'OpenAI', '--client', 'Codex', '--status', 'all')
+        codex_ids = {r['id'] for r in codex}
+        self.assertIn('openai-codex-for-oss', codex_ids)
+        self.assertNotIn('chatgpt-pro-api', codex_ids)
+
+    def test_bright_data_aliases_and_agent_browser_trial(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        home, catalog = build.render_home(rows), build.render(rows)
+        for alias in ('brightdata-browser', 'brightdata-unlocker', 'brightdata-scraper', 'brightdata-mcp'):
+            with self.subTest(alias=alias):
+                results = self.query('--id', alias, '--status', 'all')
+                self.assertEqual([r['id'] for r in results], ['brightdata'])
+                self.assertIn(alias, results[0]['aliases'])
+                for page in (home, catalog):
+                    self.assertIn(f'id="{alias}"', page)
+        trial = self.query('--id', 'brightdata-agent-browser', '--status', 'pending')
+        self.assertEqual([(r['id'], r['offer']) for r in trial], [('brightdata-agent-browser', 'trial')])
+
+    def test_lovable_referral_is_separate_from_workspace_grant(self):
+        rows = self.query('--provider', 'Lovable', '--status', 'all')
+        self.assertTrue({'lovable-referral', 'lovable-workspace-grants'} <= {r['id'] for r in rows})
+
+    def test_old_readme_section_links(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        home = build.render_home(rows)
+        for section, target in [('web-search', 'CATALOG.md#web-search'),
+                                ('pending-review', 'CATALOG.md#pending-review'),
+                                ('search-and-fetch-audit-coverage', 'AUDIT.md')]:
+            with self.subTest(section=section):
+                self.assertIn(f'id="{section}"', home)
+                self.assertIn(target, home)
+
+    def test_default_query_excludes_offer_on_first_unavailable_day(self):
+        today = date.today()
+        expired = dict(self.row, id='expired', ends_on=today.isoformat())
+        active = dict(self.row, id='active', ends_on=(today + timedelta(days=1)).isoformat())
+        with patch.object(build.Path, 'read_text', return_value=json.dumps([expired, active])):
+            for filters, expected in [([], [('active', 'verified')]),
+                                      (['--status', 'pending'], [('expired', 'pending')])]:
+                with self.subTest(filters=filters), patch.object(sys, 'argv', ['build.py', '--query', *filters]):
+                    output = io.StringIO()
+                    with redirect_stdout(output):
+                        build.main()
+                    self.assertEqual([(r['id'], r['effective_status']) for r in json.loads(output.getvalue())],
+                                     expected)
