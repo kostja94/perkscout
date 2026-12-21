@@ -1708,6 +1708,27 @@
     "ends_on": "2027-01-10"
   },
   {
+    "id": "openai-codex-for-oss",
+    "name": "OpenAI Codex for Open Source",
+    "categories": [
+      "developer-tools",
+      "llm"
+    ],
+    "offer": "application",
+    "allowance": "OpenAI reviews API credit grants per project, up to $25,000 per approved project. Selected maintainers receive six months of ChatGPT Pro with Codex.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Maintainers of active open-source projects can apply. OpenAI reviews applications on a rolling basis and considers project adoption, ecosystem importance and evidence of ongoing maintenance.",
+    "overage": "The fund sets each project grant individually. Check the award terms for its expiry and the receiving API organization for billing after the grant is exhausted.",
+    "notes": "Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately.",
+    "sources": [
+      "https://openai.com/form/codex-for-oss/",
+      "https://openai.com/form/codex-open-source-fund/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-21"
+  },
+  {
     "id": "chatgpt-pro-api",
     "name": "ChatGPT Pro API credits",
     "categories": [

@@ -39,7 +39,7 @@ Subscription perks require a paid plan. For bundled API credits, card requiremen
 
 Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. When regenerated, entries move to pending review after 90 days or on a documented end date, whichever comes first. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
 
-68 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+69 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
 
 ## Web Search
 
@@ -177,6 +177,7 @@ Verified means the core offer was reviewed in official material on the listed da
 | Offer | Included allowance | Offer type | Registration | Credit card | Reviewed |
 |---|---|---|---|---|---|
 | [Kimi API first top-up voucher](#kimi-trial) | CNY 15 after first top-up, valid for three months from issue. | Application / promotion | Required | Unknown | 2026-12-21 |
+| [OpenAI Codex for Open Source](#openai-codex-for-oss) | OpenAI reviews API credit grants per project, up to $25,000 per approved project. Selected maintainers receive six months of ChatGPT Pro with Codex. | Application / promotion | Required | Unknown | 2026-12-21 |
 | [Google Gemini API](#gemini) | Free input/output for selected models, subject to model-specific quotas. | Ongoing free access | Required | Not required | 2026-11-06 |
 | [OpenRouter free models](#openrouter) | Selected models with a listed :free variant; limits and availability vary. | Ongoing free access | Required | Unknown | 2026-11-06 |
 | [Zhipu GLM-4.7-Flash](#glm-flash) | Official announcement offers free API calls; account limits apply. | Ongoing free access | Required | Unknown | 2026-11-06 |
@@ -239,6 +240,7 @@ Verified means the core offer was reviewed in official material on the listed da
 |---|---|---|---|---|---|
 | [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) | One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant. | Application / promotion | Required | Unknown | 2026-12-21 |
 | [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) | USD 25 in extra product usage per qualifying referral, up to 20 referrals per calendar month. Credits expire after one year. | Application / promotion | Required | Unknown | 2026-12-21 |
+| [OpenAI Codex for Open Source](#openai-codex-for-oss) | OpenAI reviews API credit grants per project, up to $25,000 per approved project. Selected maintainers receive six months of ChatGPT Pro with Codex. | Application / promotion | Required | Unknown | 2026-12-21 |
 | [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) | Weekly Grok Bot usage with paid Grok Build Pro, Pro+, Ultra or eligible Teams seats. Amount varies by plan. | Recurring allowance | Required | Unknown | 2026-12-21 |
 | [Lovable workspace grants](#lovable-workspace-grants) | 20 Cloud credits, 4 AI credits and 1 connector credit per workspace each month. | Recurring allowance | Required | Unknown | 2026-12-21 |
 | [Manus daily credits](#manus-daily) | 300 daily refresh credits. Free accounts can spend at most 1,500 daily refresh credits per month. | Recurring allowance | Required | Unknown | 2026-12-21 |
@@ -256,7 +258,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 - **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith)
 - **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data SERP API](#brightdata), [Brave Search API](#brave), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Bright Data MCP](#brightdata-mcp), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Bright Data Browser API](#brightdata-browser), [Bright Data Web Unlocker](#brightdata-unlocker), [Bright Data Web Scraper API](#brightdata-scraper), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl)
 - **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Serper](#serper), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
-- **Application / promotion:** [Kimi API first top-up voucher](#kimi-trial), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
+- **Application / promotion:** [Kimi API first top-up voucher](#kimi-trial), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 
 ## Offer details
 
@@ -961,6 +963,19 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: At the monthly cap, switch to a Gemini API key to continue under API billing. Eligible [Ultra 5x](#google-ai-ultra-5x) or [Ultra 20x](#google-ai-ultra-20x) developer credits can cover eligible API usage.
 - Notes: No API key is needed for plan sign-in. Requests follow Gemini API Unpaid Services terms. Prompts, code context, tool calls and responses may be used to improve Google products. Google advises against sending confidential enterprise code through this connection.
 - Official sources: [Source 1](https://aistudio.google.com/docs/google-ai-plan-in-other-apps), [Source 2](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+
+<a id="openai-codex-for-oss"></a>
+
+### OpenAI Codex for Open Source
+
+- Reported allowance: OpenAI reviews API credit grants per project, up to $25,000 per approved project. Selected maintainers receive six months of ChatGPT Pro with Codex.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Maintainers of active open-source projects can apply. OpenAI reviews applications on a rolling basis and considers project adoption, ecosystem importance and evidence of ongoing maintenance.
+- Overage: The fund sets each project grant individually. Check the award terms for its expiry and the receiving API organization for billing after the grant is exhausted.
+- Notes: Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately.
+- Official sources: [Source 1](https://openai.com/form/codex-for-oss/), [Source 2](https://openai.com/form/codex-open-source-fund/)
 
 <a id="chatgpt-pro-api"></a>
 
