@@ -1,32 +1,58 @@
----
-title: PerkScout
-description: Find developer benefits by provider, product or task.
-type: index
-date: 2026-11-06
----
-
 # PerkScout
 
-Find free APIs, subscription benefits and grants for developers. Each offer links to its eligibility rules, billing limits and official sources.
+**Find free APIs and get more from the developer subscriptions you already pay for.**
 
-| By company and product | By tool or task |
-|---|---|
-| [Browse providers and their products](CATALOG.md#providers) | [Browse tools by task](CATALOG.md#tasks) |
+See who qualifies, whether you can use your own API key, and what happens when a quota runs out.
 
-[Filter by signup and billing conditions](CATALOG.md#browse-by-conditions).
+**[Explore the catalog →](CATALOG.md#browse)** · [Check my subscription perks](CATALOG.md#subscription-perks)
 
-## For agents
+<a id="for-agents"></a>
+**For agents:** [Raw JSON catalog](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema and review rules](CONTRIBUTING.md) · [Query examples](#query-the-catalog)
 
-Read [the offer data](data/resources.json) or query current offers with Python 3.11+:
+Current offers: **102** · Providers: **75**. See official sources and review dates in each entry.
+
+## What happens if my script keeps running?
+
+**Cloudflare Workers AI** — Free requests fail after the allowance. Workers Paid bills USD 0.011 per additional 1,000 neurons.
+
+[See the free allowance and how to get an API token →](CATALOG.md#cloudflare-workers-ai)
+
+## Find an offer for your project
+
+| I want to… | Start here |
+| --- | --- |
+| Call a language model from my app | [LLM APIs](CATALOG.md#llm) |
+| Add search or read a web page | [Web search](CATALOG.md#web-search) · [URL fetching](CATALOG.md#url-fetch) |
+| Scrape a site or automate a browser | [Web scraping](CATALOG.md#web-scraping) · [Hosted browsers](CATALOG.md#browser-infrastructure) |
+| Check a plan I already pay for | [Subscription perks](CATALOG.md#subscription-perks) |
+| Fund infrastructure for a project | [Cloud credits](CATALOG.md#cloud-credits) |
+
+[Browse by provider](CATALOG.md#providers) · [Compare signup and billing conditions](CATALOG.md#browse-by-conditions)
+
+## How we check offers
+
+We check eligibility, allowances and billing terms against official sources and flag unknown conditions. Entries due for another check move to [pending review](CATALOG.md#pending-review).
+
+Found a new offer or a billing rule that changed? [Suggest an update with the official source](CONTRIBUTING.md).
+
+<a id="query-the-catalog"></a>
+<details>
+<summary>Query the catalog with Python</summary>
+
+From the repository root with Python 3.11+:
 
 ```sh
+python scripts/build.py --query --category llm --credit-card not-required
 python scripts/build.py --query --provider Google --client "Antigravity CLI"
-python scripts/build.py --query --category web-search --credit-card not-required
 ```
 
-Client filters match documented routes only. See each offer for which benefit applies.
+The CLI returns current offers by default. The [JSON file](data/resources.json) also includes historical records. To include those in a query, use `--status all` and inspect `effective_status`.
 
-[Pending review](CATALOG.md#pending-review) · [Search and fetch audit](AUDIT.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+The card filter means no **additional** card is required. Some offers require a paid subscription. Read `eligibility` and `overage` for the plan before concluding that calls stop at the limit. Client filters match documented access routes only.
+
+</details>
+
+[Search and fetch audit](AUDIT.md) · [MIT license](LICENSE)
 
 <details>
 <summary>Links from earlier catalog editions</summary>

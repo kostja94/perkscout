@@ -91,6 +91,23 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn(f'CATALOG.md#{row["id"]}', home)
                 self.assertNotIn(row['allowance'], home)
 
+    def test_home_feature_and_counts_follow_review_status(self):
+        example = dict(self.row, id='cloudflare-workers-ai', overage='Free requests stop.')
+        other = dict(self.row, id='other')
+        archived = dict(self.row, id='archived', provider='Archived provider', status='retired')
+        rows = [example, other, archived]
+        home = build.render_home(rows)
+        self.assertTrue(home.startswith('# PerkScout'))
+        self.assertIn('raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json', home)
+        self.assertIn('Current offers: **2** · Providers: **1**', home)
+        self.assertIn(example['overage'], home)
+        example['ends_on'] = date.today().isoformat()
+        home = build.render_home(rows)
+        self.assertIn('Current offers: **1** · Providers: **1**', home)
+        self.assertNotIn(example['overage'], home)
+        self.assertNotIn('What happens if my script keeps running?', home)
+        self.assertIn('id="cloudflare-workers-ai"', home)
+
     def test_provider_and_task_indexes_cover_each_record(self):
         rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
         catalog = build.render(rows)
