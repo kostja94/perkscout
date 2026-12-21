@@ -27,7 +27,7 @@ Scope: public-web search, URL retrieval, scraping, browser infrastructure and ad
 | Brave Search | [Brave Search API](CATALOG.md#brave) |
 | Brave Search API | [Brave Search API](CATALOG.md#brave) |
 | Bright Data | [Bright Data shared account credits](CATALOG.md#brightdata) |
-| Bright Data Agent Browser | [Bright Data Agent Browser](CATALOG.md#brightdata-agent-browser), [Bright Data shared account credits](CATALOG.md#brightdata) |
+| Bright Data Agent Browser | [Bright Data shared account credits](CATALOG.md#brightdata) |
 | Browse.ai | [Browse AI](CATALOG.md#browse-ai) |
 | Browser-Use | [Browser Use Cloud](CATALOG.md#browser-use) |
 | Browserbase | [Browserbase Free Plan](CATALOG.md#browserbase) |
@@ -42,7 +42,7 @@ Scope: public-web search, URL retrieval, scraping, browser infrastructure and ad
 | Dia Browser | no-free-api-established: Consumer browser; free download is not a developer Search/Fetch API grant. [Official source](https://www.diabrowser.com/) |
 | Doubao Search | [Doubao Search (豆包搜索)](CATALOG.md#doubao-search) |
 | Exa | [Exa](CATALOG.md#exa) |
-| Felo | [Felo Search and Fetch APIs](CATALOG.md#felo-api) |
+| Felo | [Felo v2 search-grounded chat and web extraction](CATALOG.md#felo-api) |
 | Firecrawl | [Firecrawl](CATALOG.md#firecrawl) |
 | Glean | no-free-api-established: Enterprise APIs are advertised; no standing public free API grant established. [Official source](https://www.glean.com/) |
 | GLM Web Search | [GLM Web Search](CATALOG.md#glm-search) |

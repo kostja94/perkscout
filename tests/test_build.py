@@ -130,18 +130,18 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('openai-codex-for-oss', codex_ids)
         self.assertNotIn('chatgpt-pro-api', codex_ids)
 
-    def test_bright_data_aliases_and_agent_browser_trial(self):
+    def test_bright_data_aliases_and_agent_browser_route(self):
         rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
         home, catalog = build.render_home(rows), build.render(rows)
-        for alias in ('brightdata-browser', 'brightdata-unlocker', 'brightdata-scraper', 'brightdata-mcp'):
+        for alias in ('brightdata-browser', 'brightdata-unlocker', 'brightdata-scraper', 'brightdata-mcp', 'brightdata-agent-browser'):
             with self.subTest(alias=alias):
                 results = self.query('--id', alias, '--status', 'all')
                 self.assertEqual([r['id'] for r in results], ['brightdata'])
                 self.assertIn(alias, results[0]['aliases'])
                 for page in (home, catalog):
                     self.assertIn(f'id="{alias}"', page)
-        trial = self.query('--id', 'brightdata-agent-browser', '--status', 'pending')
-        self.assertEqual([(r['id'], r['offer']) for r in trial], [('brightdata-agent-browser', 'trial')])
+        routes = self.query('--product', 'Agent Browser', '--status', 'all')
+        self.assertEqual([(r['id'], r['offer']) for r in routes], [('brightdata', 'recurring')])
 
     def test_lovable_referral_is_separate_from_workspace_grant(self):
         rows = self.query('--provider', 'Lovable', '--status', 'all')

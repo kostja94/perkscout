@@ -218,12 +218,12 @@
       "web-search"
     ],
     "offer": "application",
-    "allowance": "No guaranteed recurring free quota confirmed; promotional grants may be available.",
+    "allowance": "No current public grant amount or renewal schedule confirmed.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Registration required; phone, identity and regional restrictions not confirmed.",
-    "overage": "Prepaid service; the provider may stop service when the balance is insufficient.",
-    "notes": "Official terms describe prepaid usage and discretionary promotional credits. Contact support about grants; no fixed amount, reset, expiry or eligibility is promised there. The linked Feishu pricing page was inaccessible, so a quoted CNY 0.036/search price is not confirmed.",
+    "eligibility": "Registered users can contact Bocha about discretionary credits during a test or promotion. The terms do not identify a currently open campaign.",
+    "overage": "Standard API calls are charged against the prepaid account.",
+    "notes": "Review attempted 2026-12-21. Sections 5.1 and 5.4 establish usage-based charges and possible promotional credits. A current offer, qualifying cohort and award size still need an official announcement.",
     "sources": [
       "https://open.bochaai.com/terms-of-service",
       "https://open.bochaai.com/"
@@ -237,20 +237,23 @@
     "id": "searchx",
     "name": "SearchX",
     "categories": [
-      "web-search"
+      "web-search",
+      "web-scraping",
+      "url-fetch"
     ],
     "offer": "recurring",
-    "allowance": "3,000 queries/day (about 90K/month).",
+    "allowance": "3,000 requests per day on Free, up to 60 per minute.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: Provider-reported; do not assume production reliability.",
+    "eligibility": "Register for a SearchX API key. No card is required.",
+    "overage": "Higher limits and premium features are available on paid plans.",
+    "notes": "The hosted free plan includes keyword and hybrid search, extraction, site mapping and crawling. Semantic search and AI answers require higher tiers.",
     "sources": [
-      "https://searchx.dev"
+      "https://searchx.dev/pricing",
+      "https://searchx.dev/"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "SearchX",
     "product": "SearchX"
   },
@@ -261,17 +264,17 @@
       "web-search"
     ],
     "offer": "recurring",
-    "allowance": "5,000 queries/month.",
+    "allowance": "5,000 hosted queries per month on the Free plan.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: Earlier notes describe Apache-2.0 licensing, Tavily/Exa compatibility and self-hosting. Verify repository/license; self-hosting still costs infrastructure and is not unlimited hosted access.",
+    "eligibility": "Create an account and use an API key. No payment card is required for the hosted free tier.",
+    "overage": "Higher hosted allowances are available on paid plans.",
+    "notes": "The hosted allowance is distinct from deploying the software on your own infrastructure.",
     "sources": [
-      "https://unsearch.dev"
+      "https://unsearch.dev/"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "UnSearch",
     "product": "UnSearch"
   },
@@ -382,11 +385,12 @@
     "credit_card": "not-required",
     "eligibility": "New Bright Data accounts receive the free tier without a payment card. Team members share the account balance.",
     "overage": "Without deposited funds, requests stop when credits run out. Funded accounts can incur usage charges.",
-    "notes": "Unused credits do not roll over. Proxy products are excluded. The separate Agent Browser trial is under review.",
+    "notes": "Unused credits do not roll over. Proxy products are excluded. Agent Browser uses the Scraping Browser infrastructure; its free-tier display is an alternative measure of this account balance.",
     "sources": [
       "https://brightdata.com/blog/comparison/bright-data-cli-vs-python-sdk",
       "https://docs.brightdata.com/products/mcp-server/overview",
-      "https://brightdata.com/blog/web-data/best-free-web-scrapers"
+      "https://brightdata.com/blog/web-data/best-free-web-scrapers",
+      "https://brightdata.com/ai/agent-browser"
     ],
     "status": "verified",
     "checked_on": "2026-12-21",
@@ -396,7 +400,8 @@
       "brightdata-mcp",
       "brightdata-browser",
       "brightdata-unlocker",
-      "brightdata-scraper"
+      "brightdata-scraper",
+      "brightdata-agent-browser"
     ],
     "routes": {
       "SERP API": "1 credit per request",
@@ -404,7 +409,8 @@
       "Web Scraper API": "1 credit per record",
       "Scraper Studio": "1 credit per page load",
       "Browser API": "5 credits per MB",
-      "MCP Server": "Uses the same account balance"
+      "MCP Server": "Uses the same account balance",
+      "Agent Browser": "Cloud browser access on the Browser API route; its pricing page expresses the shared free tier as 1 GB per month."
     }
   },
   {
@@ -414,17 +420,17 @@
       "web-search"
     ],
     "offer": "trial",
-    "allowance": "3,000 signup credits, valid for one year.",
+    "allowance": "3,000 one-time signup credits. New grants are valid for one year.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: Earlier paid bundle claim: as low as $0.20/1K; not verified. Search/SERP service.",
+    "eligibility": "Create an account to receive the credits automatically, without a card.",
+    "overage": "Buy prepaid credit packs for further use. Buying more extends the validity of active credits.",
+    "notes": "A completed web search uses one credit even with no results; failed calls are free. Rendered pages can cost more. Credits already held before December 7, 2026 retain their original non-expiring terms.",
     "sources": [
       "https://searlo.tech/pricing"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Searlo",
     "product": "Searlo"
   },
@@ -458,17 +464,19 @@
       "web-search"
     ],
     "offer": "recurring",
-    "allowance": "Earlier notes: 100 search.list calls/day plus 10,000 units/day for other operations.",
+    "allowance": "Default project quota per day: 100 search.list calls, 100 videos.insert calls and 10,000 units combined for other endpoints.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: Requires a Google Cloud project and API credentials; that alone does not imply a card requirement. Confirm quota accounting and Pacific-time reset. For known channels consider playlistItems; quota extension policy needs review.",
+    "eligibility": "Enable YouTube Data API v3 in a Google Cloud project. Use an API key for public data or OAuth when user authorization is required.",
+    "overage": "To increase the project's quota, request an extension through YouTube's compliance process.",
+    "notes": "Search is limited to YouTube content. Each search results page uses a call in the search bucket; quotas reset at midnight Pacific Time.",
     "sources": [
-      "https://developers.google.com/youtube/v3/getting-started"
+      "https://developers.google.com/youtube/data/getting-started",
+      "https://developers.google.com/youtube/data/determine_quota_cost",
+      "https://developers.google.com/youtube/data/reference/rest/v3/search/list"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Google",
     "product": "YouTube"
   },
@@ -519,20 +527,23 @@
     "id": "llmlayer",
     "name": "LLMLayer",
     "categories": [
-      "web-search"
+      "web-search",
+      "web-scraping",
+      "url-fetch"
     ],
     "offer": "trial",
-    "allowance": "$1 in free credits.",
+    "allowance": "USD 1 in prepaid signup credit, enough for about 500 basic searches at the published rate.",
     "registration": "required",
-    "credit_card": "unknown",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: Search, scraping and answer generation bundle; verify domain, terms and expiry.",
+    "credit_card": "not-required",
+    "eligibility": "Register for an API key. The signup credit requires no card.",
+    "overage": "Add prepaid credits to continue when the balance is exhausted.",
+    "notes": "Search, answers, extraction and crawling draw from the same balance at different rates. Credits do not expire.",
     "sources": [
-      "https://llmlayer.com"
+      "https://llmlayer.ai/pricing",
+      "https://docs.llmlayer.ai/introduction"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "LLMLayer",
     "product": "LLMLayer"
   },
@@ -581,22 +592,22 @@
   },
   {
     "id": "fal",
-    "name": "fal.ai",
+    "name": "fal Startup Program",
     "categories": [
       "multimodal"
     ],
     "offer": "application",
-    "allowance": "Earlier notes: no standard free tier; startup program $1K-$5K by application.",
+    "allowance": "Approved startups start with USD 1,000 in fal credits. The published scale and growth tiers raise the total to USD 2,500 and USD 5,000 respectively.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: Earlier Builder Grant $25-$250 was no longer shown. Program availability and eligibility need confirmation.",
+    "eligibility": "Apply with a fal account and a startup based in Europe or Asia with demonstrable traction or venture backing. Approval is required.",
+    "overage": "Scaling the grant requires qualifying fal spend and a request: USD 1,000/month for Scale and USD 2,500/month for Growth.",
+    "notes": "The published thresholds apply to spend on fal. The credits are startup funding, not a recurring allowance for every API user.",
     "sources": [
-      "https://fal.ai"
+      "https://fal.ai/startup-program"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "fal.ai",
     "product": "fal.ai"
   },
@@ -609,17 +620,18 @@
       "url-fetch"
     ],
     "offer": "none",
-    "allowance": "Earlier notes: Web Search/Reader APIs are paid.",
+    "allowance": "No confirmed standing free hosted Web Search or Web Reader API allowance.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Not confirmed; consult provider signup and regional terms.",
-    "overage": "Not confirmed; check billing settings before enabling paid usage.",
-    "notes": "UNVERIFIED MIGRATION: A free Deep Research web UI does not imply a free API.",
+    "eligibility": "Use the UniFuncs developer API under its API pricing schedule.",
+    "overage": "The published Tier 1 base price for both endpoints is CNY 0.06 per call.",
+    "notes": "300 requests per minute is a rate limit. Pricing and Reader documentation describe cached reads differently; neither establishes a general free grant for fresh reads.",
     "sources": [
-      "https://unifuncs.com"
+      "https://www.unifuncs.com/pricing",
+      "https://www.unifuncs.com/api/web-reader"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "not-free",
+    "checked_on": "2026-12-21",
     "provider": "UniFuncs",
     "product": "UniFuncs"
   },
@@ -632,18 +644,18 @@
       "url-fetch"
     ],
     "offer": "trial",
-    "allowance": "Conflicting official pages advertise $10 and $100; amount unresolved.",
+    "allowance": "USD 10 in Web Search API credit at signup, plus USD 90 after account verification, for up to USD 100 total.",
     "registration": "required",
-    "credit_card": "unknown",
-    "eligibility": "Check provider signup and regional terms.",
-    "overage": "Paid API usage can use auto top-up; confirm settings.",
-    "notes": "you.com/pricing currently shows $10; about.you.com/pricing advertises $100. These are signup claims, not monthly quotas; confirm the account grant and expiry before budgeting.",
+    "credit_card": "not-required",
+    "eligibility": "Create a developer account; complete verification for the additional credit. No payment card is required.",
+    "overage": "Add a payment method to move to a paid plan or continue after the free credits run out.",
+    "notes": "Free signup credits expire after 60 days. The free tier's daily query limit is a usage ceiling, not another USD 100 grant.",
     "sources": [
-      "https://you.com/pricing",
+      "https://you.com/pricing/web-search-apis",
       "https://about.you.com/pricing"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "You.com",
     "product": "You.com API"
   },
@@ -862,18 +874,19 @@
       "llm"
     ],
     "offer": "none",
-    "allowance": "Standalone free search quota not established.",
+    "allowance": "No standing free allowance confirmed for the Web Search tool in the hosted Agents API.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Check provider signup and regional terms.",
-    "overage": "Search-tool billing and model costs need further confirmation.",
-    "notes": "Official tool docs confirm websearch support but the reviewed API price page did not establish a free search allowance or tool fee. Consumer free chat features do not establish API terms.",
+    "eligibility": "Hosted API use requires pay-as-you-go activation or a plan that includes API usage. Free client access does not establish an API entitlement.",
+    "overage": "Mistral lists USD 30 per 1,000 Web Search calls. Check model charges separately.",
+    "notes": "This finding applies to the hosted Web Search tool, not to every Mistral product.",
     "sources": [
-      "https://docs.mistral.ai/studio/agents/agent-tools/websearch",
-      "https://docs.mistral.ai/inference/pricing"
+      "https://docs.mistral.ai/models/web-search",
+      "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "https://docs.mistral.ai/studio/agents/agent-tools/websearch"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "not-free",
+    "checked_on": "2026-12-21",
     "provider": "Mistral AI",
     "product": "Mistral Agents API"
   },
@@ -1334,18 +1347,18 @@
       "web-search"
     ],
     "offer": "recurring",
-    "allowance": "Reported official allowance: 500 calls/month shared per Volcengine account.",
+    "allowance": "500 calls per Volcengine account per month, shared across supported Doubao Search types. Resets on the first of the month.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Volcengine account and service activation; identity checks and account eligibility require confirmation.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Search-indexed official material specifies a shared monthly allowance. The retrieved current Agent Plan page emphasizes AFP deductions; migration to Doubao Search changed access rules. Verify the allowance in the current console before budgeting.",
+    "eligibility": "Available to registered individual and enterprise Volcengine accounts using the networked-search service.",
+    "overage": "The monthly grant is used first; subsequent usage depends on the billing mode activated on the account.",
+    "notes": "The global and custom search interfaces share this allowance. Do not add a separate quota for each search type or confuse it with a model-token balance.",
     "sources": [
       "https://docs.volcengine.com/docs/networked-search/networked-search?lang=zh",
-      "https://docs.volcengine.com/docs/ark/agent-plan-personal-search?lang=zh"
+      "https://docs.volcengine.com/docs/networked-search/doubao-search-global-edition?lang=zh"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Volcengine",
     "product": "Doubao Search"
   },
@@ -1423,17 +1436,17 @@
       "multimodal"
     ],
     "offer": "trial",
-    "allowance": "Current model tables list initial free token/pixel grants; amount depends on model.",
+    "allowance": "Initial model-specific allowances per account. The listed Voyage 4 text embedding models have a 200 million token threshold; voyage-finance-2 and voyage-law-2 have a 50 million token threshold.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Tables list 200M text tokens for current embedding/reranker families and 200M text tokens plus 150B pixels for listed multimodal models. Prose and legacy-model tables conflict on some model IDs; verify the specific model. Batch API does not use free-token balances.",
+    "eligibility": "Use a Voyage account and API key. Consult the model's pricing row for its applicable threshold.",
+    "overage": "Beyond the initial threshold, usage is priced by model and input unit.",
+    "notes": "There is no monthly reset stated. Multimodal rows distinguish text tokens from pixels; these limits are not a single transferable balance.",
     "sources": [
       "https://docs.voyageai.com/docs/pricing"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Voyage AI",
     "product": "Voyage AI API"
   },
@@ -1552,16 +1565,17 @@
     "categories": [
       "web-search"
     ],
-    "offer": "none",
-    "allowance": "Free resources mentioned in docs, but current grant amount and eligibility unresolved.",
+    "offer": "recurring",
+    "allowance": "A free allocation is documented for v2 web search, but official sources disagree on its size.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Current campaign sells discounted search packs; discounted paid usage is not free. Check console-specific trial resources. Do not apply unrelated image-search API allowances.",
+    "eligibility": "Requires an eligible real-name authenticated Baidu Cloud account and API credentials.",
+    "overage": "The free resource is consumed first. Paid use can continue under the account's enabled billing terms.",
+    "notes": "Review attempted 2026-12-21. The pricing table lists 100 calls per day; the v2 endpoint guide lists 1,500 per month distributed daily. Both describe Baidu Search. Do not budget from either figure until Baidu reconciles them.",
     "sources": [
-      "https://ai.baidu.com/ai-doc/AppBuilder/Imca18xc6",
-      "https://cloud.baidu.com/product/AI-SEARCH/campaign.html"
+      "https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a",
+      "https://cloud.baidu.com/doc/qianfan-api/s/Jmwbl4qxs",
+      "https://cloud.baidu.com/doc/qianfan/s/nmweljpt3"
     ],
     "status": "pending",
     "checked_on": null,
@@ -1575,18 +1589,18 @@
       "web-search"
     ],
     "offer": "none",
-    "allowance": "No fixed current free developer quota established.",
+    "allowance": "No confirmed standing free grant for Liner Web Search API calls.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Public prepaid API pricing is separate from free consumer search. Reports of $15 activation credit were not corroborated in the reviewed official docs.",
+    "eligibility": "Create a Liner developer account and API key for the metered search service.",
+    "overage": "Published Web Search pricing is USD 1 per 1,000 requests. Search uses the developer account's prepaid balance.",
+    "notes": "Balance and usage lookups are free account operations. Their zero cost does not cover search requests.",
     "sources": [
       "https://liner.com/developers/docs/pricing",
       "https://liner.com/developers/docs/quick-start"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "not-free",
+    "checked_on": "2026-12-21",
     "provider": "Liner",
     "product": "Liner Search API"
   },
@@ -1597,16 +1611,17 @@
       "web-scraping",
       "url-fetch"
     ],
-    "offer": "none",
-    "allowance": "Hosted API free allowance not established.",
+    "offer": "recurring",
+    "allowance": "The hosted plan's current quota and availability need confirmation.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Official website returned HTTP 402 to research retrieval, and package page was blocked. These retrieval failures do not prove a paid-only product; confirm current terms separately.",
+    "eligibility": "The publisher's npm README describes account-based free access; the older Python SDK describes anonymous access.",
+    "overage": "No current provider-hosted terms for usage above the allowance could be confirmed.",
+    "notes": "Review attempted 2026-12-21. The npm package advertises 500 requests/week; the Python SDK page lists 125 fetches/week under different access conditions. The pricing and signup surfaces did not confirm which entitlement can be claimed today. Self-hosting does not verify the hosted offer.",
     "sources": [
-      "https://webpeel.dev/",
-      "https://www.npmjs.com/package/webpeel"
+      "https://www.npmjs.com/package/webpeel",
+      "https://pypi.org/project/webpeel/",
+      "https://webpeel.dev/pricing"
     ],
     "status": "pending",
     "checked_on": null,
@@ -1660,70 +1675,50 @@
     "id": "ahrefs-test",
     "name": "Ahrefs API test queries",
     "categories": [
-      "web-data"
+      "web-data",
+      "subscription-perks"
     ],
-    "offer": "none",
-    "allowance": "Restricted sample queries exist, but standalone free-account API eligibility is unresolved.",
+    "offer": "ongoing",
+    "allowance": "Eligible test queries consume zero API units. Site Explorer examples are restricted to ahrefs.com, yep.com, firehose.com and URLs on those domains.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "An API key is required; current free-test docs say users on a paid plan, while the introduction uses broader wording.",
-    "overage": "Check account billing settings before enabling paid usage.",
-    "notes": "Only vendor domains or keywords such as ahrefs, yep and firehose qualify for sample-query fee waivers. This is not a general free search quota. Confirm account eligibility before relying on it.",
+    "eligibility": "The test-query guide explicitly confirms access for users on paid plans with an API key. Free-account eligibility is not established by that guide.",
+    "overage": "Queries outside the documented sample parameters are subject to normal plan access and API-unit consumption.",
+    "notes": "For Keywords Explorer and SERP Overview, use only the documented test keywords and parameter limits. This entitlement does not provide arbitrary free searches. Free test responses are capped at 100 results.",
     "sources": [
-      "https://docs.ahrefs.com/en/api/docs/introduction",
-      "https://docs.ahrefs.com/en/api/docs/free-test-queries"
+      "https://docs.ahrefs.com/en/api/docs/free-test-queries",
+      "https://docs.ahrefs.com/en/api/docs/introduction"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Ahrefs",
     "product": "Ahrefs API"
   },
   {
     "id": "felo-api",
-    "name": "Felo Search and Fetch APIs",
+    "name": "Felo v2 search-grounded chat and web extraction",
     "categories": [
       "web-search",
       "url-fetch",
       "llm"
     ],
-    "offer": "none",
-    "allowance": "No reliable recurring free API allowance established; official material conflicts.",
+    "offer": "application",
+    "allowance": "Limited-time free access to v2 search-grounded chat and web extraction for eligible accounts. No fixed quota or end date is published in the billing guide.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Felo API key and platform account; selected model trials are route-specific.",
-    "overage": "Current live API pricing describes prepaid service credits and paid usage.",
-    "notes": "Indexed official pricing advertises 200 daily credits, but the live pricing FAQ explicitly says no recurring free allowance. Keep unresolved pending confirmation. Consumer app plans are separate; selected model trials do not establish free search/fetch.",
+    "eligibility": "Requires Felo API access and an account entitled to the relevant v2 operation; endpoint rate limits still apply.",
+    "overage": "Check the account's entitlement before using paid operations. New /api/v1/data endpoints use separate platform billing.",
+    "notes": "Scope is /v2/chat and /v2/web/extract. The limited-time offer does not extend to the newer standalone web search endpoint or establish recurring free credits for the Model API.",
     "sources": [
-      "https://openapi.felo.ai/pricing",
       "https://openapi.felo.ai/docs/faq/billing-and-credits",
-      "https://openapi.felo.ai/docs"
+      "https://openapi.felo.ai/docs/api-reference/chat",
+      "https://openapi.felo.ai/docs/api-reference/web-fetch",
+      "https://openapi.felo.ai/pricing"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Felo",
     "product": "Felo API"
-  },
-  {
-    "id": "brightdata-agent-browser",
-    "name": "Bright Data Agent Browser",
-    "categories": [
-      "browser-infrastructure"
-    ],
-    "offer": "trial",
-    "allowance": "Free trial advertised, but its specific amount and recurring eligibility are not established.",
-    "registration": "required",
-    "credit_card": "not-required",
-    "eligibility": "Account/API activation required; confirm product-specific account eligibility.",
-    "overage": "Check billing and spend limits; paid usage is a separate choice.",
-    "notes": "Agent Browser page lists paid bandwidth pricing; Browser API pricing separately lists a free bandwidth tier. Confirm account entitlement rather than treating MCP search requests as free browser sessions.",
-    "sources": [
-      "https://brightdata.com/ai/agent-browser",
-      "https://brightdata.com/pricing/scraping-browser"
-    ],
-    "status": "pending",
-    "checked_on": null,
-    "provider": "Bright Data",
-    "product": "Agent Browser"
   },
   {
     "id": "google-ai-ultra-5x",

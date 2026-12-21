@@ -25,13 +25,13 @@ Subscription perks require a paid plan. For bundled API credits, card requiremen
 
 Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. When regenerated, entries move to pending review after 90 days or on a documented end date, whichever comes first. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
 
-66 reviewed offers; 18 pending; 10 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+77 reviewed offers; 3 pending; 13 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
 
 ## Providers
 
 | Provider | Product | Offers and review status |
 |---|---|---|
-| <a id="provider-ahrefs"></a>Ahrefs | Ahrefs API | [Ahrefs API test queries](#ahrefs-test) (pending review) |
+| <a id="provider-ahrefs"></a>Ahrefs | Ahrefs API | [Ahrefs API test queries](#ahrefs-test) (paid subscription required) |
 | <a id="provider-algolia"></a>Algolia | Algolia | [Algolia Free Plan](#algolia) |
 | <a id="provider-andi"></a>Andi | Andi Search API | [Andi Search API](#andi) |
 | <a id="provider-anthropic"></a>Anthropic | Claude | [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) |
@@ -41,7 +41,6 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-bocha"></a>Bocha | Bocha Search API | [Bocha (博查)](#bocha) (pending review) |
 | <a id="provider-brave"></a>Brave | Brave Search API | [Brave Search API](#brave) |
 | <a id="provider-bright-data"></a>Bright Data | Account free tier | [Bright Data shared account credits](#brightdata) |
-|  | Agent Browser | [Bright Data Agent Browser](#brightdata-agent-browser) (pending review) |
 | <a id="provider-browse-ai"></a>Browse AI | Browse AI | [Browse AI](#browse-ai) |
 | <a id="provider-browser-use"></a>Browser Use | Browser Use Cloud | [Browser Use Cloud](#browser-use) |
 | <a id="provider-browserbase"></a>Browserbase | Browserbase | [Browserbase Free Plan](#browserbase) |
@@ -53,30 +52,30 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-consensus"></a>Consensus | Consensus API | [Consensus API](#consensus) |
 | <a id="provider-deepseek"></a>DeepSeek | DeepSeek API | [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer) |
 | <a id="provider-exa"></a>Exa | Exa | [Exa](#exa) |
-| <a id="provider-fal.ai"></a>fal.ai | fal.ai | [fal.ai](#fal) (pending review) |
-| <a id="provider-felo"></a>Felo | Felo API | [Felo Search and Fetch APIs](#felo-api) (pending review) |
+| <a id="provider-fal.ai"></a>fal.ai | fal.ai | [fal Startup Program](#fal) |
+| <a id="provider-felo"></a>Felo | Felo API | [Felo v2 search-grounded chat and web extraction](#felo-api) |
 | <a id="provider-firecrawl"></a>Firecrawl | Firecrawl | [Firecrawl](#firecrawl) |
 | <a id="provider-google"></a>Google | Gemini API | [Gemini Flash free-tier grounding](#gemini-grounding-free) · [Gemini Google Search grounding](#gemini-grounding) · [Google Gemini API](#gemini) |
 |  | Google AI Pro | [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) |
 |  | Google AI Ultra | [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) · [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) |
 |  | Google Cloud | [Google Cloud welcome credit](#google-cloud-welcome) |
 |  | Programmable Search Engine | [Google Custom Search JSON API](#google-cse) |
-|  | YouTube | [YouTube Data API v3](#youtube) (pending review) |
+|  | YouTube | [YouTube Data API v3](#youtube) |
 | <a id="provider-hyperbrowser"></a>Hyperbrowser | Hyperbrowser | [Hyperbrowser](#hyperbrowser) |
 | <a id="provider-jina-ai"></a>Jina AI | Reader | [Jina Reader (no key)](#jina-reader) |
 |  | Search Foundation | [Jina Search Foundation (free key)](#jina-key) |
 | <a id="provider-keenable"></a>Keenable | Keenable Search API | [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) |
 | <a id="provider-kernel"></a>Kernel | Kernel | [Kernel](#kernel) |
 | <a id="provider-lightpanda"></a>Lightpanda | Lightpanda Cloud | [Lightpanda Cloud](#lightpanda) |
-| <a id="provider-liner"></a>Liner | Liner Search API | [Liner Search API](#liner) (pending review) |
+| <a id="provider-liner"></a>Liner | Liner Search API | [Liner Search API](#liner) (no confirmed free offer) |
 | <a id="provider-linkup"></a>Linkup | Linkup | [Linkup](#linkup) |
-| <a id="provider-llmlayer"></a>LLMLayer | LLMLayer | [LLMLayer](#llmlayer) (pending review) |
+| <a id="provider-llmlayer"></a>LLMLayer | LLMLayer | [LLMLayer](#llmlayer) |
 | <a id="provider-lovable"></a>Lovable | Lovable | [Lovable referral rewards](#lovable-referral) · [Lovable workspace grants](#lovable-workspace-grants) |
 | <a id="provider-manus"></a>Manus | Manus | [Manus daily credits](#manus-daily) · [Manus signup credits](#manus-signup) |
 | <a id="provider-meilisearch"></a>Meilisearch | Meilisearch Cloud | [Meilisearch Cloud](#meilisearch) |
 | <a id="provider-meta"></a>Meta | Meta Muse | [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) · [Meta Muse free weekly usage](#meta-muse-free) |
 | <a id="provider-microsoft"></a>Microsoft | Bing Search APIs | [Bing Search APIs](#bing-search) (retired) |
-| <a id="provider-mistral-ai"></a>Mistral AI | Mistral Agents API | [Mistral Websearch](#mistral-search) (pending review) |
+| <a id="provider-mistral-ai"></a>Mistral AI | Mistral Agents API | [Mistral Websearch](#mistral-search) (no confirmed free offer) |
 | <a id="provider-moonshot-ai"></a>Moonshot AI | Kimi API | [Kimi API first top-up voucher](#kimi-trial) · [Kimi Web Search](#kimi-search) (no confirmed free offer) |
 | <a id="provider-nimble"></a>Nimble | Nimble | [Nimble](#nimble) |
 | <a id="provider-octoparse"></a>Octoparse | Octoparse | [Octoparse](#octoparse) (no confirmed free offer) |
@@ -92,22 +91,22 @@ Verified means the core offer was reviewed in official material on the listed da
 | <a id="provider-scraperapi"></a>ScraperAPI | ScraperAPI | [ScraperAPI](#scraperapi) |
 | <a id="provider-scrapingbee"></a>ScrapingBee | ScrapingBee | [ScrapingBee](#scrapingbee) |
 | <a id="provider-search1api"></a>Search1API | Search1API | [Search1API](#search1) |
-| <a id="provider-searchx"></a>SearchX | SearchX | [SearchX](#searchx) (pending review) |
-| <a id="provider-searlo"></a>Searlo | Searlo | [Searlo](#searlo) (pending review) |
+| <a id="provider-searchx"></a>SearchX | SearchX | [SearchX](#searchx) |
+| <a id="provider-searlo"></a>Searlo | Searlo | [Searlo](#searlo) |
 | <a id="provider-serpapi"></a>SerpApi | SerpApi | [SerpApi](#serpapi) |
 | <a id="provider-serper"></a>Serper | Serper | [Serper](#serper) |
 | <a id="provider-tavily"></a>Tavily | Tavily | [Tavily](#tavily) |
 | <a id="provider-tencent-cloud"></a>Tencent Cloud | Web Search API | [Tencent Yuanbao Search / WSA](#tencent-search) (no confirmed free offer) |
 | <a id="provider-tinyfish"></a>TinyFish | TinyFetch | [TinyFish TinyFetch](#tinyfetch) |
 |  | TinySearch | [TinyFish TinySearch](#tinysearch) |
-| <a id="provider-unifuncs"></a>UniFuncs | UniFuncs | [UniFuncs](#unifuncs) (pending review) |
-| <a id="provider-unsearch"></a>UnSearch | UnSearch | [UnSearch](#unsearch) (pending review) |
-| <a id="provider-volcengine"></a>Volcengine | Doubao Search | [Doubao Search (豆包搜索)](#doubao-search) (pending review) |
-| <a id="provider-voyage-ai"></a>Voyage AI | Voyage AI API | [Voyage AI retrieval models](#voyage-ai) (pending review) |
+| <a id="provider-unifuncs"></a>UniFuncs | UniFuncs | [UniFuncs](#unifuncs) (no confirmed free offer) |
+| <a id="provider-unsearch"></a>UnSearch | UnSearch | [UnSearch](#unsearch) |
+| <a id="provider-volcengine"></a>Volcengine | Doubao Search | [Doubao Search (豆包搜索)](#doubao-search) |
+| <a id="provider-voyage-ai"></a>Voyage AI | Voyage AI API | [Voyage AI retrieval models](#voyage-ai) |
 | <a id="provider-webpeel"></a>WebPeel | WebPeel | [WebPeel](#webpeel) (pending review) |
 | <a id="provider-xai"></a>xAI | Grok Bot | [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) |
 |  | xAI API | [xAI Web Search](#xai-search) (no confirmed free offer) |
-| <a id="provider-you.com"></a>You.com | You.com API | [You.com API signup credits](#you-signup) (pending review) |
+| <a id="provider-you.com"></a>You.com | You.com API | [You.com API signup credits](#you-signup) |
 |  | You.com MCP | [You.com free MCP](#you) |
 | <a id="provider-zhipu-ai"></a>Zhipu AI | BigModel API | [GLM Web Search](#glm-search) (no confirmed free offer) · [Zhipu GLM-4.7-Flash](#glm-flash) |
 | <a id="provider-zyte"></a>Zyte | Zyte API | [Zyte API](#zyte) |
@@ -129,9 +128,9 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Claude Web Search](#claude-search) (no confirmed free offer)
 - [Consensus API](#consensus)
 - [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer)
-- [Doubao Search (豆包搜索)](#doubao-search) (pending review)
+- [Doubao Search (豆包搜索)](#doubao-search)
 - [Exa](#exa)
-- [Felo Search and Fetch APIs](#felo-api) (pending review)
+- [Felo v2 search-grounded chat and web extraction](#felo-api)
 - [Firecrawl](#firecrawl)
 - [GLM Web Search](#glm-search) (no confirmed free offer)
 - [Gemini Flash free-tier grounding](#gemini-grounding-free)
@@ -141,10 +140,10 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Keenable Search API](#keenable)
 - [Keenable keyless access](#keenable-keyless)
 - [Kimi Web Search](#kimi-search) (no confirmed free offer)
-- [LLMLayer](#llmlayer) (pending review)
-- [Liner Search API](#liner) (pending review)
+- [LLMLayer](#llmlayer)
+- [Liner Search API](#liner) (no confirmed free offer)
 - [Linkup](#linkup)
-- [Mistral Websearch](#mistral-search) (pending review)
+- [Mistral Websearch](#mistral-search) (no confirmed free offer)
 - [Nimble](#nimble)
 - [OpenAI Web Search](#openai-search) (no confirmed free offer)
 - [OpenRouter Web Search](#openrouter-search) (no confirmed free offer)
@@ -156,18 +155,18 @@ Verified means the core offer was reviewed in official material on the listed da
 - [ScraperAPI](#scraperapi)
 - [ScrapingBee](#scrapingbee)
 - [Search1API](#search1)
-- [SearchX](#searchx) (pending review)
-- [Searlo](#searlo) (pending review)
+- [SearchX](#searchx)
+- [Searlo](#searlo)
 - [SerpApi](#serpapi)
 - [Serper](#serper)
 - [Tavily](#tavily)
 - [Tencent Yuanbao Search / WSA](#tencent-search) (no confirmed free offer)
 - [TinyFish TinySearch](#tinysearch)
-- [UnSearch](#unsearch) (pending review)
-- [UniFuncs](#unifuncs) (pending review)
-- [You.com API signup credits](#you-signup) (pending review)
+- [UnSearch](#unsearch)
+- [UniFuncs](#unifuncs) (no confirmed free offer)
+- [You.com API signup credits](#you-signup)
 - [You.com free MCP](#you)
-- [YouTube Data API v3](#youtube) (pending review)
+- [YouTube Data API v3](#youtube)
 - [xAI Web Search](#xai-search) (no confirmed free offer)
 
 ## Web Scraping
@@ -188,6 +187,7 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Jina Search Foundation (free key)](#jina-key)
 - [Keenable Search API](#keenable)
 - [Keenable keyless access](#keenable-keyless)
+- [LLMLayer](#llmlayer)
 - [Linkup](#linkup)
 - [Nimble](#nimble)
 - [Octoparse](#octoparse) (no confirmed free offer)
@@ -197,11 +197,12 @@ Verified means the core offer was reviewed in official material on the listed da
 - [ScraperAPI](#scraperapi)
 - [ScrapingBee](#scrapingbee)
 - [Search1API](#search1)
+- [SearchX](#searchx)
 - [Tavily](#tavily)
 - [TinyFish TinyFetch](#tinyfetch)
-- [UniFuncs](#unifuncs) (pending review)
+- [UniFuncs](#unifuncs) (no confirmed free offer)
 - [WebPeel](#webpeel) (pending review)
-- [You.com API signup credits](#you-signup) (pending review)
+- [You.com API signup credits](#you-signup)
 - [Zyte API](#zyte)
 
 ## URL Fetch
@@ -215,13 +216,14 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Cloudflare Browser Run](#cloudflare-browser-run)
 - [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer)
 - [Exa](#exa)
-- [Felo Search and Fetch APIs](#felo-api) (pending review)
+- [Felo v2 search-grounded chat and web extraction](#felo-api)
 - [Firecrawl](#firecrawl)
 - [Hyperbrowser](#hyperbrowser)
 - [Jina Reader (no key)](#jina-reader)
 - [Jina Search Foundation (free key)](#jina-key)
 - [Keenable Search API](#keenable)
 - [Keenable keyless access](#keenable-keyless)
+- [LLMLayer](#llmlayer)
 - [Linkup](#linkup)
 - [Nimble](#nimble)
 - [Outcrawl](#outcrawl)
@@ -231,16 +233,16 @@ Verified means the core offer was reviewed in official material on the listed da
 - [ScraperAPI](#scraperapi)
 - [ScrapingBee](#scrapingbee)
 - [Search1API](#search1)
+- [SearchX](#searchx)
 - [TinyFish TinyFetch](#tinyfetch)
-- [UniFuncs](#unifuncs) (pending review)
+- [UniFuncs](#unifuncs) (no confirmed free offer)
 - [WebPeel](#webpeel) (pending review)
-- [You.com API signup credits](#you-signup) (pending review)
+- [You.com API signup credits](#you-signup)
 - [Zyte API](#zyte)
 
 ## Browser Infrastructure
 
 - [Apify](#apify)
-- [Bright Data Agent Browser](#brightdata-agent-browser) (pending review)
 - [Bright Data shared account credits](#brightdata)
 - [Browser Use Cloud](#browser-use)
 - [Browserbase Free Plan](#browserbase)
@@ -260,7 +262,7 @@ Verified means the core offer was reviewed in official material on the listed da
 
 ## Web Data
 
-- [Ahrefs API test queries](#ahrefs-test) (pending review)
+- [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
 - [BuiltWith Free API](#builtwith)
 
 ## LLM
@@ -270,7 +272,7 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required)
 - [Claude Team API credits](#claude-team-api) (paid subscription required)
 - [Claude Web Search](#claude-search) (no confirmed free offer)
-- [Felo Search and Fetch APIs](#felo-api) (pending review)
+- [Felo v2 search-grounded chat and web extraction](#felo-api)
 - [GLM Web Search](#glm-search) (no confirmed free offer)
 - [Gemini Flash free-tier grounding](#gemini-grounding-free)
 - [Gemini Google Search grounding](#gemini-grounding)
@@ -281,7 +283,7 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Google Gemini API](#gemini)
 - [Kimi API first top-up voucher](#kimi-trial)
 - [Kimi Web Search](#kimi-search) (no confirmed free offer)
-- [Mistral Websearch](#mistral-search) (pending review)
+- [Mistral Websearch](#mistral-search) (no confirmed free offer)
 - [OpenAI Codex for Open Source](#openai-codex-for-oss)
 - [OpenAI Web Search](#openai-search) (no confirmed free offer)
 - [OpenRouter Web Search](#openrouter-search) (no confirmed free offer)
@@ -299,16 +301,17 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required)
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
 - [Google Gemini API](#gemini)
-- [Voyage AI retrieval models](#voyage-ai) (pending review)
-- [fal.ai](#fal) (pending review)
+- [Voyage AI retrieval models](#voyage-ai)
+- [fal Startup Program](#fal)
 
 ## Embeddings
 
 - [Jina Search Foundation (free key)](#jina-key)
-- [Voyage AI retrieval models](#voyage-ai) (pending review)
+- [Voyage AI retrieval models](#voyage-ai)
 
 ## Subscription Perks
 
+- [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
 - [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 - [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required)
 - [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required)
@@ -348,11 +351,11 @@ Verified means the core offer was reviewed in official material on the listed da
 These views link to the same canonical offers; they do not maintain separate quotas.
 
 - **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
-- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [SerpApi](#serpapi), [Serper](#serper), [Google Custom Search JSON API](#google-cse), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl)
-- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith)
-- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl)
-- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Serper](#serper), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
-- **Application / promotion:** [Kimi API first top-up voucher](#kimi-trial), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
+- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl)
+- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
+- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl)
+- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
+- **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 
 ## Offer details
 
@@ -474,6 +477,32 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Notes: China-based BigModel platform. Text input/output; phone and identity requirements need confirmation. GLM-4.5-Flash has been superseded.
 - Official sources: [Source 1](https://www.zhipuai.cn/zh/news/148), [Source 2](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash)
 
+<a id="searchx"></a>
+
+### SearchX
+
+- Reported allowance: 3,000 requests per day on Free, up to 60 per minute.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Register for a SearchX API key. No card is required.
+- Overage: Higher limits and premium features are available on paid plans.
+- Notes: The hosted free plan includes keyword and hybrid search, extraction, site mapping and crawling. Semantic search and AI answers require higher tiers.
+- Official sources: [Source 1](https://searchx.dev/pricing), [Source 2](https://searchx.dev/)
+
+<a id="unsearch"></a>
+
+### UnSearch
+
+- Reported allowance: 5,000 hosted queries per month on the Free plan.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Create an account and use an API key. No payment card is required for the hosted free tier.
+- Overage: Higher hosted allowances are available on paid plans.
+- Notes: The hosted allowance is distinct from deploying the software on your own infrastructure.
+- Official sources: [Source 1](https://unsearch.dev/)
+
 <a id="nimble"></a>
 
 ### Nimble
@@ -531,6 +560,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 <a id="brightdata-browser"></a>
 <a id="brightdata-unlocker"></a>
 <a id="brightdata-scraper"></a>
+<a id="brightdata-agent-browser"></a>
 
 ### Bright Data shared account credits
 
@@ -540,14 +570,28 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Scraper Studio: 1 credit per page load
 - Browser API: 5 credits per MB
 - MCP Server: Uses the same account balance
+- Agent Browser: Cloud browser access on the Browser API route; its pricing page expresses the shared free tier as 1 GB per month.
 - Reported allowance: 5,000 credits per account each month, shared across supported products and MCP. The balance resets on the first of the month.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Not required.
 - Last verified: 2026-12-21.
 - Eligibility: New Bright Data accounts receive the free tier without a payment card. Team members share the account balance.
 - Overage: Without deposited funds, requests stop when credits run out. Funded accounts can incur usage charges.
-- Notes: Unused credits do not roll over. Proxy products are excluded. The separate Agent Browser trial is under review.
-- Official sources: [Source 1](https://brightdata.com/blog/comparison/bright-data-cli-vs-python-sdk), [Source 2](https://docs.brightdata.com/products/mcp-server/overview), [Source 3](https://brightdata.com/blog/web-data/best-free-web-scrapers)
+- Notes: Unused credits do not roll over. Proxy products are excluded. Agent Browser uses the Scraping Browser infrastructure; its free-tier display is an alternative measure of this account balance.
+- Official sources: [Source 1](https://brightdata.com/blog/comparison/bright-data-cli-vs-python-sdk), [Source 2](https://docs.brightdata.com/products/mcp-server/overview), [Source 3](https://brightdata.com/blog/web-data/best-free-web-scrapers), [Source 4](https://brightdata.com/ai/agent-browser)
+
+<a id="searlo"></a>
+
+### Searlo
+
+- Reported allowance: 3,000 one-time signup credits. New grants are valid for one year.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Create an account to receive the credits automatically, without a card.
+- Overage: Buy prepaid credit packs for further use. Buying more extends the validity of active credits.
+- Notes: A completed web search uses one credit even with no results; failed calls are free. Rendered pages can cost more. Credits already held before December 7, 2026 retain their original non-expiring terms.
+- Official sources: [Source 1](https://searlo.tech/pricing)
 
 <a id="brave"></a>
 
@@ -561,6 +605,19 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: To stay within the free grant, set prepaid amount to $0 and review usage limits. Additional funded usage is paid.
 - Notes: A standalone free plan is no longer offered. Free monthly credits still exist; the provider asks for project attribution. Do not combine credits across separate plans into one Search allowance.
 - Official sources: [Source 1](https://brave.com/search/api/), [Source 2](https://api-dashboard.search.brave.com/documentation/resources/help-feedback), [Source 3](https://brave.com/blog/most-powerful-search-api-for-ai/)
+
+<a id="youtube"></a>
+
+### YouTube Data API v3
+
+- Reported allowance: Default project quota per day: 100 search.list calls, 100 videos.insert calls and 10,000 units combined for other endpoints.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Enable YouTube Data API v3 in a Google Cloud project. Use an API key for public data or OAuth when user authorization is required.
+- Overage: To increase the project's quota, request an extension through YouTube's compliance process.
+- Notes: Search is limited to YouTube content. Each search results page uses a call in the search bucket; quotas reset at midnight Pacific Time.
+- Official sources: [Source 1](https://developers.google.com/youtube/data/getting-started), [Source 2](https://developers.google.com/youtube/data/determine_quota_cost), [Source 3](https://developers.google.com/youtube/data/reference/rest/v3/search/list)
 
 <a id="serpapi"></a>
 
@@ -588,6 +645,19 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Notes: Budget this as a one-time starter allowance. The public page does not explicitly state renewal or free-credit expiry; do not confuse paid-pack validity with trial expiry.
 - Official sources: [Source 1](https://serper.dev/)
 
+<a id="llmlayer"></a>
+
+### LLMLayer
+
+- Reported allowance: USD 1 in prepaid signup credit, enough for about 500 basic searches at the published rate.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Register for an API key. The signup credit requires no card.
+- Overage: Add prepaid credits to continue when the balance is exhausted.
+- Notes: Search, answers, extraction and crawling draw from the same balance at different rates. Credits do not expire.
+- Official sources: [Source 1](https://llmlayer.ai/pricing), [Source 2](https://docs.llmlayer.ai/introduction)
+
 <a id="google-cse"></a>
 
 ### Google Custom Search JSON API
@@ -600,6 +670,32 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: Additional requests require enabling billing: $5/1K, up to 10K/day.
 - Notes: Closed to new customers. This is a legacy Programmable Search API, not Gemini grounding.
 - Official sources: [Source 1](https://developers.google.com/custom-search/v1/overview)
+
+<a id="fal"></a>
+
+### fal Startup Program
+
+- Reported allowance: Approved startups start with USD 1,000 in fal credits. The published scale and growth tiers raise the total to USD 2,500 and USD 5,000 respectively.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Apply with a fal account and a startup based in Europe or Asia with demonstrable traction or venture backing. Approval is required.
+- Overage: Scaling the grant requires qualifying fal spend and a request: USD 1,000/month for Scale and USD 2,500/month for Growth.
+- Notes: The published thresholds apply to spend on fal. The credits are startup funding, not a recurring allowance for every API user.
+- Official sources: [Source 1](https://fal.ai/startup-program)
+
+<a id="you-signup"></a>
+
+### You.com API signup credits
+
+- Reported allowance: USD 10 in Web Search API credit at signup, plus USD 90 after account verification, for up to USD 100 total.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-21.
+- Eligibility: Create a developer account; complete verification for the additional credit. No payment card is required.
+- Overage: Add a payment method to move to a paid plan or continue after the free credits run out.
+- Notes: Free signup credits expire after 60 days. The free tier's daily query limit is a usage ceiling, not another USD 100 grant.
+- Official sources: [Source 1](https://you.com/pricing/web-search-apis), [Source 2](https://about.you.com/pricing)
 
 <a id="parallel-mcp"></a>
 
@@ -900,6 +996,19 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Notes: Browser hours are shared by Quick Actions and browser sessions. Paid Workers includes a different allowance; model-driven extraction may involve other charges. This is distinct from Cloudflare Web Search API.
 - Official sources: [Source 1](https://developers.cloudflare.com/browser-run/pricing/)
 
+<a id="doubao-search"></a>
+
+### Doubao Search (豆包搜索)
+
+- Reported allowance: 500 calls per Volcengine account per month, shared across supported Doubao Search types. Resets on the first of the month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Available to registered individual and enterprise Volcengine accounts using the networked-search service.
+- Overage: The monthly grant is used first; subsequent usage depends on the billing mode activated on the account.
+- Notes: The global and custom search interfaces share this allowance. Do not add a separate quota for each search type or confuse it with a model-token balance.
+- Official sources: [Source 1](https://docs.volcengine.com/docs/networked-search/networked-search?lang=zh), [Source 2](https://docs.volcengine.com/docs/networked-search/doubao-search-global-edition?lang=zh)
+
 <a id="andi"></a>
 
 ### Andi Search API
@@ -939,6 +1048,19 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Notes: Managed indexing/search over your own data. Self-hosted software and hosted cloud billing are separate.
 - Official sources: [Source 1](https://www.meilisearch.com/pricing)
 
+<a id="voyage-ai"></a>
+
+### Voyage AI retrieval models
+
+- Reported allowance: Initial model-specific allowances per account. The listed Voyage 4 text embedding models have a 200 million token threshold; voyage-finance-2 and voyage-law-2 have a 50 million token threshold.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Use a Voyage account and API key. Consult the model's pricing row for its applicable threshold.
+- Overage: Beyond the initial threshold, usage is priced by model and input unit.
+- Notes: There is no monthly reset stated. Multimodal rows distinguish text tokens from pixels; these limits are not a single transferable balance.
+- Official sources: [Source 1](https://docs.voyageai.com/docs/pricing)
+
 <a id="builtwith"></a>
 
 ### BuiltWith Free API
@@ -977,6 +1099,32 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: Free plan is capped at 30 calls with no additional paid usage; paid plans have different caps.
 - Notes: Academic paper search. API and MCP share the same plan balance; request complexity and paper count can affect consumption.
 - Official sources: [Source 1](https://docs.consensus.app/api-get-started), [Source 2](https://help.consensus.app/en/articles/17680317-how-to-connect-consensus-to-other-ai-tools)
+
+<a id="ahrefs-test"></a>
+
+### Ahrefs API test queries
+
+- Reported allowance: Eligible test queries consume zero API units. Site Explorer examples are restricted to ahrefs.com, yep.com, firehose.com and URLs on those domains.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: The test-query guide explicitly confirms access for users on paid plans with an API key. Free-account eligibility is not established by that guide.
+- Overage: Queries outside the documented sample parameters are subject to normal plan access and API-unit consumption.
+- Notes: For Keywords Explorer and SERP Overview, use only the documented test keywords and parameter limits. This entitlement does not provide arbitrary free searches. Free test responses are capped at 100 results.
+- Official sources: [Source 1](https://docs.ahrefs.com/en/api/docs/free-test-queries), [Source 2](https://docs.ahrefs.com/en/api/docs/introduction)
+
+<a id="felo-api"></a>
+
+### Felo v2 search-grounded chat and web extraction
+
+- Reported allowance: Limited-time free access to v2 search-grounded chat and web extraction for eligible accounts. No fixed quota or end date is published in the billing guide.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Requires Felo API access and an account entitled to the relevant v2 operation; endpoint rate limits still apply.
+- Overage: Check the account's entitlement before using paid operations. New /api/v1/data endpoints use separate platform billing.
+- Notes: Scope is /v2/chat and /v2/web/extract. The limited-time offer does not extend to the newer standalone web search endpoint or establish recurring free credits for the Model API.
+- Official sources: [Source 1](https://openapi.felo.ai/docs/faq/billing-and-credits), [Source 2](https://openapi.felo.ai/docs/api-reference/chat), [Source 3](https://openapi.felo.ai/docs/api-reference/web-fetch), [Source 4](https://openapi.felo.ai/pricing)
 
 <a id="google-ai-ultra-5x"></a>
 
@@ -1240,179 +1388,14 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 
 **Pending review — not a confirmed current free offer.**
 
-- Reported allowance: No guaranteed recurring free quota confirmed; promotional grants may be available.
+- Reported allowance: No current public grant amount or renewal schedule confirmed.
 - Reported offer type: Application / promotion
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
-- Eligibility: Registration required; phone, identity and regional restrictions not confirmed.
-- Overage: Prepaid service; the provider may stop service when the balance is insufficient.
-- Notes: Official terms describe prepaid usage and discretionary promotional credits. Contact support about grants; no fixed amount, reset, expiry or eligibility is promised there. The linked Feishu pricing page was inaccessible, so a quoted CNY 0.036/search price is not confirmed.
+- Eligibility: Registered users can contact Bocha about discretionary credits during a test or promotion. The terms do not identify a currently open campaign.
+- Overage: Standard API calls are charged against the prepaid account.
+- Notes: Review attempted 2026-12-21. Sections 5.1 and 5.4 establish usage-based charges and possible promotional credits. A current offer, qualifying cohort and award size still need an official announcement.
 - Official sources: [Source 1](https://open.bochaai.com/terms-of-service), [Source 2](https://open.bochaai.com/)
-
-<a id="searchx"></a>
-
-### SearchX
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: 3,000 queries/day (about 90K/month).
-- Reported offer type: Recurring allowance
-- Registration: Required; credit card: Not required.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: Provider-reported; do not assume production reliability.
-- Official sources: [Source 1](https://searchx.dev)
-
-<a id="unsearch"></a>
-
-### UnSearch
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: 5,000 queries/month.
-- Reported offer type: Recurring allowance
-- Registration: Required; credit card: Not required.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: Earlier notes describe Apache-2.0 licensing, Tavily/Exa compatibility and self-hosting. Verify repository/license; self-hosting still costs infrastructure and is not unlimited hosted access.
-- Official sources: [Source 1](https://unsearch.dev)
-
-<a id="searlo"></a>
-
-### Searlo
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: 3,000 signup credits, valid for one year.
-- Reported offer type: One-time trial
-- Registration: Required; credit card: Not required.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: Earlier paid bundle claim: as low as $0.20/1K; not verified. Search/SERP service.
-- Official sources: [Source 1](https://searlo.tech/pricing)
-
-<a id="youtube"></a>
-
-### YouTube Data API v3
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Earlier notes: 100 search.list calls/day plus 10,000 units/day for other operations.
-- Reported offer type: Recurring allowance
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: Requires a Google Cloud project and API credentials; that alone does not imply a card requirement. Confirm quota accounting and Pacific-time reset. For known channels consider playlistItems; quota extension policy needs review.
-- Official sources: [Source 1](https://developers.google.com/youtube/v3/getting-started)
-
-<a id="llmlayer"></a>
-
-### LLMLayer
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: $1 in free credits.
-- Reported offer type: One-time trial
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: Search, scraping and answer generation bundle; verify domain, terms and expiry.
-- Official sources: [Source 1](https://llmlayer.com)
-
-<a id="fal"></a>
-
-### fal.ai
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Earlier notes: no standard free tier; startup program $1K-$5K by application.
-- Reported offer type: Application / promotion
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: Earlier Builder Grant $25-$250 was no longer shown. Program availability and eligibility need confirmation.
-- Official sources: [Source 1](https://fal.ai)
-
-<a id="unifuncs"></a>
-
-### UniFuncs
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Earlier notes: Web Search/Reader APIs are paid.
-- Reported offer type: No free offer reported
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Not confirmed; consult provider signup and regional terms.
-- Overage: Not confirmed; check billing settings before enabling paid usage.
-- Notes: UNVERIFIED MIGRATION: A free Deep Research web UI does not imply a free API.
-- Official sources: [Source 1](https://unifuncs.com)
-
-<a id="you-signup"></a>
-
-### You.com API signup credits
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Conflicting official pages advertise $10 and $100; amount unresolved.
-- Reported offer type: One-time trial
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Check provider signup and regional terms.
-- Overage: Paid API usage can use auto top-up; confirm settings.
-- Notes: you.com/pricing currently shows $10; about.you.com/pricing advertises $100. These are signup claims, not monthly quotas; confirm the account grant and expiry before budgeting.
-- Official sources: [Source 1](https://you.com/pricing), [Source 2](https://about.you.com/pricing)
-
-<a id="mistral-search"></a>
-
-### Mistral Websearch
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Standalone free search quota not established.
-- Reported offer type: No free offer reported
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Check provider signup and regional terms.
-- Overage: Search-tool billing and model costs need further confirmation.
-- Notes: Official tool docs confirm websearch support but the reviewed API price page did not establish a free search allowance or tool fee. Consumer free chat features do not establish API terms.
-- Official sources: [Source 1](https://docs.mistral.ai/studio/agents/agent-tools/websearch), [Source 2](https://docs.mistral.ai/inference/pricing)
-
-<a id="doubao-search"></a>
-
-### Doubao Search (豆包搜索)
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Reported official allowance: 500 calls/month shared per Volcengine account.
-- Reported offer type: Recurring allowance
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Volcengine account and service activation; identity checks and account eligibility require confirmation.
-- Overage: Check account billing settings before enabling paid usage.
-- Notes: Search-indexed official material specifies a shared monthly allowance. The retrieved current Agent Plan page emphasizes AFP deductions; migration to Doubao Search changed access rules. Verify the allowance in the current console before budgeting.
-- Official sources: [Source 1](https://docs.volcengine.com/docs/networked-search/networked-search?lang=zh), [Source 2](https://docs.volcengine.com/docs/ark/agent-plan-personal-search?lang=zh)
-
-<a id="voyage-ai"></a>
-
-### Voyage AI retrieval models
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Current model tables list initial free token/pixel grants; amount depends on model.
-- Reported offer type: One-time trial
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Check account billing settings before enabling paid usage.
-- Notes: Tables list 200M text tokens for current embedding/reranker families and 200M text tokens plus 150B pixels for listed multimodal models. Prose and legacy-model tables conflict on some model IDs; verify the specific model. Batch API does not use free-token balances.
-- Official sources: [Source 1](https://docs.voyageai.com/docs/pricing)
 
 <a id="baidu-search"></a>
 
@@ -1420,29 +1403,14 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 
 **Pending review — not a confirmed current free offer.**
 
-- Reported allowance: Free resources mentioned in docs, but current grant amount and eligibility unresolved.
-- Reported offer type: No free offer reported
+- Reported allowance: A free allocation is documented for v2 web search, but official sources disagree on its size.
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
-- Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Check account billing settings before enabling paid usage.
-- Notes: Current campaign sells discounted search packs; discounted paid usage is not free. Check console-specific trial resources. Do not apply unrelated image-search API allowances.
-- Official sources: [Source 1](https://ai.baidu.com/ai-doc/AppBuilder/Imca18xc6), [Source 2](https://cloud.baidu.com/product/AI-SEARCH/campaign.html)
-
-<a id="liner"></a>
-
-### Liner Search API
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: No fixed current free developer quota established.
-- Reported offer type: No free offer reported
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Check account billing settings before enabling paid usage.
-- Notes: Public prepaid API pricing is separate from free consumer search. Reports of $15 activation credit were not corroborated in the reviewed official docs.
-- Official sources: [Source 1](https://liner.com/developers/docs/pricing), [Source 2](https://liner.com/developers/docs/quick-start)
+- Eligibility: Requires an eligible real-name authenticated Baidu Cloud account and API credentials.
+- Overage: The free resource is consumed first. Paid use can continue under the account's enabled billing terms.
+- Notes: Review attempted 2026-12-21. The pricing table lists 100 calls per day; the v2 endpoint guide lists 1,500 per month distributed daily. Both describe Baidu Search. Do not budget from either figure until Baidu reconciles them.
+- Official sources: [Source 1](https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a), [Source 2](https://cloud.baidu.com/doc/qianfan-api/s/Jmwbl4qxs), [Source 3](https://cloud.baidu.com/doc/qianfan/s/nmweljpt3)
 
 <a id="webpeel"></a>
 
@@ -1450,59 +1418,14 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 
 **Pending review — not a confirmed current free offer.**
 
-- Reported allowance: Hosted API free allowance not established.
-- Reported offer type: No free offer reported
+- Reported allowance: The hosted plan's current quota and availability need confirmation.
+- Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
-- Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Check account billing settings before enabling paid usage.
-- Notes: Official website returned HTTP 402 to research retrieval, and package page was blocked. These retrieval failures do not prove a paid-only product; confirm current terms separately.
-- Official sources: [Source 1](https://webpeel.dev/), [Source 2](https://www.npmjs.com/package/webpeel)
-
-<a id="ahrefs-test"></a>
-
-### Ahrefs API test queries
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Restricted sample queries exist, but standalone free-account API eligibility is unresolved.
-- Reported offer type: No free offer reported
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: An API key is required; current free-test docs say users on a paid plan, while the introduction uses broader wording.
-- Overage: Check account billing settings before enabling paid usage.
-- Notes: Only vendor domains or keywords such as ahrefs, yep and firehose qualify for sample-query fee waivers. This is not a general free search quota. Confirm account eligibility before relying on it.
-- Official sources: [Source 1](https://docs.ahrefs.com/en/api/docs/introduction), [Source 2](https://docs.ahrefs.com/en/api/docs/free-test-queries)
-
-<a id="felo-api"></a>
-
-### Felo Search and Fetch APIs
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: No reliable recurring free API allowance established; official material conflicts.
-- Reported offer type: No free offer reported
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Felo API key and platform account; selected model trials are route-specific.
-- Overage: Current live API pricing describes prepaid service credits and paid usage.
-- Notes: Indexed official pricing advertises 200 daily credits, but the live pricing FAQ explicitly says no recurring free allowance. Keep unresolved pending confirmation. Consumer app plans are separate; selected model trials do not establish free search/fetch.
-- Official sources: [Source 1](https://openapi.felo.ai/pricing), [Source 2](https://openapi.felo.ai/docs/faq/billing-and-credits), [Source 3](https://openapi.felo.ai/docs)
-
-<a id="brightdata-agent-browser"></a>
-
-### Bright Data Agent Browser
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: Free trial advertised, but its specific amount and recurring eligibility are not established.
-- Reported offer type: One-time trial
-- Registration: Required; credit card: Not required.
-- Last verified: Not verified.
-- Eligibility: Account/API activation required; confirm product-specific account eligibility.
-- Overage: Check billing and spend limits; paid usage is a separate choice.
-- Notes: Agent Browser page lists paid bandwidth pricing; Browser API pricing separately lists a free bandwidth tier. Confirm account entitlement rather than treating MCP search requests as free browser sessions.
-- Official sources: [Source 1](https://brightdata.com/ai/agent-browser), [Source 2](https://brightdata.com/pricing/scraping-browser)
+- Eligibility: The publisher's npm README describes account-based free access; the older Python SDK describes anonymous access.
+- Overage: No current provider-hosted terms for usage above the allowance could be confirmed.
+- Notes: Review attempted 2026-12-21. The npm package advertises 500 requests/week; the Python SDK page lists 125 fetches/week under different access conditions. The pricing and signup surfaces did not confirm which entitlement can be claimed today. Self-hosting does not verify the hosted offer.
+- Official sources: [Source 1](https://www.npmjs.com/package/webpeel), [Source 2](https://pypi.org/project/webpeel/), [Source 3](https://webpeel.dev/pricing)
 
 ## No confirmed free offer
 
@@ -1522,6 +1445,21 @@ Reviewed services without an established standing free offer. Account-specific p
 - Overage: Paid per successful request; successful empty results are billed.
 - Notes: Standard Search API: $5/1K successful requests; Fast Search: $1/1K. Up to five queries in one request count as one billed request. Distinct from Sonar and Agent APIs; no token fee on standalone Search.
 - Official sources: [Source 1](https://docs.perplexity.ai/docs/getting-started/pricing)
+
+<a id="unifuncs"></a>
+
+### UniFuncs
+
+**No confirmed free offer — excluded from the free catalog.**
+
+- Reported allowance: No confirmed standing free hosted Web Search or Web Reader API allowance.
+- Reported offer type: No free offer reported
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Use the UniFuncs developer API under its API pricing schedule.
+- Overage: The published Tier 1 base price for both endpoints is CNY 0.06 per call.
+- Notes: 300 requests per minute is a rate limit. Pricing and Reader documentation describe cached reads differently; neither establishes a general free grant for fresh reads.
+- Official sources: [Source 1](https://www.unifuncs.com/pricing), [Source 2](https://www.unifuncs.com/api/web-reader)
 
 <a id="claude-search"></a>
 
@@ -1583,6 +1521,21 @@ Reviewed services without an established standing free offer. Account-specific p
 - Notes: Search-Std CNY 0.01/call; Search-Pro CNY 0.03; Sogou and Quark CNY 0.05. Free GLM model inference does not make search tools free.
 - Official sources: [Source 1](https://docs.bigmodel.cn/cn/guide/start/pricing), [Source 2](https://docs.bigmodel.cn/cn/guide/tools/web-search)
 
+<a id="mistral-search"></a>
+
+### Mistral Websearch
+
+**No confirmed free offer — excluded from the free catalog.**
+
+- Reported allowance: No standing free allowance confirmed for the Web Search tool in the hosted Agents API.
+- Reported offer type: No free offer reported
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Hosted API use requires pay-as-you-go activation or a plan that includes API usage. Free client access does not establish an API entitlement.
+- Overage: Mistral lists USD 30 per 1,000 Web Search calls. Check model charges separately.
+- Notes: This finding applies to the hosted Web Search tool, not to every Mistral product.
+- Official sources: [Source 1](https://docs.mistral.ai/models/web-search), [Source 2](https://docs.mistral.ai/admin/billing-usage/usage-limits), [Source 3](https://docs.mistral.ai/studio/agents/agent-tools/websearch)
+
 <a id="openrouter-search"></a>
 
 ### OpenRouter Web Search
@@ -1642,6 +1595,21 @@ Reviewed services without an established standing free offer. Account-specific p
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Successful web search calls are billed separately. Failed or empty responses are not charged. Do not assume the [first top-up voucher](#kimi-trial) covers search fees.
 - Official sources: [Source 1](https://www.kimi.com/en/help/kimi-api/api-pricing), [Source 2](https://www.kimi.com/en/help/kimi-api/api-free-trial)
+
+<a id="liner"></a>
+
+### Liner Search API
+
+**No confirmed free offer — excluded from the free catalog.**
+
+- Reported allowance: No confirmed standing free grant for Liner Web Search API calls.
+- Reported offer type: No free offer reported
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Create a Liner developer account and API key for the metered search service.
+- Overage: Published Web Search pricing is USD 1 per 1,000 requests. Search uses the developer account's prepaid balance.
+- Notes: Balance and usage lookups are free account operations. Their zero cost does not cover search requests.
+- Official sources: [Source 1](https://liner.com/developers/docs/pricing), [Source 2](https://liner.com/developers/docs/quick-start)
 
 <a id="octoparse"></a>
 
