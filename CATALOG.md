@@ -25,7 +25,7 @@ Subscription perks require a paid plan. For bundled API credits, card requiremen
 
 Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. When regenerated, entries move to pending review after 90 days or on a documented end date, whichever comes first. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.
 
-77 reviewed offers; 3 pending; 13 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+78 reviewed offers; 2 pending; 13 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
 
 ## Providers
 
@@ -38,7 +38,7 @@ Verified means the core offer was reviewed in official material on the listed da
 |  | Claude API | [Claude Web Search](#claude-search) (no confirmed free offer) |
 | <a id="provider-apify"></a>Apify | Apify | [Apify](#apify) |
 | <a id="provider-baidu"></a>Baidu | AI Search | [Baidu AI Search](#baidu-search) (pending review) |
-| <a id="provider-bocha"></a>Bocha | Bocha Search API | [Bocha (博查)](#bocha) (pending review) |
+| <a id="provider-bocha"></a>Bocha | Bocha Search API | [Bocha (博查)](#bocha) |
 | <a id="provider-brave"></a>Brave | Brave Search API | [Brave Search API](#brave) |
 | <a id="provider-bright-data"></a>Bright Data | Account free tier | [Bright Data shared account credits](#brightdata) |
 | <a id="provider-browse-ai"></a>Browse AI | Browse AI | [Browse AI](#browse-ai) |
@@ -120,7 +120,7 @@ Verified means the core offer was reviewed in official material on the listed da
 - [Andi Search API](#andi)
 - [Baidu AI Search](#baidu-search) (pending review)
 - [Bing Search APIs](#bing-search) (retired)
-- [Bocha (博查)](#bocha) (pending review)
+- [Bocha (博查)](#bocha)
 - [Brave Search API](#brave)
 - [Bright Data shared account credits](#brightdata)
 - [Browserbase Free Plan](#browserbase)
@@ -354,7 +354,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 - **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl)
 - **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [OpenRouter free models](#openrouter), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
 - **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl)
-- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
+- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup)
 - **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 
 ## Offer details
@@ -476,6 +476,19 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: Not confirmed; check billing settings before enabling paid usage.
 - Notes: China-based BigModel platform. Text input/output; phone and identity requirements need confirmation. GLM-4.5-Flash has been superseded.
 - Official sources: [Source 1](https://www.zhipuai.cn/zh/news/148), [Source 2](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash)
+
+<a id="bocha"></a>
+
+### Bocha (博查)
+
+- Reported allowance: The Web Search API free trial pack includes 1,000 calls for CNY 0 and is valid for three months.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-21.
+- Eligibility: Sign in to the Bocha Open Platform. The Trae Work guide directs users to redeem TraeWork in the Overview panel. The DeepSeek Harness guide also publishes a redemption code, dsh-web-search-bocha, for 1,000 Web Search calls.
+- Overage: After the pack is exhausted, Web Search calls draw CNY 0.036 each from the prepaid account balance.
+- Notes: The guides do not specify code deadlines, repeat redemptions or stacking. Count one published allowance. Separate discretionary grants mentioned in the terms have no confirmed current award size or application window.
+- Official sources: [Source 1](https://docs.bocha.cn/pricing), [Source 2](https://docs.bocha.cn/integrations/trae-work), [Source 3](https://docs.bocha.cn/integrations/deepseek-harness), [Source 4](https://open.bochaai.com/terms-of-service)
 
 <a id="searchx"></a>
 
@@ -1382,35 +1395,20 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 Earlier research claims are preserved here for follow-up, not presented as current recommendations. Some offers may have changed or ended. Provider names and URLs also require confirmation where noted.
 
-<a id="bocha"></a>
-
-### Bocha (博查)
-
-**Pending review — not a confirmed current free offer.**
-
-- Reported allowance: No current public grant amount or renewal schedule confirmed.
-- Reported offer type: Application / promotion
-- Registration: Required; credit card: Unknown.
-- Last verified: Not verified.
-- Eligibility: Registered users can contact Bocha about discretionary credits during a test or promotion. The terms do not identify a currently open campaign.
-- Overage: Standard API calls are charged against the prepaid account.
-- Notes: Review attempted 2026-12-21. Sections 5.1 and 5.4 establish usage-based charges and possible promotional credits. A current offer, qualifying cohort and award size still need an official announcement.
-- Official sources: [Source 1](https://open.bochaai.com/terms-of-service), [Source 2](https://open.bochaai.com/)
-
 <a id="baidu-search"></a>
 
 ### Baidu AI Search
 
 **Pending review — not a confirmed current free offer.**
 
-- Reported allowance: A free allocation is documented for v2 web search, but official sources disagree on its size.
+- Reported allowance: The v2 web_search reference and its linked product billing table specify 1,500 calls per month, distributed daily at about 50 per day. The general v2 pricing table still lists 100 per day.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
 - Eligibility: Requires an eligible real-name authenticated Baidu Cloud account and API credentials.
-- Overage: The free resource is consumed first. Paid use can continue under the account's enabled billing terms.
-- Notes: Review attempted 2026-12-21. The pricing table lists 100 calls per day; the v2 endpoint guide lists 1,500 per month distributed daily. Both describe Baidu Search. Do not budget from either figure until Baidu reconciles them.
-- Official sources: [Source 1](https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a), [Source 2](https://cloud.baidu.com/doc/qianfan-api/s/Jmwbl4qxs), [Source 3](https://cloud.baidu.com/doc/qianfan/s/nmweljpt3)
+- Overage: Free quota is used first. When it runs out, calls can be billed if postpaid usage is enabled; otherwise the guide says the request fails for insufficient quota.
+- Notes: Review attempted 2026-12-21. The endpoint-specific rate is the stronger planning reference. No effective-date notice or account eligibility distinction reconciles both published rates. Check the AI Search resource quota for the relevant account in the Qianfan console before budgeting.
+- Official sources: [Source 1](https://cloud.baidu.com/doc/qianfan-api/s/Jmwbl4qxs), [Source 2](https://cloud.baidu.com/doc/qianfan/s/1mh4sv6c4), [Source 3](https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a), [Source 4](https://cloud.baidu.com/doc/qianfan/s/nmweljpt3), [Source 5](https://console.bce.baidu.com/qianfan/studio/resource)
 
 <a id="webpeel"></a>
 
@@ -1418,14 +1416,14 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 
 **Pending review — not a confirmed current free offer.**
 
-- Reported allowance: The hosted plan's current quota and availability need confirmation.
+- Reported allowance: The latest published npm package reviewed (0.22.0) advertises 500 hosted requests per week. Availability for new accounts is unconfirmed.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
-- Eligibility: The publisher's npm README describes account-based free access; the older Python SDK describes anonymous access.
+- Eligibility: The npm release describes an account with a free API key and no card. The older Python SDK describes anonymous access with a different limit.
 - Overage: No current provider-hosted terms for usage above the allowance could be confirmed.
-- Notes: Review attempted 2026-12-21. The npm package advertises 500 requests/week; the Python SDK page lists 125 fetches/week under different access conditions. The pricing and signup surfaces did not confirm which entitlement can be claimed today. Self-hosting does not verify the hosted offer.
-- Official sources: [Source 1](https://www.npmjs.com/package/webpeel), [Source 2](https://pypi.org/project/webpeel/), [Source 3](https://webpeel.dev/pricing)
+- Notes: Review attempted 2026-12-21. The hosted pricing and signup pages both returned HTTP 402 with DEPLOYMENT_DISABLED. No current signup entitlement or permanent closure was confirmed. The older SDK figure of 125 fetches/week is historical. Local self-hosting has separate infrastructure costs.
+- Official sources: [Source 1](https://www.npmjs.com/package/webpeel/v/0.22.0), [Source 2](https://pypi.org/project/webpeel/), [Source 3](https://webpeel.dev/pricing), [Source 4](https://app.webpeel.dev/signup)
 
 ## No confirmed free offer
 

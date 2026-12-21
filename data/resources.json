@@ -217,19 +217,21 @@
     "categories": [
       "web-search"
     ],
-    "offer": "application",
-    "allowance": "No current public grant amount or renewal schedule confirmed.",
+    "offer": "trial",
+    "allowance": "The Web Search API free trial pack includes 1,000 calls for CNY 0 and is valid for three months.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Registered users can contact Bocha about discretionary credits during a test or promotion. The terms do not identify a currently open campaign.",
-    "overage": "Standard API calls are charged against the prepaid account.",
-    "notes": "Review attempted 2026-12-21. Sections 5.1 and 5.4 establish usage-based charges and possible promotional credits. A current offer, qualifying cohort and award size still need an official announcement.",
+    "eligibility": "Sign in to the Bocha Open Platform. The Trae Work guide directs users to redeem TraeWork in the Overview panel. The DeepSeek Harness guide also publishes a redemption code, dsh-web-search-bocha, for 1,000 Web Search calls.",
+    "overage": "After the pack is exhausted, Web Search calls draw CNY 0.036 each from the prepaid account balance.",
+    "notes": "The guides do not specify code deadlines, repeat redemptions or stacking. Count one published allowance. Separate discretionary grants mentioned in the terms have no confirmed current award size or application window.",
     "sources": [
-      "https://open.bochaai.com/terms-of-service",
-      "https://open.bochaai.com/"
+      "https://docs.bocha.cn/pricing",
+      "https://docs.bocha.cn/integrations/trae-work",
+      "https://docs.bocha.cn/integrations/deepseek-harness",
+      "https://open.bochaai.com/terms-of-service"
     ],
-    "status": "pending",
-    "checked_on": null,
+    "status": "verified",
+    "checked_on": "2026-12-21",
     "provider": "Bocha",
     "product": "Bocha Search API"
   },
@@ -1566,16 +1568,18 @@
       "web-search"
     ],
     "offer": "recurring",
-    "allowance": "A free allocation is documented for v2 web search, but official sources disagree on its size.",
+    "allowance": "The v2 web_search reference and its linked product billing table specify 1,500 calls per month, distributed daily at about 50 per day. The general v2 pricing table still lists 100 per day.",
     "registration": "required",
     "credit_card": "unknown",
     "eligibility": "Requires an eligible real-name authenticated Baidu Cloud account and API credentials.",
-    "overage": "The free resource is consumed first. Paid use can continue under the account's enabled billing terms.",
-    "notes": "Review attempted 2026-12-21. The pricing table lists 100 calls per day; the v2 endpoint guide lists 1,500 per month distributed daily. Both describe Baidu Search. Do not budget from either figure until Baidu reconciles them.",
+    "overage": "Free quota is used first. When it runs out, calls can be billed if postpaid usage is enabled; otherwise the guide says the request fails for insufficient quota.",
+    "notes": "Review attempted 2026-12-21. The endpoint-specific rate is the stronger planning reference. No effective-date notice or account eligibility distinction reconciles both published rates. Check the AI Search resource quota for the relevant account in the Qianfan console before budgeting.",
     "sources": [
-      "https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a",
       "https://cloud.baidu.com/doc/qianfan-api/s/Jmwbl4qxs",
-      "https://cloud.baidu.com/doc/qianfan/s/nmweljpt3"
+      "https://cloud.baidu.com/doc/qianfan/s/1mh4sv6c4",
+      "https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a",
+      "https://cloud.baidu.com/doc/qianfan/s/nmweljpt3",
+      "https://console.bce.baidu.com/qianfan/studio/resource"
     ],
     "status": "pending",
     "checked_on": null,
@@ -1612,16 +1616,17 @@
       "url-fetch"
     ],
     "offer": "recurring",
-    "allowance": "The hosted plan's current quota and availability need confirmation.",
+    "allowance": "The latest published npm package reviewed (0.22.0) advertises 500 hosted requests per week. Availability for new accounts is unconfirmed.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "The publisher's npm README describes account-based free access; the older Python SDK describes anonymous access.",
+    "eligibility": "The npm release describes an account with a free API key and no card. The older Python SDK describes anonymous access with a different limit.",
     "overage": "No current provider-hosted terms for usage above the allowance could be confirmed.",
-    "notes": "Review attempted 2026-12-21. The npm package advertises 500 requests/week; the Python SDK page lists 125 fetches/week under different access conditions. The pricing and signup surfaces did not confirm which entitlement can be claimed today. Self-hosting does not verify the hosted offer.",
+    "notes": "Review attempted 2026-12-21. The hosted pricing and signup pages both returned HTTP 402 with DEPLOYMENT_DISABLED. No current signup entitlement or permanent closure was confirmed. The older SDK figure of 125 fetches/week is historical. Local self-hosting has separate infrastructure costs.",
     "sources": [
-      "https://www.npmjs.com/package/webpeel",
+      "https://www.npmjs.com/package/webpeel/v/0.22.0",
       "https://pypi.org/project/webpeel/",
-      "https://webpeel.dev/pricing"
+      "https://webpeel.dev/pricing",
+      "https://app.webpeel.dev/signup"
     ],
     "status": "pending",
     "checked_on": null,

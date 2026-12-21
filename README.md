@@ -59,7 +59,7 @@ Client filters match documented routes only. See each offer for which benefit ap
 - <a id="apify"></a>[Apify](CATALOG.md#apify)
 - <a id="baidu-search"></a>[Baidu AI Search](CATALOG.md#baidu-search) (pending review)
 - <a id="bing-search"></a>[Bing Search APIs](CATALOG.md#bing-search) (retired)
-- <a id="bocha"></a>[Bocha (博查)](CATALOG.md#bocha) (pending review)
+- <a id="bocha"></a>[Bocha (博查)](CATALOG.md#bocha)
 - <a id="brave"></a>[Brave Search API](CATALOG.md#brave)
 - <a id="brightdata"></a><a id="brightdata-mcp"></a><a id="brightdata-browser"></a><a id="brightdata-unlocker"></a><a id="brightdata-scraper"></a><a id="brightdata-agent-browser"></a>[Bright Data shared account credits](CATALOG.md#brightdata)
 - <a id="browse-ai"></a>[Browse AI](CATALOG.md#browse-ai)
