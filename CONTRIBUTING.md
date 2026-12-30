@@ -14,13 +14,13 @@ PerkScout helps people find AI and digital product benefits they can actually us
 
 ### Regions
 
-Keep one global catalog. The intended default landing view highlights providers outside mainland China. Give mainland Chinese providers a dedicated **China Zone** with the same offer types and verification standards. Let readers opt into searching both. Keep public copy in English and preserve official Chinese names when useful.
+Keep one global catalog. The default landing view highlights providers outside mainland China. Give mainland Chinese providers a dedicated **China Zone** with the same offer types and verification standards. Let readers opt into searching both. Keep public copy in English and preserve official Chinese names when useful.
 
 Classify the provider using evidence about the entity operating the product. Record redemption markets separately. A US-only offer belongs under US eligibility even when the provider is based elsewhere. Language, founders, investors and domain names alone do not establish the operator. If the entity is unclear, keep the regional assignment under review and avoid a guessed placement.
 
 ### How readers can find an offer
 
-These are editorial rules for future views. The current generator and schema support only part of this navigation. Use one canonical ID per distinct entitlement. Link to it from every applicable view and count it once. Split offers when qualifying actions, balances or billing terms differ. For a shared balance, describe the pool once and link the eligible tools. Keep existing `offer` values until the schema, generator and tests change together.
+Use the optional `discover` list for overlapping collections defined in `scripts/build.py`. Assign `zone` as `global`, `china` or `unconfirmed`. Missing or unresolved placement stays in the full catalog and out of the regional views. Use one canonical ID per distinct entitlement. Link to it from every applicable view and count it once. Split offers when qualifying actions, balances or billing terms differ. For a shared balance, describe the pool once and link the eligible tools. Keep existing `offer` values until the schema, generator and tests change together.
 
 | Reader entry | Inclusion rule |
 | --- | --- |
@@ -50,6 +50,12 @@ For startups, capture funding, age, investor or accelerator requirements and app
 - Separate the claim deadline and time zone from post-claim expiry, recurring resets and editorial review dates. Ending Soon uses claim deadlines. Flag service shutdowns separately. New & Updated requires evidence of a launch or material change. A routine recheck does not count.
 - For a no-card filter, require explicit evidence and disclose any prerequisite paid plan. Show whether exhaustion stops usage, causes throttling or permits charges. Leave unknown billing conditions visible.
 - Additional ideas for evaluation include membership tier comparisons, claim guides and combinations of tools for a task. Any static preview should derive from the same catalog, retain stable detail links and apply freshness checks. Publishing remains a separate decision.
+
+## Refresh the static site
+
+The GitHub repository maintains the catalog. The standalone ChatGPT Sites project maintains the interface. Update classifications alongside the facts, then run the normal build, tests and consistency check below. Run `python scripts/build.py --site` from this repository and replace only the Site’s `dist/catalog.js` with its successful stdout. Keep the logo license alongside the snapshot. Do not hand-edit the export.
+
+Preview both regions, a student filter, one offer link and an empty search. Verify the snapshot date and counts before publishing a new version from Sites. Visitors load the bundled data and offers drop out on their review or expiry date in UTC. A GitHub push alone does not refresh the deployment.
 
 ## Data and review contract
 

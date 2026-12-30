@@ -19,6 +19,66 @@ date: 2026-11-06
 
 For agents: read [canonical JSON](data/resources.json) or run `python scripts/build.py --query --provider Google --client "Antigravity CLI"` for currently reviewed matches.
 
+## Find a perk
+
+Browse by how you qualify. One offer can appear in several collections. Check local eligibility on the detail page.
+
+### Sign-up bonuses
+
+[Searlo](#searlo) · [LLMLayer](#llmlayer) · [You.com API signup credits](#you-signup) · [Ceramic Search](#ceramic) · [Browser Use Cloud](#browser-use) · [Hyperbrowser](#hyperbrowser) · [Google Cloud welcome credit](#google-cloud-welcome) · [Sarvam AI Model APIs signup credit](#sarvam-signup) · [Nebius Token Factory trial](#nebius-token-factory) · [API sign-up credit](#perplexity-api-welcome)
+
+### Bonus campaigns
+
+[Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [OpenAI API data-sharing incentive](#openai-data-sharing) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required)
+
+### Limited time
+
+[Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp)
+
+### Discounts
+
+[Claude for Nonprofits](#claude-nonprofit) (paid discount) · [GitHub for Nonprofits](#github-nonprofit) · [Education Pro](#perplexity-education) (paid discount) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount)
+
+### Invites & referrals
+
+[Lovable referral rewards](#lovable-referral) · [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [ChatGPT Desktop referrals](#chatgpt-desktop-referrals) · [ChatGPT subscription invitations](#chatgpt-trial-invite) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Suno referral rewards](#suno-referral)
+
+### Top-up bonuses
+
+[Inference.net First-payment bonus](#inference-net-welcome)
+
+### Member perks
+
+[Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) · [Ahrefs API test queries](#ahrefs-test) (paid subscription required) · [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) · [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) · [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) · [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required) · [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required) · [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required) · [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required) · [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required) · [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required) · [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required) · [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp) · [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required) · [Gamma · Pro](#lenny-gamma) (paid subscription required) · [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required) · [Lovable · Pro](#lenny-lovable) (paid subscription required) · [Mercury · Personal](#lenny-mercury) (paid subscription required) · [n8n · Cloud Starter](#lenny-n8n) (paid subscription required) · [Pangram · Professional](#lenny-pangram) (paid subscription required) · [Replit · Core](#lenny-replit) (paid subscription required) · [Resend · Transactional Pro](#lenny-resend) (paid subscription required) · [Runway · Pro](#lenny-runway) (paid subscription required) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount) · [Brain.fm](#lenny-brain-fm) (paid subscription required) · [Customer.io · Essentials](#lenny-customer-io) (paid subscription required) · [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required) · [Framer · Pro](#lenny-framer) (paid subscription required) · [Granola · Business](#lenny-granola) (paid subscription required) · [Jam · Team](#lenny-jam) (paid subscription required) · [LangSmith · Plus](#lenny-langsmith) (paid subscription required) · [Linear · Business](#lenny-linear) (paid subscription required) · [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required) · [Mobbin · Team](#lenny-mobbin) (paid subscription required) · [Notion · Business](#lenny-notion) (paid subscription required) · [Ploy · Starter](#lenny-ploy) (paid subscription required) · [PostHog · Scale](#lenny-posthog) (paid subscription required) · [Railway · Hobby](#lenny-railway) (paid subscription required) · [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required) · [Sentry · Team](#lenny-sentry) (paid subscription required) · [Supercut · Pro](#lenny-supercut) (paid subscription required) · [TextExpander · Pro](#lenny-textexpander) (paid subscription required) · [Waking Up](#lenny-waking-up) (paid subscription required) · [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required)
+
+### Students
+
+[Codex for Students](#codex-students) · [GitHub Student Developer Pack](#github-student-pack) · [Copilot Student](#copilot-student) · [Personal Codespaces allowance](#github-codespaces) · [Education Pro](#perplexity-education) (paid discount)
+
+### Startups
+
+[fal Startup Program](#fal) · [Baseten Startup Model API credits](#baseten-startups) · [Upstage Startup Solar API credits](#upstage-startups) · [Amazon Web Services Activate credits for Bedrock](#aws-activate) · [Partner VC startup grants](#claude-startup-vc)
+
+### Open source
+
+[OpenAI Codex for Open Source](#openai-codex-for-oss) · [Inference.net Open-source compute grant](#inference-net-oss) · [Claude for Open Source](#claude-oss) · [Copilot Pro for teachers and maintainers](#copilot-pro-community)
+
+### Other eligibility
+
+[ChatGPT Plus for US service members](#chatgpt-veterans) · [ChatGPT for Academic Researchers](#chatgpt-academic-researchers) · [Claude for Nonprofits](#claude-nonprofit) (paid discount) · [Copilot Pro for teachers and maintainers](#copilot-pro-community) · [GitHub for Nonprofits](#github-nonprofit) · [Education Pro](#perplexity-education) (paid discount)
+
+### Trials & starter credits
+
+[Serper](#serper) · [Browserbeam](#browserbeam) · [ScrapingBee](#scrapingbee) · [ScraperAPI](#scraperapi) · [Zyte API](#zyte) · [Oxylabs Web API](#oxylabs) · [Andi Search API](#andi) · [Meilisearch Cloud](#meilisearch) · [Voyage AI retrieval models](#voyage-ai) · [NVIDIA Build developer API](#nvidia-build) · [Cerebras Inference trial](#cerebras-trial)
+
+### Free tiers
+
+[Tavily](#tavily) · [Exa](#exa) · [Firecrawl](#firecrawl) · [Google Gemini API](#gemini) · [OpenRouter free models](#openrouter) · [Nimble](#nimble) · [You.com free MCP](#you) · [Parallel Developer API](#parallel) · [Linkup](#linkup) · [Bright Data shared account credits](#brightdata) · [Brave Search API](#brave) · [YouTube Data API v3](#youtube) · [SerpApi](#serpapi) · [Parallel Personal MCP](#parallel-mcp) · [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) · [Gemini Flash free-tier grounding](#gemini-grounding-free) · [TinyFish TinySearch](#tinysearch) · [TinyFish TinyFetch](#tinyfetch) · [Browserbase Free Plan](#browserbase) · [Apify](#apify) · [Browserless](#browserless) · [Kernel](#kernel) · [Browse AI](#browse-ai) · [Lightpanda Cloud](#lightpanda) · [Cloudflare Browser Run](#cloudflare-browser-run) · [Algolia Free Plan](#algolia) · [BuiltWith Free API](#builtwith) · [Consensus API](#consensus) · [Lovable workspace grants](#lovable-workspace-grants) · [Meta Muse free weekly usage](#meta-muse-free) · [Outcrawl](#outcrawl) · [Vercel AI Gateway](#vercel-ai-gateway) · [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) · [Cloudflare Workers AI](#cloudflare-workers-ai) · [Netlify AI Gateway](#netlify-ai-gateway) · [GroqCloud Free](#groqcloud) · [Cohere Trial API key](#cohere-trial-key) · [SambaNova Cloud Free](#sambanova-cloud) · [Google Flow daily allowance](#flow-daily) · [Claude Free](#claude-free) · [Copilot Free](#copilot-free) · [Personal Codespaces allowance](#github-codespaces) · [Actions compute and artifact storage](#github-actions) · [Cursor / Grok Build Free](#cursor-build-free) · [Standard search](#perplexity-standard)
+
+### China Zone
+
+[Zhipu GLM-4.7-Flash](#glm-flash) · [Bocha (博查)](#bocha) · [Doubao Search (豆包搜索)](#doubao-search) · [Kimi API first top-up voucher](#kimi-trial) · [ModelScope API Inference](#modelscope-inference) · [SiliconFlow Free inference models (China)](#siliconflow-free) · [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub) · [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio) · [Volcengine Ark free inference](#volcengine-ark) · [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan)
+
 ## How to read this list
 
 Subscription perks require a paid plan. For bundled API credits, card requirements refer to the additional API account. Product credits are usable only as described in each offer. Free access and signup conditions are independent. Ongoing free access can still require registration, have rate limits, or restrict eligible regions. Unknown means not confirmed, not unrestricted.
@@ -522,7 +582,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 These views link to the same canonical offers; they do not maintain separate quotas.
 
 - **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
-- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl), [SambaNova Cloud Free](#sambanova-cloud)
+- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl), [SambaNova Cloud Free](#sambanova-cloud)
 - **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required), [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free), [SiliconFlow Free inference models (China)](#siliconflow-free), [Claude Free](#claude-free), [Cursor / Grok Build Free](#cursor-build-free), [Standard search](#perplexity-standard)
 - **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [OpenRouter free models](#openrouter), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl), [Vercel AI Gateway](#vercel-ai-gateway), [Cloudflare Workers AI](#cloudflare-workers-ai), [Netlify AI Gateway](#netlify-ai-gateway), [GroqCloud Free](#groqcloud), [ModelScope API Inference](#modelscope-inference), [Cohere Trial API key](#cohere-trial-key), [SambaNova Cloud Free](#sambanova-cloud), [OpenAI API data-sharing incentive](#openai-data-sharing), [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required), [Google Flow daily allowance](#flow-daily), [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required), [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required), [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required), [Copilot Free](#copilot-free), [Personal Codespaces allowance](#github-codespaces), [Actions compute and artifact storage](#github-actions)
 - **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup), [NVIDIA Build developer API](#nvidia-build), [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub), [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio), [Volcengine Ark free inference](#volcengine-ark), [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan), [Cerebras Inference trial](#cerebras-trial), [Sarvam AI Model APIs signup credit](#sarvam-signup), [Nebius Token Factory trial](#nebius-token-factory), [Inference.net First-payment bonus](#inference-net-welcome), [Revolut Standard or Plus invitation](#revolut-go-invite), [API sign-up credit](#perplexity-api-welcome)
@@ -913,10 +973,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Keenable keyless access
 
-- Reported allowance: Shared pool of 1,000 requests/hour per IP per endpoint; 10 RPS.
+- Reported allowance: Search and Fetch share 1,000 requests per hour per IP. Each endpoint also allows 10 requests per second per IP.
 - Reported offer type: Ongoing free access
 - Registration: Not required; credit card: Not required.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-30.
 - Eligibility: No API key or account; capacity shared by callers on the same public IP.
 - Overage: Hourly limits apply; 429 responses include retry guidance.
 - Notes: Anonymous access is separate from the account monthly grant and from paid x402 calls. Shared hosting shares the IP pool. HTTP, MCP and CLI can be tried without an account.
@@ -978,25 +1038,25 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### TinyFish TinySearch
 
-- Reported allowance: Free: 30 requests/minute and 500 requests/hour.
+- Reported allowance: Hobby includes up to 500 searches per hour.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Not required.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-30.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Free endpoint limits apply; Wallet-funded products are metered separately.
-- Notes: TinySearch remains free at any Wallet balance. TinyAgent, TinyBrowser and monitoring are separate paid products.
+- Overage: Hobby refuses excess requests. Builder pauses the free allowance and charges $0.005 per search.
+- Notes: Switching back to Hobby restores the free allowance.
 - Official sources: [Source 1](https://www.tinyfish.ai/pricing)
 
 <a id="tinyfetch"></a>
 
 ### TinyFish TinyFetch
 
-- Reported allowance: Free: 150 URLs/minute and 1,000 URLs/day.
+- Reported allowance: Hobby includes up to 1,000 URLs per day. Resets at 00:00 UTC.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Not required.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-30.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Free URL limits apply; other TinyFish products can consume paid Wallet funds.
+- Overage: Hobby refuses excess requests. Builder pauses the free allowance and charges $0.001 per URL.
 - Notes: Renders JavaScript pages and returns Markdown, HTML or JSON. No funded Wallet is required for TinyFetch.
 - Official sources: [Source 1](https://www.tinyfish.ai/pricing), [Source 2](https://www.tinyfish.ai/fetch)
 
@@ -1004,10 +1064,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browserbase Free Plan
 
-- Reported allowance: Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour.
+- Reported allowance: Free plan includes 1,000 Search calls, 1,000 Fetch calls, 1 browser hour, 3 Agent runs and $5 in model tokens.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-30.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Free-plan exhaustion behavior and optional paid settings need confirmation.
 - Notes: Browser time resets monthly. The reviewed pricing page does not explicitly establish Search/Fetch replenishment cadence. Three concurrent browsers and 15-minute sessions; Fetch does not execute JavaScript and has a 5 MB limit.
@@ -1082,11 +1142,11 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Browser Use Cloud
 
-- Reported allowance: $1 signup credit per person; never expires.
+- Reported allowance: One-time $1 credit per person for Google, GitHub, Microsoft or Apple sign-up. Email and password sign-ups receive $0.
 - Reported offer type: One-time trial
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
-- Eligibility: Account and API key required; regional and identity conditions not confirmed.
+- Last verified: 2026-12-30.
+- Eligibility: Use a qualifying sign-in method. The signup credit expiry is not separately stated.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Cloud browsers, model inference and network traffic are metered. The MIT local harness is a separate self-hosted option, not unlimited hosted API access.
 - Official sources: [Source 1](https://browser-use.com/pricing)
@@ -1110,8 +1170,8 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 - Reported allowance: $5 in browser usage credits/month; five concurrent browsers.
 - Reported offer type: Recurring allowance
-- Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: The free plan is $0/month plus usage costs beyond included credit. Paid hobbyist allowances are not free-plan grants.

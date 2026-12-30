@@ -102,6 +102,24 @@ class CatalogTests(unittest.TestCase):
         self.row = dict(rows[0], status='verified', offer='recurring', checked_on=date.today().isoformat())
         self.row.pop('ends_on', None)
 
+    def test_discovery_and_export(self):
+        global_row = dict(self.row, zone='global', discover=['Students', 'Discounts'])
+        china = dict(self.row, zone='china', id='cn', discover=['Students'])
+        stale = dict(global_row, id='past', ends_on=date.today().isoformat())
+        unknown = dict(global_row, id='unknown', zone='unconfirmed')
+        rows = [global_row, china, stale, unknown]
+        build.validate(rows)
+        lines = build.discovery_index(rows)
+        student = lines[lines.index('### Students') + 2]
+        self.assertIn(global_row['id'], student)
+        self.assertNotIn('(#cn)', student)
+        self.assertIn('### China Zone', lines)
+        export = build.site_snapshot(rows)['rows']
+        self.assertEqual([r['id'] for r in export], [global_row['id'], 'cn'])
+        self.assertEqual(export[0]['due'], build.review_due(global_row).isoformat())
+        with self.assertRaises(AssertionError):
+            build.validate([dict(global_row, discover=['Students', 'Students'])])
+
     def test_pending_date(self):
         self.row['status'] = 'pending'
         with self.assertRaisesRegex(AssertionError, 'null review date'):

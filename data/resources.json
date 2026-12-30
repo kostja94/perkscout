@@ -1,6 +1,8 @@
 [
   {
     "id": "tavily",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Tavily",
     "categories": [
       "web-search",
@@ -23,6 +25,8 @@
   },
   {
     "id": "exa",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Exa",
     "categories": [
       "web-search",
@@ -46,6 +50,8 @@
   },
   {
     "id": "firecrawl",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Firecrawl",
     "categories": [
       "web-search",
@@ -69,6 +75,8 @@
   },
   {
     "id": "jina-reader",
+    "zone": "unconfirmed",
+    "discover": ["Free tiers"],
     "name": "Jina Reader (no key)",
     "categories": [
       "web-scraping",
@@ -91,6 +99,8 @@
   },
   {
     "id": "jina-key",
+    "zone": "unconfirmed",
+    "discover": ["Trials & starter credits"],
     "name": "Jina Search Foundation (free key)",
     "categories": [
       "web-search",
@@ -115,6 +125,8 @@
   },
   {
     "id": "gemini",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Google Gemini API",
     "categories": [
       "llm",
@@ -140,6 +152,8 @@
   },
   {
     "id": "google-ai-pro-cloud-credit",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Google AI Pro monthly developer credits",
     "categories": [
       "llm",
@@ -172,6 +186,8 @@
   },
   {
     "id": "openrouter",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "OpenRouter free models",
     "categories": [
       "llm"
@@ -196,6 +212,8 @@
   },
   {
     "id": "glm-flash",
+    "zone": "china",
+    "discover": ["Free tiers"],
     "name": "Zhipu GLM-4.7-Flash",
     "categories": [
       "llm"
@@ -219,6 +237,8 @@
   },
   {
     "id": "bocha",
+    "zone": "china",
+    "discover": ["Trials & starter credits"],
     "name": "Bocha (博查)",
     "categories": [
       "web-search"
@@ -243,6 +263,8 @@
   },
   {
     "id": "searchx",
+    "zone": "unconfirmed",
+    "discover": ["Free tiers"],
     "name": "SearchX",
     "categories": [
       "web-search",
@@ -267,6 +289,8 @@
   },
   {
     "id": "unsearch",
+    "zone": "unconfirmed",
+    "discover": ["Free tiers"],
     "name": "UnSearch",
     "categories": [
       "web-search"
@@ -288,6 +312,8 @@
   },
   {
     "id": "nimble",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Nimble",
     "categories": [
       "web-search",
@@ -311,6 +337,8 @@
   },
   {
     "id": "you",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "You.com free MCP",
     "categories": [
       "web-search"
@@ -333,6 +361,8 @@
   },
   {
     "id": "parallel",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Parallel Developer API",
     "categories": [
       "web-search",
@@ -356,6 +386,8 @@
   },
   {
     "id": "linkup",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Linkup",
     "categories": [
       "web-search",
@@ -380,6 +412,8 @@
   },
   {
     "id": "brightdata",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Bright Data shared account credits",
     "categories": [
       "web-search",
@@ -423,6 +457,8 @@
   },
   {
     "id": "searlo",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Searlo",
     "categories": [
       "web-search"
@@ -444,6 +480,8 @@
   },
   {
     "id": "brave",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Brave Search API",
     "categories": [
       "web-search"
@@ -467,6 +505,8 @@
   },
   {
     "id": "youtube",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "YouTube Data API v3",
     "categories": [
       "web-search"
@@ -490,6 +530,8 @@
   },
   {
     "id": "serpapi",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "SerpApi",
     "categories": [
       "web-search"
@@ -512,6 +554,8 @@
   },
   {
     "id": "serper",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Serper",
     "categories": [
       "web-search"
@@ -533,6 +577,8 @@
   },
   {
     "id": "llmlayer",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "LLMLayer",
     "categories": [
       "web-search",
@@ -557,6 +603,7 @@
   },
   {
     "id": "google-cse",
+    "zone": "global",
     "name": "Google Custom Search JSON API",
     "categories": [
       "web-search"
@@ -579,6 +626,7 @@
   },
   {
     "id": "perplexity",
+    "zone": "global",
     "name": "Perplexity Search API",
     "categories": [
       "web-search"
@@ -600,6 +648,8 @@
   },
   {
     "id": "fal",
+    "zone": "global",
+    "discover": ["Startups"],
     "name": "fal Startup Program",
     "categories": [
       "multimodal"
@@ -621,6 +671,7 @@
   },
   {
     "id": "unifuncs",
+    "zone": "unconfirmed",
     "name": "UniFuncs",
     "categories": [
       "web-search",
@@ -645,6 +696,8 @@
   },
   {
     "id": "you-signup",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "You.com API signup credits",
     "categories": [
       "web-search",
@@ -669,6 +722,8 @@
   },
   {
     "id": "parallel-mcp",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Parallel Personal MCP",
     "categories": [
       "web-search",
@@ -692,6 +747,8 @@
   },
   {
     "id": "keenable",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Keenable Search API",
     "categories": [
       "web-search",
@@ -716,6 +773,8 @@
   },
   {
     "id": "keenable-keyless",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Keenable keyless access",
     "categories": [
       "web-search",
@@ -723,7 +782,7 @@
       "url-fetch"
     ],
     "offer": "ongoing",
-    "allowance": "Shared pool of 1,000 requests/hour per IP per endpoint; 10 RPS.",
+    "allowance": "Search and Fetch share 1,000 requests per hour per IP. Each endpoint also allows 10 requests per second per IP.",
     "registration": "not-required",
     "credit_card": "not-required",
     "eligibility": "No API key or account; capacity shared by callers on the same public IP.",
@@ -734,12 +793,14 @@
       "https://keenable.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-30",
     "provider": "Keenable",
     "product": "Keenable Search API"
   },
   {
     "id": "search1",
+    "zone": "unconfirmed",
+    "discover": ["Sign-up bonuses"],
     "name": "Search1API",
     "categories": [
       "web-search",
@@ -764,6 +825,7 @@
   },
   {
     "id": "gemini-grounding",
+    "zone": "global",
     "name": "Gemini Google Search grounding",
     "categories": [
       "web-search",
@@ -787,6 +849,7 @@
   },
   {
     "id": "claude-search",
+    "zone": "global",
     "name": "Claude Web Search",
     "categories": [
       "web-search",
@@ -809,6 +872,7 @@
   },
   {
     "id": "openai-search",
+    "zone": "global",
     "name": "OpenAI Web Search",
     "categories": [
       "web-search",
@@ -831,6 +895,7 @@
   },
   {
     "id": "xai-search",
+    "zone": "global",
     "name": "xAI Web Search",
     "categories": [
       "web-search",
@@ -853,6 +918,7 @@
   },
   {
     "id": "glm-search",
+    "zone": "china",
     "name": "GLM Web Search",
     "categories": [
       "web-search",
@@ -876,6 +942,7 @@
   },
   {
     "id": "mistral-search",
+    "zone": "global",
     "name": "Mistral Websearch",
     "categories": [
       "web-search",
@@ -900,6 +967,7 @@
   },
   {
     "id": "bing-search",
+    "zone": "global",
     "name": "Bing Search APIs",
     "categories": [
       "web-search"
@@ -921,6 +989,8 @@
   },
   {
     "id": "gemini-grounding-free",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Gemini Flash free-tier grounding",
     "categories": [
       "web-search",
@@ -944,6 +1014,7 @@
   },
   {
     "id": "openrouter-search",
+    "zone": "global",
     "name": "OpenRouter Web Search",
     "categories": [
       "web-search",
@@ -966,6 +1037,8 @@
   },
   {
     "id": "ceramic",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Ceramic Search",
     "categories": [
       "web-search"
@@ -988,50 +1061,56 @@
   },
   {
     "id": "tinysearch",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "TinyFish TinySearch",
     "categories": [
       "web-search"
     ],
     "offer": "ongoing",
-    "allowance": "Free: 30 requests/minute and 500 requests/hour.",
+    "allowance": "Hobby includes up to 500 searches per hour.",
     "registration": "required",
     "credit_card": "not-required",
     "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Free endpoint limits apply; Wallet-funded products are metered separately.",
-    "notes": "TinySearch remains free at any Wallet balance. TinyAgent, TinyBrowser and monitoring are separate paid products.",
+    "overage": "Hobby refuses excess requests. Builder pauses the free allowance and charges $0.005 per search.",
+    "notes": "Switching back to Hobby restores the free allowance.",
     "sources": [
       "https://www.tinyfish.ai/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-30",
     "provider": "TinyFish",
     "product": "TinySearch"
   },
   {
     "id": "tinyfetch",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "TinyFish TinyFetch",
     "categories": [
       "web-scraping",
       "url-fetch"
     ],
     "offer": "ongoing",
-    "allowance": "Free: 150 URLs/minute and 1,000 URLs/day.",
+    "allowance": "Hobby includes up to 1,000 URLs per day. Resets at 00:00 UTC.",
     "registration": "required",
     "credit_card": "not-required",
     "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
-    "overage": "Free URL limits apply; other TinyFish products can consume paid Wallet funds.",
+    "overage": "Hobby refuses excess requests. Builder pauses the free allowance and charges $0.001 per URL.",
     "notes": "Renders JavaScript pages and returns Markdown, HTML or JSON. No funded Wallet is required for TinyFetch.",
     "sources": [
       "https://www.tinyfish.ai/pricing",
       "https://www.tinyfish.ai/fetch"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-30",
     "provider": "TinyFish",
     "product": "TinyFetch"
   },
   {
     "id": "browserbase",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Browserbase Free Plan",
     "categories": [
       "web-search",
@@ -1040,7 +1119,7 @@
       "browser-infrastructure"
     ],
     "offer": "ongoing",
-    "allowance": "Free plan includes 1,000 Search calls, 1,000 Fetch calls and 1 browser hour.",
+    "allowance": "Free plan includes 1,000 Search calls, 1,000 Fetch calls, 1 browser hour, 3 Agent runs and $5 in model tokens.",
     "registration": "required",
     "credit_card": "unknown",
     "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
@@ -1052,12 +1131,14 @@
       "https://docs.browserbase.com/platform/fetch/overview"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-30",
     "provider": "Browserbase",
     "product": "Browserbase"
   },
   {
     "id": "browserbeam",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Browserbeam",
     "categories": [
       "browser-infrastructure",
@@ -1081,6 +1162,8 @@
   },
   {
     "id": "apify",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Apify",
     "categories": [
       "web-scraping",
@@ -1103,6 +1186,8 @@
   },
   {
     "id": "scrapingbee",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "ScrapingBee",
     "categories": [
       "web-search",
@@ -1126,6 +1211,8 @@
   },
   {
     "id": "scraperapi",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "ScraperAPI",
     "categories": [
       "web-search",
@@ -1149,6 +1236,8 @@
   },
   {
     "id": "browserless",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Browserless",
     "categories": [
       "browser-infrastructure",
@@ -1172,27 +1261,31 @@
   },
   {
     "id": "browser-use",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Browser Use Cloud",
     "categories": [
       "browser-infrastructure"
     ],
     "offer": "trial",
-    "allowance": "$1 signup credit per person; never expires.",
+    "allowance": "One-time $1 credit per person for Google, GitHub, Microsoft or Apple sign-up. Email and password sign-ups receive $0.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
+    "eligibility": "Use a qualifying sign-in method. The signup credit expiry is not separately stated.",
     "overage": "Check account billing settings before enabling paid usage.",
     "notes": "Cloud browsers, model inference and network traffic are metered. The MIT local harness is a separate self-hosted option, not unlimited hosted API access.",
     "sources": [
       "https://browser-use.com/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-30",
     "provider": "Browser Use",
     "product": "Browser Use Cloud"
   },
   {
     "id": "hyperbrowser",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Hyperbrowser",
     "categories": [
       "browser-infrastructure",
@@ -1216,6 +1309,8 @@
   },
   {
     "id": "kernel",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Kernel",
     "categories": [
       "browser-infrastructure"
@@ -1223,7 +1318,7 @@
     "offer": "recurring",
     "allowance": "$5 in browser usage credits/month; five concurrent browsers.",
     "registration": "required",
-    "credit_card": "unknown",
+    "credit_card": "not-required",
     "eligibility": "Account and API key required; regional and identity conditions not confirmed.",
     "overage": "Check account billing settings before enabling paid usage.",
     "notes": "The free plan is $0/month plus usage costs beyond included credit. Paid hobbyist allowances are not free-plan grants.",
@@ -1231,12 +1326,14 @@
       "https://www.kernel.sh/pricing"
     ],
     "status": "verified",
-    "checked_on": "2026-11-06",
+    "checked_on": "2026-12-30",
     "provider": "Kernel",
     "product": "Kernel"
   },
   {
     "id": "zyte",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Zyte API",
     "categories": [
       "web-scraping",
@@ -1259,6 +1356,8 @@
   },
   {
     "id": "oxylabs",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Oxylabs Web API",
     "categories": [
       "web-search",
@@ -1283,6 +1382,8 @@
   },
   {
     "id": "browse-ai",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Browse AI",
     "categories": [
       "web-scraping",
@@ -1306,6 +1407,8 @@
   },
   {
     "id": "lightpanda",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Lightpanda Cloud",
     "categories": [
       "browser-infrastructure"
@@ -1327,6 +1430,8 @@
   },
   {
     "id": "cloudflare-browser-run",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Cloudflare Browser Run",
     "categories": [
       "browser-infrastructure",
@@ -1350,6 +1455,8 @@
   },
   {
     "id": "doubao-search",
+    "zone": "china",
+    "discover": ["Free tiers"],
     "name": "Doubao Search (豆包搜索)",
     "categories": [
       "web-search"
@@ -1372,6 +1479,8 @@
   },
   {
     "id": "andi",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Andi Search API",
     "categories": [
       "web-search",
@@ -1395,6 +1504,8 @@
   },
   {
     "id": "algolia",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Algolia Free Plan",
     "categories": [
       "site-search",
@@ -1417,6 +1528,8 @@
   },
   {
     "id": "meilisearch",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Meilisearch Cloud",
     "categories": [
       "site-search"
@@ -1438,6 +1551,8 @@
   },
   {
     "id": "voyage-ai",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Voyage AI retrieval models",
     "categories": [
       "embeddings",
@@ -1460,6 +1575,8 @@
   },
   {
     "id": "builtwith",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "BuiltWith Free API",
     "categories": [
       "web-data"
@@ -1481,6 +1598,7 @@
   },
   {
     "id": "deepseek-search",
+    "zone": "china",
     "name": "DeepSeek Search and Fetch",
     "categories": [
       "web-search",
@@ -1504,6 +1622,7 @@
   },
   {
     "id": "tencent-search",
+    "zone": "china",
     "name": "Tencent Yuanbao Search / WSA",
     "categories": [
       "web-search"
@@ -1525,6 +1644,7 @@
   },
   {
     "id": "kimi-search",
+    "zone": "china",
     "name": "Kimi Web Search",
     "categories": [
       "web-search",
@@ -1548,6 +1668,8 @@
   },
   {
     "id": "kimi-trial",
+    "zone": "china",
+    "discover": ["Top-up bonuses"],
     "name": "Kimi API first top-up voucher",
     "categories": [
       "llm"
@@ -1570,6 +1692,8 @@
   },
   {
     "id": "baidu-search",
+    "zone": "china",
+    "discover": ["Free tiers"],
     "name": "Baidu AI Search",
     "categories": [
       "web-search"
@@ -1595,6 +1719,7 @@
   },
   {
     "id": "liner",
+    "zone": "global",
     "name": "Liner Search API",
     "categories": [
       "web-search"
@@ -1617,6 +1742,8 @@
   },
   {
     "id": "webpeel",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "WebPeel",
     "categories": [
       "web-scraping",
@@ -1642,6 +1769,8 @@
   },
   {
     "id": "consensus",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Consensus API",
     "categories": [
       "web-search"
@@ -1664,6 +1793,7 @@
   },
   {
     "id": "octoparse",
+    "zone": "unconfirmed",
     "name": "Octoparse",
     "categories": [
       "web-scraping"
@@ -1685,6 +1815,8 @@
   },
   {
     "id": "ahrefs-test",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Ahrefs API test queries",
     "categories": [
       "web-data",
@@ -1708,6 +1840,8 @@
   },
   {
     "id": "felo-api",
+    "zone": "global",
+    "discover": ["Bonus campaigns", "Limited time"],
     "name": "Felo v2 search-grounded chat and web extraction",
     "categories": [
       "web-search",
@@ -1734,6 +1868,8 @@
   },
   {
     "id": "google-ai-ultra-5x",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Google AI Ultra 5x developer credits",
     "categories": [
       "llm",
@@ -1766,6 +1902,8 @@
   },
   {
     "id": "google-ai-ultra-20x",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Google AI Ultra 20x developer credits",
     "categories": [
       "llm",
@@ -1798,6 +1936,8 @@
   },
   {
     "id": "google-ai-ultra-agent-pilot",
+    "zone": "global",
+    "discover": ["Bonus campaigns", "Limited time", "Member perks"],
     "name": "Google AI Ultra third-party coding agent pilot",
     "categories": [
       "developer-tools",
@@ -1832,6 +1972,8 @@
   },
   {
     "id": "openai-codex-for-oss",
+    "zone": "global",
+    "discover": ["Open source"],
     "section": "personal",
     "entry": "https://openai.com/form/codex-for-oss/",
     "steps": [
@@ -1865,6 +2007,8 @@
   },
   {
     "id": "chatgpt-pro-api",
+    "zone": "global",
+    "discover": ["Member perks"],
     "section": "api",
     "entry": "https://chatgpt.com/settings/billing",
     "illustration": ["Open Billing", "Choose org", "Confirm link", "Check grants"],
@@ -1899,6 +2043,8 @@
   },
   {
     "id": "chatgpt-business-api",
+    "zone": "global",
+    "discover": ["Member perks"],
     "section": "teams",
     "name": "ChatGPT Business API credits",
     "categories": [
@@ -1925,6 +2071,8 @@
   },
   {
     "id": "claude-individual-api",
+    "zone": "global",
+    "discover": ["Member perks"],
     "section": "api",
     "entry": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
     "illustration": ["Check plan", "Choose org", "Verify grant"],
@@ -1956,6 +2104,8 @@
   },
   {
     "id": "claude-team-api",
+    "zone": "global",
+    "discover": ["Member perks"],
     "section": "teams",
     "entry": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
     "steps": [
@@ -1985,6 +2135,8 @@
   },
   {
     "id": "google-cloud-welcome",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Google Cloud welcome credit",
     "categories": [
       "cloud-credits"
@@ -2007,6 +2159,8 @@
   },
   {
     "id": "lovable-workspace-grants",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Lovable workspace grants",
     "categories": [
       "developer-tools"
@@ -2029,6 +2183,8 @@
   },
   {
     "id": "lovable-referral",
+    "zone": "global",
+    "discover": ["Invites & referrals"],
     "name": "Lovable referral rewards",
     "provider": "Lovable",
     "product": "Lovable",
@@ -2064,6 +2220,8 @@
   },
   {
     "id": "grok-bot-build",
+    "zone": "global",
+    "discover": ["Member perks"],
     "beneficiary": "Cursor",
     "section": "personal",
     "entry": "https://grok.com/help/grok-bot/plans",
@@ -2094,6 +2252,8 @@
   },
   {
     "id": "grok-bot-referral",
+    "zone": "global",
+    "discover": ["Invites & referrals", "Member perks"],
     "name": "Grok Bot referral credits",
     "categories": [
       "developer-tools",
@@ -2117,6 +2277,8 @@
   },
   {
     "id": "meta-muse-free",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Meta Muse free weekly usage",
     "categories": [
       "developer-tools"
@@ -2139,6 +2301,8 @@
   },
   {
     "id": "meta-muse-paid",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Meta Muse Power and Max",
     "categories": [
       "developer-tools",
@@ -2162,6 +2326,8 @@
   },
   {
     "id": "manus-signup",
+    "zone": "unconfirmed",
+    "discover": ["Sign-up bonuses"],
     "name": "Manus signup credits",
     "categories": [
       "developer-tools"
@@ -2184,6 +2350,8 @@
   },
   {
     "id": "manus-daily",
+    "zone": "unconfirmed",
+    "discover": ["Free tiers"],
     "name": "Manus daily credits",
     "categories": [
       "developer-tools"
@@ -2206,6 +2374,8 @@
   },
   {
     "id": "chatgpt-adobe-promo",
+    "zone": "global",
+    "discover": ["Bonus campaigns", "Member perks"],
     "review_days": 7,
     "section": "personal",
     "entry": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
@@ -2242,6 +2412,8 @@
   },
   {
     "id": "outcrawl",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Outcrawl",
     "categories": [
       "web-search",
@@ -2266,6 +2438,8 @@
   },
   {
     "id": "vercel-ai-gateway",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Vercel AI Gateway",
     "categories": [
       "llm"
@@ -2288,6 +2462,8 @@
   },
   {
     "id": "vercel-nemotron-free",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Vercel AI Gateway free Nemotron endpoint",
     "categories": [
       "llm"
@@ -2309,6 +2485,8 @@
   },
   {
     "id": "cloudflare-workers-ai",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Cloudflare Workers AI",
     "categories": [
       "llm"
@@ -2331,6 +2509,8 @@
   },
   {
     "id": "netlify-ai-gateway",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Netlify AI Gateway",
     "categories": [
       "llm"
@@ -2354,6 +2534,8 @@
   },
   {
     "id": "groqcloud",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "GroqCloud Free",
     "categories": [
       "llm"
@@ -2376,6 +2558,8 @@
   },
   {
     "id": "modelscope-inference",
+    "zone": "china",
+    "discover": ["Free tiers"],
     "name": "ModelScope API Inference",
     "categories": [
       "llm"
@@ -2398,6 +2582,8 @@
   },
   {
     "id": "siliconflow-free",
+    "zone": "china",
+    "discover": ["Free tiers"],
     "name": "SiliconFlow Free inference models (China)",
     "categories": [
       "llm"
@@ -2420,6 +2606,8 @@
   },
   {
     "id": "cohere-trial-key",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Cohere Trial API key",
     "categories": [
       "llm"
@@ -2442,6 +2630,8 @@
   },
   {
     "id": "sambanova-cloud",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "SambaNova Cloud Free",
     "categories": [
       "llm"
@@ -2464,6 +2654,8 @@
   },
   {
     "id": "nvidia-build",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "NVIDIA Build developer API",
     "categories": [
       "llm"
@@ -2485,6 +2677,8 @@
   },
   {
     "id": "tencent-tokenhub",
+    "zone": "china",
+    "discover": ["Bonus campaigns", "Limited time"],
     "name": "Tencent Cloud TokenHub new-user trial",
     "categories": [
       "llm"
@@ -2507,6 +2701,8 @@
   },
   {
     "id": "aliyun-model-studio",
+    "zone": "china",
+    "discover": ["Trials & starter credits"],
     "name": "Alibaba Cloud Model Studio free inference (Beijing)",
     "categories": [
       "llm"
@@ -2528,6 +2724,8 @@
   },
   {
     "id": "volcengine-ark",
+    "zone": "china",
+    "discover": ["Trials & starter credits"],
     "name": "Volcengine Ark free inference",
     "categories": [
       "llm"
@@ -2550,6 +2748,8 @@
   },
   {
     "id": "baidu-qianfan",
+    "zone": "china",
+    "discover": ["Trials & starter credits"],
     "name": "Baidu AI Cloud Qianfan new-user inference",
     "categories": [
       "llm"
@@ -2571,6 +2771,8 @@
   },
   {
     "id": "cerebras-trial",
+    "zone": "global",
+    "discover": ["Trials & starter credits"],
     "name": "Cerebras Inference trial",
     "categories": [
       "llm"
@@ -2593,6 +2795,8 @@
   },
   {
     "id": "sarvam-signup",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Sarvam AI Model APIs signup credit",
     "categories": [
       "llm"
@@ -2615,6 +2819,8 @@
   },
   {
     "id": "nebius-token-factory",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "Nebius Token Factory trial",
     "categories": [
       "llm"
@@ -2636,6 +2842,8 @@
   },
   {
     "id": "openai-data-sharing",
+    "zone": "global",
+    "discover": ["Bonus campaigns"],
     "section": "api",
     "name": "OpenAI API data-sharing incentive",
     "categories": [
@@ -2659,6 +2867,8 @@
   },
   {
     "id": "huggingface-compute",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Hugging Face Subscription compute credits",
     "categories": [
       "llm",
@@ -2682,6 +2892,8 @@
   },
   {
     "id": "inference-net-welcome",
+    "zone": "global",
+    "discover": ["Top-up bonuses"],
     "name": "Inference.net First-payment bonus",
     "categories": [
       "llm"
@@ -2703,6 +2915,8 @@
   },
   {
     "id": "inference-net-oss",
+    "zone": "global",
+    "discover": ["Open source"],
     "name": "Inference.net Open-source compute grant",
     "categories": [
       "llm"
@@ -2724,6 +2938,8 @@
   },
   {
     "id": "baseten-startups",
+    "zone": "global",
+    "discover": ["Startups"],
     "name": "Baseten Startup Model API credits",
     "categories": [
       "llm"
@@ -2745,6 +2961,8 @@
   },
   {
     "id": "upstage-startups",
+    "zone": "global",
+    "discover": ["Startups"],
     "name": "Upstage Startup Solar API credits",
     "categories": [
       "llm"
@@ -2766,6 +2984,8 @@
   },
   {
     "id": "aws-activate",
+    "zone": "global",
+    "discover": ["Startups"],
     "name": "Amazon Web Services Activate credits for Bedrock",
     "categories": [
       "llm",
@@ -2789,6 +3009,8 @@
   },
   {
     "id": "codex-students",
+    "zone": "global",
+    "discover": ["Students"],
     "name": "Codex for Students",
     "categories": [
       "developer-tools"
@@ -2827,6 +3049,8 @@
   },
   {
     "id": "chatgpt-veterans",
+    "zone": "global",
+    "discover": ["Other eligibility"],
     "name": "ChatGPT Plus for US service members",
     "categories": [
       "developer-tools"
@@ -2855,6 +3079,8 @@
   },
   {
     "id": "chatgpt-academic-researchers",
+    "zone": "global",
+    "discover": ["Other eligibility"],
     "name": "ChatGPT for Academic Researchers",
     "categories": [
       "developer-tools"
@@ -2884,6 +3110,8 @@
   },
   {
     "id": "chatgpt-desktop-referrals",
+    "zone": "global",
+    "discover": ["Invites & referrals"],
     "review_days": 7,
     "name": "ChatGPT Desktop referrals",
     "categories": [
@@ -2912,6 +3140,8 @@
   },
   {
     "id": "chatgpt-trial-invite",
+    "zone": "global",
+    "discover": ["Invites & referrals"],
     "review_days": 7,
     "name": "ChatGPT subscription invitations",
     "categories": [
@@ -2940,6 +3170,8 @@
   },
   {
     "id": "revolut-go-invite",
+    "zone": "global",
+    "discover": ["Limited time", "Invites & referrals", "Member perks"],
     "name": "Revolut Standard or Plus invitation",
     "categories": [
       "developer-tools"
@@ -2969,6 +3201,8 @@
   },
   {
     "id": "revolut-go-premium",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Revolut Premium in Germany",
     "categories": [
       "subscription-perks"
@@ -2997,6 +3231,8 @@
   },
   {
     "id": "revolut-go-metal",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Revolut Metal in Germany",
     "categories": [
       "subscription-perks"
@@ -3025,6 +3261,8 @@
   },
   {
     "id": "revolut-go-ultra",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Revolut Ultra in Germany",
     "categories": [
       "subscription-perks"
@@ -3054,6 +3292,8 @@
   },
   {
     "id": "flow-daily",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Google Flow daily allowance",
     "categories": [
       "developer-tools"
@@ -3081,6 +3321,8 @@
   },
   {
     "id": "google-one-flow",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Extra Google Flow credits via Google One",
     "categories": [
       "subscription-perks"
@@ -3111,6 +3353,8 @@
   },
   {
     "id": "google-one-notebook",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Gemini Notebook (formerly NotebookLM) via Google One",
     "categories": [
       "subscription-perks"
@@ -3146,6 +3390,8 @@
   },
   {
     "id": "lenny-product-pass",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Lenny’s Product Pass",
     "categories": [
       "subscription-perks"
@@ -3183,6 +3429,8 @@
   },
   {
     "id": "lenny-google-ai-pro",
+    "zone": "global",
+    "discover": ["Member perks"],
     "pass_tier": "insider",
     "name": "Product Pass Insider → Google AI Pro",
     "categories": [
@@ -3214,6 +3462,8 @@
   },
   {
     "id": "lenny-openrouter",
+    "zone": "global",
+    "discover": ["Member perks"],
     "pass_tier": "insider",
     "name": "Product Pass Insider → OpenRouter",
     "categories": [
@@ -3245,6 +3495,8 @@
   },
   {
     "id": "muse-referral",
+    "zone": "global",
+    "discover": ["Invites & referrals"],
     "name": "Meta Muse referral rewards",
     "categories": [
       "developer-tools"
@@ -3272,6 +3524,8 @@
   },
   {
     "id": "claude-oss",
+    "zone": "global",
+    "discover": ["Open source"],
     "name": "Claude for Open Source",
     "categories": [
       "developer-tools"
@@ -3305,6 +3559,8 @@
   },
   {
     "id": "claude-holiday-2026",
+    "zone": "global",
+    "discover": ["Bonus campaigns", "Limited time", "Member perks"],
     "name": "Claude holiday usage boost",
     "categories": [
       "subscription-perks"
@@ -3333,6 +3589,8 @@
   },
   {
     "id": "claude-free",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Claude Free",
     "categories": [
       "developer-tools"
@@ -3360,6 +3618,8 @@
   },
   {
     "id": "claude-nonprofit",
+    "zone": "global",
+    "discover": ["Discounts", "Other eligibility"],
     "name": "Claude for Nonprofits",
     "categories": [
       "developer-tools"
@@ -3387,6 +3647,8 @@
   },
   {
     "id": "claude-startup-vc",
+    "zone": "global",
+    "discover": ["Startups"],
     "name": "Partner VC startup grants",
     "categories": [
       "developer-tools"
@@ -3415,6 +3677,8 @@
   },
   {
     "id": "github-student-pack",
+    "zone": "global",
+    "discover": ["Students"],
     "name": "GitHub Student Developer Pack",
     "categories": [
       "developer-tools"
@@ -3451,6 +3715,8 @@
   },
   {
     "id": "copilot-student",
+    "zone": "global",
+    "discover": ["Students"],
     "name": "Copilot Student",
     "categories": [
       "developer-tools"
@@ -3479,6 +3745,8 @@
   },
   {
     "id": "copilot-pro-community",
+    "zone": "global",
+    "discover": ["Open source", "Other eligibility"],
     "name": "Copilot Pro for teachers and maintainers",
     "categories": [
       "developer-tools"
@@ -3506,6 +3774,8 @@
   },
   {
     "id": "copilot-free",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Copilot Free",
     "categories": [
       "developer-tools"
@@ -3533,6 +3803,8 @@
   },
   {
     "id": "github-codespaces",
+    "zone": "global",
+    "discover": ["Students", "Free tiers"],
     "name": "Personal Codespaces allowance",
     "categories": [
       "developer-tools"
@@ -3567,6 +3839,8 @@
   },
   {
     "id": "github-actions",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Actions compute and artifact storage",
     "categories": [
       "developer-tools"
@@ -3594,6 +3868,8 @@
   },
   {
     "id": "github-nonprofit",
+    "zone": "global",
+    "discover": ["Discounts", "Other eligibility"],
     "name": "GitHub for Nonprofits",
     "categories": [
       "developer-tools"
@@ -3621,6 +3897,8 @@
   },
   {
     "id": "cursor-build-free",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Cursor / Grok Build Free",
     "categories": [
       "developer-tools"
@@ -3659,6 +3937,8 @@
   },
   {
     "id": "cursor-campus",
+    "zone": "global",
+    "discover": ["Students"],
     "name": "Campus promotions",
     "categories": [
       "developer-tools"
@@ -3685,6 +3965,8 @@
   },
   {
     "id": "perplexity-hp",
+    "zone": "global",
+    "discover": ["Limited time", "Member perks"],
     "name": "HP Windows device offer",
     "categories": [
       "developer-tools"
@@ -3722,6 +4004,8 @@
   },
   {
     "id": "perplexity-education",
+    "zone": "global",
+    "discover": ["Discounts", "Students", "Other eligibility"],
     "name": "Education Pro",
     "categories": [
       "developer-tools"
@@ -3755,6 +4039,8 @@
   },
   {
     "id": "perplexity-api-welcome",
+    "zone": "global",
+    "discover": ["Sign-up bonuses"],
     "name": "API sign-up credit",
     "categories": [
       "developer-tools"
@@ -3783,6 +4069,8 @@
   },
   {
     "id": "perplexity-standard",
+    "zone": "global",
+    "discover": ["Free tiers"],
     "name": "Standard search",
     "categories": [
       "developer-tools"
@@ -3809,6 +4097,7 @@
   },
   {
     "id": "perplexity-airtel",
+    "zone": "global",
     "name": "Airtel India promotion",
     "categories": [
       "developer-tools"
@@ -3836,6 +4125,8 @@
   },
   {
     "id": "lenny-elevenlabs",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "ElevenLabs · Creator",
     "categories": [
       "subscription-perks"
@@ -3862,6 +4153,8 @@
   },
   {
     "id": "lenny-gamma",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Gamma · Pro",
     "categories": [
       "subscription-perks"
@@ -3888,6 +4181,8 @@
   },
   {
     "id": "lenny-higgsfield",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Higgsfield · Pro",
     "categories": [
       "subscription-perks"
@@ -3915,6 +4210,8 @@
   },
   {
     "id": "lenny-lovable",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Lovable · Pro",
     "categories": [
       "subscription-perks"
@@ -3941,6 +4238,8 @@
   },
   {
     "id": "lenny-mercury",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Mercury · Personal",
     "categories": [
       "subscription-perks"
@@ -3979,6 +4278,8 @@
   },
   {
     "id": "lenny-n8n",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "n8n · Cloud Starter",
     "categories": [
       "subscription-perks"
@@ -4005,6 +4306,8 @@
   },
   {
     "id": "lenny-pangram",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Pangram · Professional",
     "categories": [
       "subscription-perks"
@@ -4032,6 +4335,8 @@
   },
   {
     "id": "lenny-replit",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Replit · Core",
     "categories": [
       "subscription-perks"
@@ -4058,6 +4363,8 @@
   },
   {
     "id": "lenny-resend",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Resend · Transactional Pro",
     "categories": [
       "subscription-perks"
@@ -4085,6 +4392,8 @@
   },
   {
     "id": "lenny-runway",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Runway · Pro",
     "categories": [
       "subscription-perks"
@@ -4112,6 +4421,8 @@
   },
   {
     "id": "lenny-stripe",
+    "zone": "global",
+    "discover": ["Discounts", "Member perks"],
     "name": "Stripe · Stripe Atlas",
     "categories": [
       "subscription-perks"
@@ -4149,6 +4460,8 @@
   },
   {
     "id": "lenny-x",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "X · The X Subscription",
     "categories": [
       "subscription-perks"
@@ -4176,6 +4489,8 @@
   },
   {
     "id": "lenny-brain-fm",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Brain.fm",
     "categories": [
       "subscription-perks"
@@ -4203,6 +4518,8 @@
   },
   {
     "id": "lenny-customer-io",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Customer.io · Essentials",
     "categories": [
       "subscription-perks"
@@ -4230,6 +4547,8 @@
   },
   {
     "id": "lenny-fin",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Fin · Fin AI Agent and Fin Advanced",
     "categories": [
       "subscription-perks"
@@ -4267,6 +4586,8 @@
   },
   {
     "id": "lenny-framer",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Framer · Pro",
     "categories": [
       "subscription-perks"
@@ -4293,6 +4614,8 @@
   },
   {
     "id": "lenny-granola",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Granola · Business",
     "categories": [
       "subscription-perks"
@@ -4319,6 +4642,8 @@
   },
   {
     "id": "lenny-jam",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Jam · Team",
     "categories": [
       "subscription-perks"
@@ -4346,6 +4671,8 @@
   },
   {
     "id": "lenny-langsmith",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "LangSmith · Plus",
     "categories": [
       "subscription-perks"
@@ -4373,6 +4700,8 @@
   },
   {
     "id": "lenny-linear",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Linear · Business",
     "categories": [
       "subscription-perks"
@@ -4399,6 +4728,8 @@
   },
   {
     "id": "lenny-magic-patterns",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Magic Patterns · Starter",
     "categories": [
       "subscription-perks"
@@ -4425,6 +4756,8 @@
   },
   {
     "id": "lenny-manus",
+    "zone": "unconfirmed",
+    "discover": ["Member perks"],
     "name": "Manus",
     "categories": [
       "subscription-perks"
@@ -4462,6 +4795,8 @@
   },
   {
     "id": "lenny-mobbin",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Mobbin · Team",
     "categories": [
       "subscription-perks"
@@ -4488,6 +4823,8 @@
   },
   {
     "id": "lenny-notion",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Notion · Business",
     "categories": [
       "subscription-perks"
@@ -4514,6 +4851,8 @@
   },
   {
     "id": "lenny-ploy",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Ploy · Starter",
     "categories": [
       "subscription-perks"
@@ -4540,6 +4879,8 @@
   },
   {
     "id": "lenny-posthog",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "PostHog · Scale",
     "categories": [
       "subscription-perks"
@@ -4577,6 +4918,8 @@
   },
   {
     "id": "lenny-railway",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Railway · Hobby",
     "categories": [
       "subscription-perks"
@@ -4603,6 +4946,8 @@
   },
   {
     "id": "lenny-readwise",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Readwise · Readwise and Reader",
     "categories": [
       "subscription-perks"
@@ -4630,6 +4975,8 @@
   },
   {
     "id": "lenny-sentry",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Sentry · Team",
     "categories": [
       "subscription-perks"
@@ -4667,6 +5014,8 @@
   },
   {
     "id": "lenny-supercut",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Supercut · Pro",
     "categories": [
       "subscription-perks"
@@ -4694,6 +5043,8 @@
   },
   {
     "id": "lenny-textexpander",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "TextExpander · Pro",
     "categories": [
       "subscription-perks"
@@ -4720,6 +5071,8 @@
   },
   {
     "id": "lenny-waking-up",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Waking Up",
     "categories": [
       "subscription-perks"
@@ -4747,6 +5100,8 @@
   },
   {
     "id": "lenny-warp",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Warp · Build",
     "categories": [
       "subscription-perks"
@@ -4774,6 +5129,8 @@
   },
   {
     "id": "lenny-wispr-flow",
+    "zone": "global",
+    "discover": ["Member perks"],
     "name": "Wispr Flow · Pro",
     "categories": [
       "subscription-perks"
@@ -4800,6 +5157,8 @@
   },
   {
     "id": "pollo-ai-referral",
+    "zone": "unconfirmed",
+    "discover": ["Invites & referrals"],
     "name": "Pollo AI referral rewards",
     "provider": "Pollo AI",
     "product": "Pollo AI",
@@ -4823,6 +5182,8 @@
   },
   {
     "id": "suno-referral",
+    "zone": "global",
+    "discover": ["Invites & referrals"],
     "name": "Suno referral rewards",
     "provider": "Suno",
     "product": "Suno",
@@ -4846,6 +5207,8 @@
   },
   {
     "id": "cutout-pro-referral",
+    "zone": "unconfirmed",
+    "discover": ["Invites & referrals"],
     "name": "Cutout.Pro referral rewards",
     "provider": "Cutout.Pro",
     "product": "Cutout.Pro",
@@ -4869,6 +5232,8 @@
   },
   {
     "id": "promeai-referral",
+    "zone": "unconfirmed",
+    "discover": ["Invites & referrals"],
     "name": "PromeAI referral rewards",
     "provider": "PromeAI",
     "product": "PromeAI",
@@ -4892,6 +5257,8 @@
   },
   {
     "id": "youmind-referral",
+    "zone": "unconfirmed",
+    "discover": ["Invites & referrals"],
     "name": "YouMind referral rewards",
     "provider": "YouMind",
     "product": "YouMind",

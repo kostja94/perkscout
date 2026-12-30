@@ -2,7 +2,11 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Validate](https://github.com/kostja94/perkscout/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/kostja94/perkscout/actions/workflows/validate.yml) [![Stars](https://img.shields.io/github/stars/kostja94/perkscout?style=social)](https://github.com/kostja94/perkscout/stargazers) [![Last commit](https://img.shields.io/github/last-commit/kostja94/perkscout/main)](https://github.com/kostja94/perkscout/commits/main/)
 
-Current offers: **170** · Providers: **83** · [All offers →](CATALOG.md#browse)
+Current offers: **149** · Providers: **66** · [All offers →](CATALOG.md#browse)
+
+**Explore** · [All collections](CATALOG.md#find-a-perk) · [Students](CATALOG.md#students) · [Startups](CATALOG.md#startups) · [Open source](CATALOG.md#open-source) · [Sign-up bonuses](CATALOG.md#sign-up-bonuses) · [Bonus campaigns](CATALOG.md#bonus-campaigns) · [Discounts](CATALOG.md#discounts) · [Invites & referrals](CATALOG.md#invites--referrals) · [China Zone](CATALOG.md#china-zone)
+
+The featured index covers global providers. The full catalog also includes China Zone and entries awaiting regional classification.
 
 <table>
 <tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
@@ -15,8 +19,6 @@ Current offers: **170** · Providers: **83** · [All offers →](CATALOG.md#brow
 
 ## Ending soon
 
-- **31 Dec 2026** · [Google Custom Search JSON API](CATALOG.md#google-cse)
-- **31 Dec 2026** · [Tencent Cloud TokenHub new-user trial](CATALOG.md#tencent-tokenhub)
 - **03 Jan 2027** · [Claude holiday usage boost](CATALOG.md#claude-holiday-2026) (paid subscription required)
 - **09 Jan 2027** · [Google AI Ultra third-party coding agent pilot](CATALOG.md#google-ai-ultra-agent-pilot) (paid subscription required)
 

@@ -1,5 +1,6 @@
 """Validate the canonical catalog and render its GitHub reading view."""
 import argparse
+import base64
 from datetime import date, timedelta
 import json
 from pathlib import Path
@@ -29,14 +30,20 @@ SECTIONS = {'personal': 'Personal accounts', 'targeted': 'Invitation only',
             'other': 'More products and plans'}
 
 
+DISCOVERY = ['Sign-up bonuses', 'Bonus campaigns', 'Limited time', 'Discounts', 'Invites & referrals', 'Top-up bonuses', 'Member perks', 'Students', 'Startups', 'Open source', 'Other eligibility', 'Trials & starter credits', 'Free tiers']
+
+
 def validate(rows):
     assert isinstance(rows, list) and rows, 'Catalog must be a nonempty array'
     ids = set()
     fields = {'id', 'name', 'categories', 'offer', 'allowance', 'registration',
               'credit_card', 'eligibility', 'overage', 'notes', 'sources', 'status', 'checked_on', 'provider', 'product'}
     for r in rows:
-        optional = {'ends_on', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
+        optional = {'discover', 'zone', 'ends_on', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
                     'steps', 'illustration', 'entry', 'report', 'review_days', 'pass_tier', 'referral'}
+        assert r.get('zone', 'unconfirmed') in ('global', 'china', 'unconfirmed')
+        tags = r.get('discover', [])
+        assert isinstance(tags, list) and len(tags) == len(set(tags)) and set(tags) <= set(DISCOVERY)
         if 'referral' in r:
             prefixes = {'Lovable': 'https://lovable.dev/invite/', 'Suno': 'https://suno.com/invite/@',
                         'Pollo AI': 'https://pollo.ai/invitation-landing?invite_code=',
@@ -176,8 +183,20 @@ def product_grid(current):
     return ['<table>', *['<tr>' + ''.join(items[i:i+4]) + '</tr>' for i in range(0, len(items), 4)], '</table>']
 
 
+def discovery_index(rows):
+    active = [r for r in rows if fresh(r)]
+    lines = ['## Find a perk', '',
+             'Browse by how you qualify. One offer can appear in several collections. Check local eligibility on the detail page.', '']
+    for title in [*DISCOVERY, 'China Zone']:
+        group = [r for r in active if (r.get('zone') == 'china' if title == 'China Zone'
+                 else r.get('zone') == 'global' and title in r.get('discover', []))]
+        if group:
+            lines += [f'### {title}', '', ' · '.join(offer_link(r) for r in group), '']
+    return lines
+
+
 def render_home(rows):
-    current = [row for row in rows if fresh(row)]
+    current = [row for row in rows if fresh(row) and row.get('zone') == 'global']
     providers = {row['provider'] for row in current}
     lines = [
         '# PerkScout: Free APIs, AI Credits & Subscription Perks', '',
@@ -186,11 +205,19 @@ def render_home(rows):
         '[![Stars](https://img.shields.io/github/stars/kostja94/perkscout?style=social)](https://github.com/kostja94/perkscout/stargazers) '
         '[![Last commit](https://img.shields.io/github/last-commit/kostja94/perkscout/main)](https://github.com/kostja94/perkscout/commits/main/)', '',
         f'Current offers: **{len(current)}** · Providers: **{len(providers)}** · [All offers →](CATALOG.md#browse)', '',
+        '**Explore** · [All collections](CATALOG.md#find-a-perk) · ' + ' · '.join(
+            f'[{name}](CATALOG.md#{slug})' for name, slug in
+            [('Students', 'students'), ('Startups', 'startups'), ('Open source', 'open-source'),
+             ('Sign-up bonuses', 'sign-up-bonuses'), ('Bonus campaigns', 'bonus-campaigns'),
+             ('Discounts', 'discounts'), ('Invites & referrals', 'invites--referrals'), ('China Zone', 'china-zone')]
+            if any((r.get('zone') == 'china' if name == 'China Zone' else
+                    r.get('zone') == 'global' and name in r.get('discover', [])) for r in rows if fresh(r))), '',
+        'The featured index covers global providers. The full catalog also includes China Zone and entries awaiting regional classification.', '',
         *product_grid(current), '',
         '**Membership bundles**  ·  [Lenny’s Product Pass](products/lenny.md)  ·  [Revolut](products/revolut.md)', '',
         '[All products](products/index.md)  ·  [My referral codes](products/referrals.md)  ·  [Subscription perks](CATALOG.md#subscription-perks)  ·  [Billing conditions](CATALOG.md#browse-by-conditions)', '',
     ]
-    urgent = sorted((r for r in current if 'ends_on' in r and
+    urgent = sorted((r for r in current if 'ends_on' in r and 'Limited time' in r.get('discover', []) and
                      date.fromisoformat(r['ends_on']) <= date.today() + timedelta(days=14)),
                     key=lambda r: r['ends_on'])
     if urgent:
@@ -280,6 +307,7 @@ def render(rows):
             '| [Provider index](#providers) | [Task index](#tasks) |', '',
             '[Browse by conditions](#browse-by-conditions) · [Subscription perks](#subscription-perks) · [Cloud credits](#cloud-credits) · [Pending review](#pending-review) · [No confirmed free offer](#no-confirmed-free-offer) · [Retired](#retired-offers) · [Audit coverage](AUDIT.md)', '',
             'For agents: read [canonical JSON](data/resources.json) or run `python scripts/build.py --query --provider Google --client "Antigravity CLI"` for currently reviewed matches.', '',
+            *discovery_index(rows),
             '## How to read this list', '',
             'Subscription perks require a paid plan. For bundled API credits, card requirements refer to the additional API account. Product credits are usable only as described in each offer. Free access and signup conditions are independent. Ongoing free access can still require registration, have rate limits, or restrict eligible regions. Unknown means not confirmed, not unrestricted.', '',
             'Verified means we checked official terms. We have not necessarily redeemed the offer. Entries leave current listings after their review window (up to 90 days) or on the first unavailable day, whichever comes first.', '',
@@ -522,10 +550,22 @@ def render_hub(rows, brand):
     return '\n'.join(out)
 
 
+def site_snapshot(rows):
+    """Export public, reviewed facts with a hard stop for each cached offer."""
+    logos = {}
+    for name, icon in LOGOS.items():
+        svg = (ROOT / 'products' / 'logos' / (icon + '.svg')).read_bytes()
+        logos[name] = 'data:image/svg+xml;base64,' + base64.b64encode(svg).decode()
+    return dict(asOf=date.today().isoformat(), tasks=CATEGORIES, logos=logos,
+                groups=DISCOVERY, rows=[dict(r, due=review_due(r).isoformat()) for r in rows
+                                       if fresh(r) and r.get('zone') in ('global', 'china')])
+
+
 def main():
     parser = argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--check', action='store_true')
+    mode.add_argument('--site', action='store_true', help='Print a static catalog.js snapshot')
     mode.add_argument('--query', action='store_true', help='Print current matching records as JSON')
     parser.add_argument('--id', help='Canonical offer ID or legacy alias')
     parser.add_argument('--provider')
@@ -538,6 +578,9 @@ def main():
     args = parser.parse_args()
     rows = json.loads((ROOT / 'data/resources.json').read_text(encoding='utf-8'))
     validate(rows)
+    if args.site:
+        print('window.PERKS = ' + json.dumps(site_snapshot(rows), separators=(',', ':')) + ';')
+        return
     filters = {'provider': args.provider, 'credit_card': args.credit_card}
     if args.query:
         matches = [dict(r, effective_status=effective_status(r)) for r in rows
