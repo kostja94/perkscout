@@ -38,34 +38,12 @@ date: 2026-12-30
 
 **A collection of partner benefits with individual redemption rules.** Verified students enrolled at eligible educational institutions.
 
-![PerkScout diagram showing Sign in → Verify school → Pick offers → Check renewal](images/github-student-pack.svg)
-
-*PerkScout illustration of the steps.*
-
 1. Sign in to your own GitHub account and open Education benefits.
 2. Start the student application and submit the requested school evidence directly to GitHub.
 3. After approval, open the Student Developer Pack. Check each partner’s restrictions before redeeming.
 4. Confirm each activation and renewal date at the partner. GitHub approval alone does not activate partner plans.
 
 **Before you continue** — Each partner sets renewal prices, expiration and eligibility. Check the terms on your account before accepting.
-
-<a id="guide-github-codespaces"></a>
-
-### Personal Codespaces allowance
-
-[Official entry](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) · [Terms and sources](../CATALOG.md#github-codespaces) · Reviewed 2026-12-30
-
-**Free includes 120 core-hours and 15 GB-month. Pro and verified students receive 180 core-hours and 20 GB-month monthly.** Personal account responsible for the codespace. Organization billing is separate.
-
-![PerkScout diagram showing Check owner → Choose cores → Track storage](images/github-codespaces.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Check the billing owner and monthly allowance.
-2. Choose the core count. Two cores use two core-hours per hour.
-3. Stop idle environments and review storage and spending controls.
-
-**Before you continue** — Additional usage may be charged when paid billing is enabled. Stored environments can still consume storage when stopped. Check the terms on your account before accepting.
 
 <a id="guide-copilot-student"></a>
 
@@ -105,6 +83,22 @@ date: 2026-12-30
 2. Check the selected plan and the completion counter.
 
 **Before you continue** — Wait for refresh or review paid plan options. Check the terms on your account before accepting.
+
+<a id="guide-github-codespaces"></a>
+
+### Personal Codespaces allowance
+
+[Official entry](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) · [Terms and sources](../CATALOG.md#github-codespaces) · Reviewed 2026-12-30
+
+**Free includes 120 core-hours and 15 GB-month. Pro and verified students receive 180 core-hours and 20 GB-month monthly.** Personal account responsible for the codespace. Organization billing is separate.
+
+[View the provider’s screenshots](https://docs.github.com/en/codespaces/quickstart)
+
+1. Check the billing owner and monthly allowance.
+2. Choose the core count. Two cores use two core-hours per hour.
+3. Stop idle environments and review storage and spending controls.
+
+**Before you continue** — Additional usage may be charged when paid billing is enabled. Stored environments can still consume storage when stopped. Check the terms on your account before accepting.
 
 <a id="guide-github-actions"></a>
 

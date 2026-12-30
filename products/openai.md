@@ -54,6 +54,20 @@ Personal usage credits, API grants and workspace balances have separate limits. 
 
 ## Redemption guides
 
+<a id="guide-openai-codex-for-oss"></a>
+
+### OpenAI Codex for Open Source
+
+[Official entry](https://openai.com/form/codex-for-oss/) · [Terms and sources](../CATALOG.md#openai-codex-for-oss) · Reviewed 2026-12-30
+
+**Six months of ChatGPT Pro with Codex for selected maintainers. Project API grants vary by award.** Maintainers of active open-source projects can apply. OpenAI reviews applications on a rolling basis and considers project adoption, ecosystem importance and evidence of ongoing maintenance.
+
+1. Choose a public project you actively maintain. Gather links to releases, reviews and adoption evidence.
+2. Describe your role, ecosystem impact and proposed Codex use in the official application.
+3. Check the decision for personal Pro access, project credits and separate security eligibility.
+
+**Before you continue** — The fund sets each project grant individually. Check the award terms for its expiry and the receiving API organization for billing after the grant is exhausted. Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately. The Codex client tag refers to the included Pro subscription. Project API grants are approved separately.
+
 <a id="guide-chatgpt-pro-api"></a>
 
 ### ChatGPT Pro API credits
@@ -61,10 +75,6 @@ Personal usage credits, API grants and workspace balances have separate limits. 
 [Official entry](https://chatgpt.com/settings/billing) · [Terms and sources](../CATALOG.md#chatgpt-pro-api) · Reviewed 2026-12-30
 
 **Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period.** Paid Pro subscription owner for at least seven days. Plus and trials excluded. Use the same email and own the receiving API organization with billing access. Availability varies by country and account.
-
-![PerkScout diagram showing Open Billing → Choose org → Confirm link → Check grants](images/chatgpt-pro-api.svg)
-
-*PerkScout illustration of the steps.*
 
 1. Open Settings → Billing and find the API credits benefit. A plan change may restart the seven-day wait.
 2. Check the receiving API organization name and ID. Grants cannot be transferred. Unlinking immediately forfeits unused credits from this benefit.
@@ -81,10 +91,6 @@ Personal usage credits, API grants and workspace balances have separate limits. 
 
 **One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant.** Eligible US personal Plus or Pro accounts while the offer is displayed and supplies last.
 
-![PerkScout diagram showing Accept offer → Connect Adobe → Run a task → Check usage](images/chatgpt-adobe-promo.svg)
-
-*PerkScout illustration of the steps.*
-
 1. Switch to your personal account on ChatGPT web or desktop. Open the Adobe listing. If you only see Install, stop and check eligibility.
 2. Accept the reward before installing or connecting Adobe. Acceptance does not reserve credits.
 3. Within seven days, attach a non-sensitive photo in ChatGPT or Codex on that account. Ask “@Adobe crop this photo to a square.” Check that Adobe returns the edit.
@@ -100,29 +106,11 @@ Personal usage credits, API grants and workspace balances have separate limits. 
 
 **2,500 credits (USD 100) for Codex, once per student. Valid for 12 months in eligible markets.** Free, Go, Plus or Pro. Study at a degree-granting university in the US or Canada and reside in either country when claiming.
 
-![PerkScout diagram showing Sign in → Verify student → Check usage](images/codex-students.svg)
-
-*PerkScout illustration of the steps.*
-
 1. Sign in to the personal ChatGPT account that should receive the grant.
 2. Verify current enrollment using your university email. It can differ from your sign-in email.
 3. Return to that personal workspace and check Usage for the grant and expiry.
 
 **Before you continue** — Plan limits apply after depletion unless you buy more credits. Extends Codex usage. No API balance is issued.
-
-<a id="guide-openai-codex-for-oss"></a>
-
-### OpenAI Codex for Open Source
-
-[Official entry](https://openai.com/form/codex-for-oss/) · [Terms and sources](../CATALOG.md#openai-codex-for-oss) · Reviewed 2026-12-30
-
-**Six months of ChatGPT Pro with Codex for selected maintainers. Project API grants vary by award.** Maintainers of active open-source projects can apply. OpenAI reviews applications on a rolling basis and considers project adoption, ecosystem importance and evidence of ongoing maintenance.
-
-1. Choose a public project you actively maintain. Gather links to releases, reviews and adoption evidence.
-2. Describe your role, ecosystem impact and proposed Codex use in the official application.
-3. Check the decision for personal Pro access, project credits and separate security eligibility.
-
-**Before you continue** — The fund sets each project grant individually. Check the award terms for its expiry and the receiving API organization for billing after the grant is exhausted. Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately. The Codex client tag refers to the included Pro subscription. Project API grants are approved separately.
 
 <a id="guide-chatgpt-veterans"></a>
 

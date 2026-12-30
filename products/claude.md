@@ -43,33 +43,11 @@ date: 2026-12-30
 
 **Paid Max includes USD 100 and Ultra includes USD 200 per month.** Subscription holder. Pro excluded. Seven days on an eligible plan. Console Owner, Admin or Billing role required. No additional API card needed.
 
-![PerkScout diagram showing Check plan → Choose org → Verify grant](images/claude-individual-api.svg)
-
-*PerkScout illustration of the steps.*
-
 1. After seven days on an eligible plan, open Claude → Settings → Billing and find the monthly API benefit.
 2. Select the intended Claude Console organization. Verify your role and organization before linking.
 3. Open Console → Billing to check the grant amount and expiry. Review auto-reload before starting API jobs.
 
 **Before you continue** — Monthly grant first, then purchased credits or auto-reload if configured. Requests stop without funds. Link one Console organization in Billing. No rollover. Supports the Claude API and API-key runs of claude -p. Does not extend signed-in Claude Code limits.
-
-<a id="guide-claude-oss"></a>
-
-### Claude for Open Source
-
-[Official entry](https://claude.com/contact-sales/claude-for-oss) · [Terms and sources](../CATALOG.md#claude-oss) · Reviewed 2026-12-30
-
-**Six months of Claude Ultra for approved contributors.** Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered.
-
-![PerkScout diagram showing Check criteria → Show impact → Apply](images/claude-oss.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Choose a qualifying route on the official application, such as package adoption or accepted contributions.
-2. Link the public projects and show your impact with releases, dependency counts or merged pull requests.
-3. Apply and wait for approval. Check your subscription and reminder email before the six months end.
-
-**Before you continue** — Previous paid plan resumes at its prior rate unless canceled. Otherwise access returns to Free. Approval is discretionary. This is Claude account access, separate from an API grant.
 
 <a id="guide-claude-team-api"></a>
 
@@ -83,6 +61,20 @@ date: 2026-12-30
 2. Select the intended Console organization and verify the shared grant and expiry on its Billing page.
 
 **Before you continue** — Monthly grant first, then purchased credits or auto-reload if configured. Requests stop without funds. Link one Console organization in Billing. No rollover. Supports the Claude API and API-key runs of claude -p. Does not extend signed-in Claude Code limits.
+
+<a id="guide-claude-oss"></a>
+
+### Claude for Open Source
+
+[Official entry](https://claude.com/contact-sales/claude-for-oss) · [Terms and sources](../CATALOG.md#claude-oss) · Reviewed 2026-12-30
+
+**Six months of Claude Ultra for approved contributors.** Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered.
+
+1. Choose a qualifying route on the official application, such as package adoption or accepted contributions.
+2. Link the public projects and show your impact with releases, dependency counts or merged pull requests.
+3. Apply and wait for approval. Check your subscription and reminder email before the six months end.
+
+**Before you continue** — Previous paid plan resumes at its prior rate unless canceled. Otherwise access returns to Free. Approval is discretionary. This is Claude account access, separate from an API grant.
 
 <a id="guide-claude-holiday-2026"></a>
 

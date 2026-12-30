@@ -22,24 +22,6 @@ Cursor plans now appear under Grok Build. Check legacy terms before switching. A
 
 ## Redemption guides
 
-<a id="guide-cursor-build-free"></a>
-
-### Cursor / Grok Build Free
-
-[Official entry](https://docs.grok.com/build/agents-window/help/account-and-billing/pricing) · [Terms and sources](../CATALOG.md#cursor-build-free) · Reviewed 2026-12-30
-
-**Limited Agent, Chat and Tab use with first-party Grok and Composer models.** Free tier for new users. Legacy Hobby has equivalent Build access.
-
-![PerkScout diagram showing Check plan → Choose Free → Check usage](images/cursor-build-free.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Check whether your account shows a legacy plan or the current X Subscription.
-2. For a new account, select Free. On an existing Hobby account, keep your current plan to retain the free route.
-3. Use a first-party model and verify plan usage. Switching a legacy subscription is permanent.
-
-**Before you continue** — Wait for the allowance to reset or review upgrade prices. No paid migration is required for this free route.
-
 <a id="guide-grok-bot-build"></a>
 
 ### Grok Bot with legacy Cursor / Grok Build
@@ -52,6 +34,20 @@ Cursor plans now appear under Grok Build. Check legacy terms before switching. A
 2. Sign in to Grok Bot with the same Build account. Confirm the weekly allowance before enabling paid overages.
 
 **Before you continue** — Enabled on-demand billing can charge for additional usage up to the configured limit. Product usage only. Linking a separate SuperGrok or X Premium+ account does not stack allowances and cannot be undone.
+
+<a id="guide-cursor-build-free"></a>
+
+### Cursor / Grok Build Free
+
+[Official entry](https://docs.grok.com/build/agents-window/help/account-and-billing/pricing) · [Terms and sources](../CATALOG.md#cursor-build-free) · Reviewed 2026-12-30
+
+**Limited Agent, Chat and Tab use with first-party Grok and Composer models.** Free tier for new users. Legacy Hobby has equivalent Build access.
+
+1. Check whether your account shows a legacy plan or the current X Subscription.
+2. For a new account, select Free. On an existing Hobby account, keep your current plan to retain the free route.
+3. Use a first-party model and verify plan usage. Switching a legacy subscription is permanent.
+
+**Before you continue** — Wait for the allowance to reset or review upgrade prices. No paid migration is required for this free route.
 
 ## Outside the current list
 

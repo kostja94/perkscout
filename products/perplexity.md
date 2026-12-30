@@ -40,10 +40,6 @@ date: 2026-12-30
 
 **30 days of Pro plus 1,000 Computer credits.** New subscribers on eligible HP Windows devices. One redemption per device by 31 March 2027.
 
-![PerkScout diagram showing Get the app → Enter code → Verify HP → Check Pro](images/perplexity-hp.svg)
-
-*PerkScout illustration of the steps.*
-
 1. Install Perplexity Computer for Windows from the official HP offer page on the qualifying device.
 2. Sign in and open Settings → Account → Redeem Code. Enter PERPLEXITYHP in the app.
 3. Allow the eligibility check. Continue in the browser using the same account and confirm the first month costs zero.
@@ -58,10 +54,6 @@ date: 2026-12-30
 [Official entry](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro) · [Terms and sources](../CATALOG.md#perplexity-education) · Reviewed 2026-12-30
 
 **Discounted Pro for USD 10 per month, with a lower monthly equivalent on annual billing.** Students and educators verified via SheerID. Web checkout only.
-
-![PerkScout diagram showing Check billing → Select role → Verify rate](images/perplexity-education.svg)
-
-*PerkScout illustration of the steps.*
 
 1. Sign in on the website. For a PayPal or mobile subscription, wait until the old subscription ends before switching.
 2. Open Upgrade → Education and choose the correct student or faculty verification flow.

@@ -75,124 +75,12 @@ A listing does not reserve a code. Starting pass access or claiming a code gener
 
 **Annual (USD 200/year) lists 22 tools. Insider (USD 400/year) lists 36 with priority access. Inventory varies.** Eligible Annual and Insider subscriptions. Listening to the podcast or holding a regular monthly plan does not qualify.
 
-![PerkScout diagram showing Check plan → Claim code → Redeem → Check billing](images/lenny-product-pass.svg)
-
-*PerkScout illustration of the steps.*
-
 1. Sign in with your eligible newsletter account. Check the tier required for the product.
 2. Claim each code separately while available. A subscription does not reserve codes.
 3. Redeem on the partner site before its deadline. A claimed code alone does not activate the trial.
 4. Check the amount due, end date and renewal settings with each partner.
 
 **Before you continue** — Check each partner’s billing terms. Cancel the newsletter in Substack. Losing eligibility may revoke benefits. Codes can run out. Once access begins or an offer is claimed, refunds are generally excluded subject to applicable law. Check eligibility before accessing the pass.
-
-<a id="guide-lenny-mercury"></a>
-
-### Mercury · Personal
-
-[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-mercury) · Reviewed 2026-12-30
-
-**Two years of Personal membership.** Insider only. Partner restrictions and remaining codes vary.
-
-![PerkScout diagram showing Check access → Review terms → Confirm offer](images/lenny-mercury.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
-2. The offer covers membership. Account approval and banking eligibility are separate.
-3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
-
-**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. The offer covers membership. Account approval and banking eligibility are separate.
-
-<a id="guide-lenny-stripe"></a>
-
-### Stripe · Stripe Atlas
-
-[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-stripe) · Reviewed 2026-12-30
-
-**40% off Stripe Atlas incorporation.** Insider only. Partner restrictions and remaining codes vary.
-
-![PerkScout diagram showing Check access → Review terms → Confirm offer](images/lenny-stripe.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
-2. Review the final formation fee and ongoing obligations before proceeding.
-3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
-
-**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Review the final formation fee and ongoing obligations before proceeding.
-
-<a id="guide-lenny-fin"></a>
-
-### Fin · Fin AI Agent and Fin Advanced
-
-[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-fin) · Reviewed 2026-12-30
-
-**One year with five seats and USD 100 per month in AI outcome credits.** Annual + Insider. Partner restrictions and remaining codes vary.
-
-![PerkScout diagram showing Check access → Review terms → Confirm offer](images/lenny-fin.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
-2. Check the seat count and monthly outcome budget before turning on live automation.
-3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
-
-**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Check the seat count and monthly outcome budget before turning on live automation.
-
-<a id="guide-lenny-manus"></a>
-
-### Manus
-
-[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-manus) · Reviewed 2026-12-30
-
-**4,000 credits each month for one year.** Annual + Insider. Partner restrictions and remaining codes vary.
-
-![PerkScout diagram showing Check access → Review terms → Confirm offer](images/lenny-manus.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
-2. Check the monthly balance after redemption and before running agents.
-3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
-
-**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Check the monthly balance after redemption and before running agents.
-
-<a id="guide-lenny-posthog"></a>
-
-### PostHog · Scale
-
-[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-posthog) · Reviewed 2026-12-30
-
-**One year of Scale with doubled monthly limits.** Annual + Insider. Partner restrictions and remaining codes vary.
-
-![PerkScout diagram showing Check access → Review terms → Confirm offer](images/lenny-posthog.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
-2. Confirm the doubled thresholds and spending caps before sending events.
-3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
-
-**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Confirm the doubled thresholds and spending caps before sending events.
-
-<a id="guide-lenny-sentry"></a>
-
-### Sentry · Team
-
-[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-sentry) · Reviewed 2026-12-30
-
-**One year of Team delivered as credits.** Annual + Insider. Partner restrictions and remaining codes vary.
-
-![PerkScout diagram showing Check access → Review terms → Confirm offer](images/lenny-sentry.svg)
-
-*PerkScout illustration of the steps.*
-
-1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
-2. Check the organization credit balance and event budget before sending errors.
-3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
-
-**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Check the organization credit balance and event budget before sending errors.
 
 <a id="guide-lenny-google-ai-pro"></a>
 
@@ -219,6 +107,90 @@ A listing does not reserve a code. Starting pass access or claiming a code gener
 2. Claim and activate on the partner site before the displayed deadline.
 
 **Before you continue** — Check the partner’s paid rates and renewal terms before redemption. Official offer announced. Individual code availability has not been tested.
+
+<a id="guide-lenny-mercury"></a>
+
+### Mercury · Personal
+
+[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-mercury) · Reviewed 2026-12-30
+
+**Two years of Personal membership.** Insider only. Partner restrictions and remaining codes vary.
+
+1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
+2. The offer covers membership. Account approval and banking eligibility are separate.
+3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
+
+**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. The offer covers membership. Account approval and banking eligibility are separate.
+
+<a id="guide-lenny-stripe"></a>
+
+### Stripe · Stripe Atlas
+
+[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-stripe) · Reviewed 2026-12-30
+
+**40% off Stripe Atlas incorporation.** Insider only. Partner restrictions and remaining codes vary.
+
+1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
+2. Review the final formation fee and ongoing obligations before proceeding.
+3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
+
+**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Review the final formation fee and ongoing obligations before proceeding.
+
+<a id="guide-lenny-fin"></a>
+
+### Fin · Fin AI Agent and Fin Advanced
+
+[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-fin) · Reviewed 2026-12-30
+
+**One year with five seats and USD 100 per month in AI outcome credits.** Annual + Insider. Partner restrictions and remaining codes vary.
+
+1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
+2. Check the seat count and monthly outcome budget before turning on live automation.
+3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
+
+**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Check the seat count and monthly outcome budget before turning on live automation.
+
+<a id="guide-lenny-manus"></a>
+
+### Manus
+
+[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-manus) · Reviewed 2026-12-30
+
+**4,000 credits each month for one year.** Annual + Insider. Partner restrictions and remaining codes vary.
+
+1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
+2. Check the monthly balance after redemption and before running agents.
+3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
+
+**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Check the monthly balance after redemption and before running agents.
+
+<a id="guide-lenny-posthog"></a>
+
+### PostHog · Scale
+
+[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-posthog) · Reviewed 2026-12-30
+
+**One year of Scale with doubled monthly limits.** Annual + Insider. Partner restrictions and remaining codes vary.
+
+1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
+2. Confirm the doubled thresholds and spending caps before sending events.
+3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
+
+**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Confirm the doubled thresholds and spending caps before sending events.
+
+<a id="guide-lenny-sentry"></a>
+
+### Sentry · Team
+
+[Official entry](https://www.lennysproductpass.com/) · [Terms and sources](../CATALOG.md#lenny-sentry) · Reviewed 2026-12-30
+
+**One year of Team delivered as credits.** Annual + Insider. Partner restrictions and remaining codes vary.
+
+1. Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.
+2. Check the organization credit balance and event budget before sending errors.
+3. Redeem through the partner link and verify the price, duration and remaining usage before proceeding.
+
+**Before you continue** — Check renewal pricing and any usage charges at the partner before activation. Check the organization credit balance and event budget before sending errors.
 
 ## Outside the current list
 

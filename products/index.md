@@ -18,6 +18,7 @@ Partner benefits appear under the membership and the receiving product. Each lin
 | Alibaba Cloud | [Alibaba Cloud Model Studio free inference (Beijing)](../CATALOG.md#aliyun-model-studio) |
 | Amazon Web Services | [Amazon Web Services Activate credits for Bedrock](../CATALOG.md#aws-activate) |
 | Andi | [Andi Search API](../CATALOG.md#andi) |
+| Ant Digital | [Ant Digital MaaS · 新客免费版](../CATALOG.md#ant-maas-free) |
 | Apify | [Apify](../CATALOG.md#apify) |
 | Baidu AI Cloud | [Baidu AI Cloud Qianfan new-user inference](../CATALOG.md#baidu-qianfan) |
 | Baseten | [Baseten Startup Model API credits](../CATALOG.md#baseten-startups) |

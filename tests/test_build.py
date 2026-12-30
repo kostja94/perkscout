@@ -79,12 +79,12 @@ class CatalogTests(unittest.TestCase):
 
     def test_guide_expiry_and_short_review(self):
         r = dict(self.row, provider='Meta', id='demo', entry='https://example.org/',
-                 steps=['a', 'b', 'c'], illustration=['Go', 'A & B', 'Check'], review_days=7)
+                 steps=['a', 'b', 'c'], walkthrough='https://example.org/screenshots', review_days=7)
         today = date.today()
         r['checked_on'] = (today - timedelta(days=7)).isoformat()
         self.assertIn('guide-demo', build.render_home([r]))
-        self.assertIn('images/demo.svg', build.render_hub([r], 'Meta'))
-        self.assertIn('A &amp; B', build.diagram(r))
+        self.assertIn(r['walkthrough'], build.render_hub([r], 'Meta'))
+        self.assertNotIn('images/demo.svg', build.render_hub([r], 'Meta'))
         r['checked_on'] = (today - timedelta(days=8)).isoformat()
         self.assertNotIn('guide-demo', build.render_home([r]))
         self.assertNotIn(r['entry'], build.render_hub([r], 'Meta'))
@@ -110,7 +110,7 @@ class CatalogTests(unittest.TestCase):
         rows = [global_row, china, stale, unknown]
         build.validate(rows)
         lines = build.discovery_index(rows)
-        student = lines[lines.index('### Students') + 2]
+        student = lines[lines.index('### Students') + 4]
         self.assertIn(global_row['id'], student)
         self.assertNotIn('(#cn)', student)
         self.assertIn('### China Zone', lines)
@@ -119,6 +119,22 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(export[0]['due'], build.review_due(global_row).isoformat())
         with self.assertRaises(AssertionError):
             build.validate([dict(global_row, discover=['Students', 'Students'])])
+
+    def test_native_collection_pages(self):
+        selected = dict(self.row, zone='global', discover=['Students', 'Discounts'])
+        china = dict(selected, zone='china', id='china-sample')
+        past = dict(selected, id='past', ends_on=date.today().isoformat())
+        rows = [selected, china, past]
+        home = build.render_home(rows)
+        for slug in ('students', 'discounts', 'china'):
+            self.assertIn(f'products/{slug}.md', home)
+            page = build.collection_page(rows, slug)
+            self.assertIn('Official terms', page)
+            self.assertNotIn('#past', page)
+            self.assertEqual('#china-sample' in page, slug == 'china')
+            self.assertEqual(('#' + selected['id']) in page, slug != 'china')
+        self.assertNotIn('products/startups.md', home)
+        self.assertFalse(set(build.COLLECTIONS) & set(build.HUBS.values()))
 
     def test_pending_date(self):
         self.row['status'] = 'pending'
@@ -181,7 +197,7 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn('Recurring free quota', page)
         self.assertNotIn('paid subscription required', build.offer_link(dict(self.row, categories=['llm'])))
 
-    def test_home_preserves_offer_links_without_copying_allowances(self):
+    def test_home_preserves_offer_links_and_only_features_selected_allowances(self):
         rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
         for row in rows:
             row['allowance'] = f"Test allowance for {row['id']}"
@@ -193,7 +209,9 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn(anchor, home)
                 self.assertIn(anchor, catalog)
                 self.assertIn(f'CATALOG.md#{row["id"]}', home)
-                self.assertNotIn(row['allowance'], home)
+                featured = row['id'] in {'google-cloud-welcome', 'codex-students', 'claude-oss',
+                                         'you-signup', 'chatgpt-adobe-promo'}
+                self.assertEqual((row['allowance'] + ' |') in home, featured and build.fresh(row))
 
     def test_home_feature_and_counts_follow_review_status(self):
         example = dict(self.row, id='cloudflare-workers-ai', overage='Free requests stop.')

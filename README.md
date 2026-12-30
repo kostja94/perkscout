@@ -1,73 +1,112 @@
 # PerkScout: Free APIs, AI Credits & Subscription Perks
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Validate](https://github.com/kostja94/perkscout/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/kostja94/perkscout/actions/workflows/validate.yml) [![Stars](https://img.shields.io/github/stars/kostja94/perkscout?style=social)](https://github.com/kostja94/perkscout/stargazers) [![Last commit](https://img.shields.io/github/last-commit/kostja94/perkscout/main)](https://github.com/kostja94/perkscout/commits/main/)
+Find a benefit you qualify for, see what it costs and claim it from the provider.
 
-Current offers: **149** · Providers: **66** · [All offers →](CATALOG.md#browse)
+[Browse perks](#browse-perks) **·** [Student deals](products/students.md) (5) · [Startup credits](products/startups.md) (5) · [Open source](products/oss.md) (4) · [China Zone](products/china.md) (11) **·** [All products](products/index.md)
 
-**Explore** · [All collections](CATALOG.md#find-a-perk) · [Students](CATALOG.md#students) · [Startups](CATALOG.md#startups) · [Open source](CATALOG.md#open-source) · [Sign-up bonuses](CATALOG.md#sign-up-bonuses) · [Bonus campaigns](CATALOG.md#bonus-campaigns) · [Discounts](CATALOG.md#discounts) · [Invites & referrals](CATALOG.md#invites--referrals) · [China Zone](CATALOG.md#china-zone)
+## Start here
 
-The featured index covers global providers. The full catalog also includes China Zone and entries awaiting regional classification.
+| Offer | What you get | Eligibility |
+| --- | --- | --- |
+| **[Google Cloud welcome credit](CATALOG.md#google-cloud-welcome)** | USD 300 for 90 days, once per eligible new customer. | New Google Cloud customers subject to verification and trial terms. |
+| **[Codex for Students](products/openai.md#guide-codex-students)** | 2,500 credits (USD 100) for Codex, once per student. Valid for 12 months in eligible markets. | Free, Go, Plus or Pro. Study at a degree-granting university in the US or Canada and reside in either country when claiming. |
+| **[Claude for Open Source](products/claude.md#guide-claude-oss)** | Six months of Claude Ultra for approved contributors. | Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered. |
+| **[You.com API signup credits](CATALOG.md#you-signup)** | USD 10 in Web Search API credit at signup, plus USD 90 after account verification, for up to USD 100 total. | Create a developer account; complete verification for the additional credit. No payment card is required. |
+| **[ChatGPT Adobe plugin promotion](products/openai.md#guide-chatgpt-adobe-promo)** | One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant. | Eligible US personal Plus or Pro accounts while the offer is displayed and supplies last. |
 
-<table>
-<tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
-<tr><td align="center" width="25%"><a href="products/cursor.md"><img src="products/logos/cursor.svg" width="44" height="44" alt=""><br><strong>Cursor</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/perplexity.md"><img src="products/logos/perplexity.svg" width="44" height="44" alt=""><br><strong>Perplexity</strong></a><br><sub>4 offers</sub></td><td align="center" width="25%"><a href="products/meta.md"><img src="products/logos/meta.svg" width="44" height="44" alt=""><br><strong>Meta Muse</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/openrouter.md"><img src="products/logos/openrouter.svg" width="44" height="44" alt=""><br><strong>OpenRouter</strong></a><br><sub>2 offers</sub></td></tr>
-</table>
+## Browse perks
 
-**Membership bundles**  ·  [Lenny’s Product Pass](products/lenny.md)  ·  [Revolut](products/revolut.md)
+| I want to… | Collections |
+| --- | --- |
+| Get credits | [Sign-up bonuses](products/signup.md) (10) · [Bonus campaigns](products/campaigns.md) (5) · [Top-up bonuses](products/top-ups.md) (1) |
+| Try a product | [Free tiers](products/free-tiers.md) (46) · [Trials & starter credits](products/trials.md) (11) |
+| Save on a purchase | [Discounts & promo codes](products/discounts.md) (4) · [Limited-time offers](products/limited.md) (5) |
+| Use an invitation or a membership | [Invites & referrals](products/invites.md) (6) · [Membership perks](products/membership.md) (56) |
+| Use my school affiliation | [Student deals](products/students.md) (5) · [Educators](products/educators.md) (2) · [Research](products/research.md) (1) |
+| Apply for project funding | [Startup credits](products/startups.md) (5) · [Open source](products/oss.md) (4) |
+| Check other eligibility | [Nonprofits](products/nonprofits.md) (2) · [Teams & businesses](products/teams.md) (3) · [Community programs](products/community.md) (1) |
+| Reduce signup requirements | [No extra card](products/no-card.md) (37) · [No registration](products/no-signup.md) (3) |
+| Browse mainland Chinese providers | [China Zone](products/china.md) (11) |
 
-[All products](products/index.md)  ·  [My referral codes](products/referrals.md)  ·  [Subscription perks](CATALOG.md#subscription-perks)  ·  [Billing conditions](CATALOG.md#browse-by-conditions)
+Global index · Current offers: **149** · Providers: **66**
+
+Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.
 
 ## Ending soon
 
 - **03 Jan 2027** · [Claude holiday usage boost](CATALOG.md#claude-holiday-2026) (paid subscription required)
 - **09 Jan 2027** · [Google AI Ultra third-party coding agent pilot](CATALOG.md#google-ai-ultra-agent-pilot) (paid subscription required)
 
-## Step-by-step guides
+## Browse by product
 
-| I want to… | Start here |
-|---|---|
-| Use my student status | [Codex for Students](products/openai.md#guide-codex-students) · [GitHub Student Developer Pack](products/github.md#guide-github-student-pack) · [Education Pro](products/perplexity.md#guide-perplexity-education) |
-| Claim API credits | [ChatGPT Pro API credits](products/openai.md#guide-chatgpt-pro-api) · [Claude Max and Ultra API credits](products/claude.md#guide-claude-individual-api) |
-| Build software | [Claude for Open Source](products/claude.md#guide-claude-oss) · [Personal Codespaces allowance](products/github.md#guide-github-codespaces) · [Cursor / Grok Build Free](products/cursor.md#guide-cursor-build-free) |
-| Redeem a partner benefit | [ChatGPT Adobe plugin promotion](products/openai.md#guide-chatgpt-adobe-promo) · [Lenny’s Product Pass](products/lenny.md#guide-lenny-product-pass) · [HP Windows device offer](products/perplexity.md#guide-perplexity-hp) |
+<table>
+<tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
+<tr><td align="center" width="25%"><a href="products/cursor.md"><img src="products/logos/cursor.svg" width="44" height="44" alt=""><br><strong>Cursor</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/perplexity.md"><img src="products/logos/perplexity.svg" width="44" height="44" alt=""><br><strong>Perplexity</strong></a><br><sub>4 offers</sub></td><td align="center" width="25%"><a href="products/meta.md"><img src="products/logos/meta.svg" width="44" height="44" alt=""><br><strong>Meta Muse</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/openrouter.md"><img src="products/logos/openrouter.svg" width="44" height="44" alt=""><br><strong>OpenRouter</strong></a><br><sub>2 offers</sub></td></tr>
+</table>
 
-<details><summary>What happens if my script keeps running?</summary>
+[All products](products/index.md) · [Lenny’s Product Pass](products/lenny.md) · [Revolut](products/revolut.md) · [Personal referral disclosures](products/referrals.md)
 
-**Cloudflare Workers AI** — Free requests fail after the allowance. Workers Paid bills USD 0.011 per additional 1,000 neurons.
+## Build a project
 
-[See the free allowance and how to get an API token →](CATALOG.md#cloudflare-workers-ai)
+[Model APIs](CATALOG.md#llm) · [Search](CATALOG.md#web-search) · [Fetch URLs](CATALOG.md#url-fetch) · [Scraping](CATALOG.md#web-scraping) · [Browsers](CATALOG.md#browser-infrastructure) · [Cloud credits](CATALOG.md#cloud-credits) · [All tasks](CATALOG.md#tasks)
+
+Check [billing conditions](CATALOG.md#browse-by-conditions) before running unattended jobs. A plan may require payment even when the API needs no additional card.
+
+**[Cloudflare Workers AI](CATALOG.md#cloudflare-workers-ai)** · Free requests fail after the allowance. Workers Paid bills USD 0.011 per additional 1,000 neurons.
+
+<details><summary>Step-by-step claim guides</summary>
+
+- [OpenAI Codex for Open Source](products/openai.md#guide-openai-codex-for-oss)
+- [ChatGPT Pro API credits](products/openai.md#guide-chatgpt-pro-api)
+- [Claude Max and Ultra API credits](products/claude.md#guide-claude-individual-api)
+- [Claude Team API credits](products/claude.md#guide-claude-team-api)
+- [Grok Bot with legacy Cursor / Grok Build](products/cursor.md#guide-grok-bot-build)
+- [ChatGPT Adobe plugin promotion](products/openai.md#guide-chatgpt-adobe-promo)
+- [Codex for Students](products/openai.md#guide-codex-students)
+- [ChatGPT Plus for US service members](products/openai.md#guide-chatgpt-veterans)
+- [ChatGPT for Academic Researchers](products/openai.md#guide-chatgpt-academic-researchers)
+- [ChatGPT Desktop referrals](products/openai.md#guide-chatgpt-desktop-referrals)
+- [ChatGPT subscription invitations](products/openai.md#guide-chatgpt-trial-invite)
+- [Revolut Standard or Plus invitation](products/revolut.md#guide-revolut-go-invite)
+- [Revolut Premium in Germany](products/revolut.md#guide-revolut-go-premium)
+- [Revolut Metal in Germany](products/revolut.md#guide-revolut-go-metal)
+- [Revolut Ultra in Germany](products/revolut.md#guide-revolut-go-ultra)
+- [Google Flow daily allowance](products/google.md#guide-flow-daily)
+- [Extra Google Flow credits via Google One](products/google.md#guide-google-one-flow)
+- [Gemini Notebook (formerly NotebookLM) via Google One](products/google.md#guide-google-one-notebook)
+- [Lenny’s Product Pass](products/lenny.md#guide-lenny-product-pass)
+- [Product Pass Insider → Google AI Pro](products/lenny.md#guide-lenny-google-ai-pro)
+- [Product Pass Insider → OpenRouter](products/lenny.md#guide-lenny-openrouter)
+- [Claude for Open Source](products/claude.md#guide-claude-oss)
+- [Claude holiday usage boost](products/claude.md#guide-claude-holiday-2026)
+- [Claude Free](products/claude.md#guide-claude-free)
+- [Claude for Nonprofits](products/claude.md#guide-claude-nonprofit)
+- [Partner VC startup grants](products/claude.md#guide-claude-startup-vc)
+- [GitHub Student Developer Pack](products/github.md#guide-github-student-pack)
+- [Copilot Student](products/github.md#guide-copilot-student)
+- [Copilot Pro for teachers and maintainers](products/github.md#guide-copilot-pro-community)
+- [Copilot Free](products/github.md#guide-copilot-free)
+- [Personal Codespaces allowance](products/github.md#guide-github-codespaces)
+- [Actions compute and artifact storage](products/github.md#guide-github-actions)
+- [GitHub for Nonprofits](products/github.md#guide-github-nonprofit)
+- [Cursor / Grok Build Free](products/cursor.md#guide-cursor-build-free)
+- [HP Windows device offer](products/perplexity.md#guide-perplexity-hp)
+- [Education Pro](products/perplexity.md#guide-perplexity-education)
+- [API sign-up credit](products/perplexity.md#guide-perplexity-api-welcome)
+- [Standard search](products/perplexity.md#guide-perplexity-standard)
+- [Mercury · Personal](products/lenny.md#guide-lenny-mercury)
+- [Stripe · Stripe Atlas](products/lenny.md#guide-lenny-stripe)
+- [Fin · Fin AI Agent and Fin Advanced](products/lenny.md#guide-lenny-fin)
+- [PostHog · Scale](products/lenny.md#guide-lenny-posthog)
+- [Sentry · Team](products/lenny.md#guide-lenny-sentry)
 
 </details>
 
-<details><summary>Browse APIs and infrastructure by task</summary>
+<details><summary>Query the catalog with Python or JSON</summary>
 
-| I want to… | Start here |
-| --- | --- |
-| Call a language model from my app | [LLM APIs](CATALOG.md#llm) |
-| Add search or read a web page | [Web search](CATALOG.md#web-search) · [URL fetching](CATALOG.md#url-fetch) |
-| Scrape a site or automate a browser | [Web scraping](CATALOG.md#web-scraping) · [Hosted browsers](CATALOG.md#browser-infrastructure) |
-| Check a plan I already pay for | [Subscription perks](CATALOG.md#subscription-perks) |
-| Fund infrastructure for a project | [Cloud credits](CATALOG.md#cloud-credits) |
+[Raw JSON](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema](CONTRIBUTING.md)
 
-[Browse by provider](CATALOG.md#providers)
-
-</details>
-
-<details><summary>Review policy and contributions</summary>
-
-We check eligibility, allowances and billing terms against official sources and flag unknown conditions. Entries due for another check move to [pending review](CATALOG.md#pending-review).
-
-Found a new offer or a billing rule that changed? [Suggest an update with the official source](CONTRIBUTING.md).
-
-</details>
-
-<a id="for-agents"></a>
-<a id="query-the-catalog"></a>
-<details><summary>For developers and agents · JSON, CLI and examples</summary>
-
-[Raw JSON catalog](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema](CONTRIBUTING.md)
-
-From the repository root with Python 3.11+:
+Python 3.11+ from the repository root. The CLI shows current records by default. The raw data includes history. Use `--status all` to inspect `effective_status`.
 
 ```sh
 python scripts/build.py --query --category llm --credit-card not-required
@@ -75,16 +114,11 @@ python scripts/build.py --query --provider Google --client "Antigravity CLI"
 python scripts/build.py --query --brand OpenAI
 ```
 
-The CLI returns current offers by default. The [JSON file](data/resources.json) also includes historical records. To include those in a query, use `--status all` and inspect `effective_status`.
-
-The card filter means no **additional** card is required. Some offers require a paid subscription. Read `eligibility` and `overage` for the plan before concluding that calls stop at the limit. Client filters match documented access routes only.
-
 </details>
 
-[Suggest an offer](CONTRIBUTING.md) · [Audit](AUDIT.md) · [License](LICENSE) · [Logo credits](products/logos/sources.json)
+[Suggest a correction](CONTRIBUTING.md) · [Pending reviews](CATALOG.md#pending-review) · [Audit](AUDIT.md) · [License](LICENSE) · [Icon credits](products/logos/sources.json)
 
-<details>
-<summary>Links from earlier catalog editions</summary>
+<details><summary>Legacy bookmarks and complete offer index</summary>
 
 - <a id="browse"></a>[Browse](CATALOG.md#browse)
 - <a id="how-to-read-this-list"></a>[How to read this list](CATALOG.md#how-to-read-this-list)
@@ -114,8 +148,10 @@ The card filter means no **additional** card is required. Some offers require a 
 - <a id="perplexity-airtel"></a>[Airtel India promotion](CATALOG.md#perplexity-airtel) (retired)
 - <a id="algolia"></a>[Algolia Free Plan](CATALOG.md#algolia)
 - <a id="aliyun-model-studio"></a>[Alibaba Cloud Model Studio free inference (Beijing)](CATALOG.md#aliyun-model-studio)
+- <a id="ant-maas-alipay-winter"></a>[Alipay AI 福利社 · 蚂蚁 MaaS 冬促体验包](CATALOG.md#ant-maas-alipay-winter) (pending review)
 - <a id="aws-activate"></a>[Amazon Web Services Activate credits for Bedrock](CATALOG.md#aws-activate)
 - <a id="andi"></a>[Andi Search API](CATALOG.md#andi)
+- <a id="ant-maas-free"></a>[Ant Digital MaaS · 新客免费版](CATALOG.md#ant-maas-free)
 - <a id="apify"></a>[Apify](CATALOG.md#apify)
 - <a id="baidu-qianfan"></a>[Baidu AI Cloud Qianfan new-user inference](CATALOG.md#baidu-qianfan)
 - <a id="baidu-search"></a>[Baidu AI Search](CATALOG.md#baidu-search) (pending review)

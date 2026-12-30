@@ -36,8 +36,6 @@ Your signup bonus does not require a purchase. My workspace only qualifies if yo
 
 [My referral · IDYLXTO](https://lovable.dev/invite/IDYLXTO) · [Without my code](https://lovable.dev/) · [Terms and sources](../CATALOG.md#lovable-referral) · Checked 2026-12-30
 
-![Open invite → Sign up → Check credits](images/lovable-referral.svg)
-
 1. Open my invitation before creating your Lovable account.
 2. Sign up and open your new workspace.
 3. Check your build-and-chat balance for the 10 bonus credits.
@@ -85,4 +83,4 @@ Join through my invitation as a new user and create 10 songs. Signing up alone d
 
 An earlier invitation showed 100 credits each at signup. The public link now requires login, so neither reward is confirmed.
 
-[My unverified referral link](https://youmind.com/invite/2P1ZA6) · [Without my code](https://youmind.com/)
+[Check current terms](https://youmind.com/)

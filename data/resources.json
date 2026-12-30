@@ -2011,7 +2011,6 @@
     "discover": ["Member perks"],
     "section": "api",
     "entry": "https://chatgpt.com/settings/billing",
-    "illustration": ["Open Billing", "Choose org", "Confirm link", "Check grants"],
     "steps": [
       "Open Settings → Billing and find the API credits benefit. A plan change may restart the seven-day wait.",
       "Check the receiving API organization name and ID. Grants cannot be transferred. Unlinking immediately forfeits unused credits from this benefit.",
@@ -2044,7 +2043,7 @@
   {
     "id": "chatgpt-business-api",
     "zone": "global",
-    "discover": ["Member perks"],
+    "discover": ["Member perks", "Teams"],
     "section": "teams",
     "name": "ChatGPT Business API credits",
     "categories": [
@@ -2075,7 +2074,6 @@
     "discover": ["Member perks"],
     "section": "api",
     "entry": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
-    "illustration": ["Check plan", "Choose org", "Verify grant"],
     "steps": [
       "After seven days on an eligible plan, open Claude → Settings → Billing and find the monthly API benefit.",
       "Select the intended Claude Console organization. Verify your role and organization before linking.",
@@ -2105,7 +2103,7 @@
   {
     "id": "claude-team-api",
     "zone": "global",
-    "discover": ["Member perks"],
+    "discover": ["Member perks", "Teams"],
     "section": "teams",
     "entry": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
     "steps": [
@@ -2211,11 +2209,6 @@
       "Open my invitation before creating your Lovable account.",
       "Sign up and open your new workspace.",
       "Check your build-and-chat balance for the 10 bonus credits."
-    ],
-    "illustration": [
-      "Open invite",
-      "Sign up",
-      "Check credits"
     ]
   },
   {
@@ -2379,7 +2372,6 @@
     "review_days": 7,
     "section": "personal",
     "entry": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
-    "illustration": ["Accept offer", "Connect Adobe", "Run a task", "Check usage"],
     "steps": [
       "Switch to your personal account on ChatGPT web or desktop. Open the Adobe listing. If you only see Install, stop and check eligibility.",
       "Accept the reward before installing or connecting Adobe. Acceptance does not reserve credits.",
@@ -3040,11 +3032,6 @@
     ],
     "clients": [
       "Codex"
-    ],
-    "illustration": [
-      "Sign in",
-      "Verify student",
-      "Check usage"
     ]
   },
   {
@@ -3080,7 +3067,7 @@
   {
     "id": "chatgpt-academic-researchers",
     "zone": "global",
-    "discover": ["Other eligibility"],
+    "discover": ["Research"],
     "name": "ChatGPT for Academic Researchers",
     "categories": [
       "developer-tools"
@@ -3419,12 +3406,6 @@
       "Redeem on the partner site before its deadline. A claimed code alone does not activate the trial.",
       "Check the amount due, end date and renewal settings with each partner."
     ],
-    "illustration": [
-      "Check plan",
-      "Claim code",
-      "Redeem",
-      "Check billing"
-    ],
     "review_days": 7
   },
   {
@@ -3550,11 +3531,6 @@
       "Choose a qualifying route on the official application, such as package adoption or accepted contributions.",
       "Link the public projects and show your impact with releases, dependency counts or merged pull requests.",
       "Apply and wait for approval. Check your subscription and reminder email before the six months end."
-    ],
-    "illustration": [
-      "Check criteria",
-      "Show impact",
-      "Apply"
     ]
   },
   {
@@ -3619,7 +3595,7 @@
   {
     "id": "claude-nonprofit",
     "zone": "global",
-    "discover": ["Discounts", "Other eligibility"],
+    "discover": ["Discounts", "Nonprofits"],
     "name": "Claude for Nonprofits",
     "categories": [
       "developer-tools"
@@ -3705,12 +3681,6 @@
       "Start the student application and submit the requested school evidence directly to GitHub.",
       "After approval, open the Student Developer Pack. Check each partner’s restrictions before redeeming.",
       "Confirm each activation and renewal date at the partner. GitHub approval alone does not activate partner plans."
-    ],
-    "illustration": [
-      "Sign in",
-      "Verify school",
-      "Pick offers",
-      "Check renewal"
     ]
   },
   {
@@ -3746,7 +3716,7 @@
   {
     "id": "copilot-pro-community",
     "zone": "global",
-    "discover": ["Open source", "Other eligibility"],
+    "discover": ["Open source", "Educators"],
     "name": "Copilot Pro for teachers and maintainers",
     "categories": [
       "developer-tools"
@@ -3803,6 +3773,7 @@
   },
   {
     "id": "github-codespaces",
+    "walkthrough": "https://docs.github.com/en/codespaces/quickstart",
     "zone": "global",
     "discover": ["Students", "Free tiers"],
     "name": "Personal Codespaces allowance",
@@ -3830,11 +3801,6 @@
       "Check the billing owner and monthly allowance.",
       "Choose the core count. Two cores use two core-hours per hour.",
       "Stop idle environments and review storage and spending controls."
-    ],
-    "illustration": [
-      "Check owner",
-      "Choose cores",
-      "Track storage"
     ]
   },
   {
@@ -3869,7 +3835,7 @@
   {
     "id": "github-nonprofit",
     "zone": "global",
-    "discover": ["Discounts", "Other eligibility"],
+    "discover": ["Discounts", "Nonprofits", "Teams"],
     "name": "GitHub for Nonprofits",
     "categories": [
       "developer-tools"
@@ -3928,12 +3894,7 @@
     "beneficiary": "Cursor",
     "routes": {
       "Cursor": "Grok Build Free and legacy Hobby."
-    },
-    "illustration": [
-      "Check plan",
-      "Choose Free",
-      "Check usage"
-    ]
+    }
   },
   {
     "id": "cursor-campus",
@@ -3993,19 +3954,13 @@
       "Allow the eligibility check. Continue in the browser using the same account and confirm the first month costs zero.",
       "Return to the app to check Pro and the bonus. Record the renewal date."
     ],
-    "illustration": [
-      "Get the app",
-      "Enter code",
-      "Verify HP",
-      "Check Pro"
-    ],
     "ends_on": "2027-04-01",
     "review_days": 14
   },
   {
     "id": "perplexity-education",
     "zone": "global",
-    "discover": ["Discounts", "Students", "Other eligibility"],
+    "discover": ["Discounts", "Students", "Educators"],
     "name": "Education Pro",
     "categories": [
       "developer-tools"
@@ -4030,11 +3985,6 @@
       "Sign in on the website. For a PayPal or mobile subscription, wait until the old subscription ends before switching.",
       "Open Upgrade → Education and choose the correct student or faculty verification flow.",
       "Verify through SheerID. Check the billing interval and discounted total before confirming."
-    ],
-    "illustration": [
-      "Check billing",
-      "Select role",
-      "Verify rate"
     ]
   },
   {
@@ -4269,12 +4219,7 @@
       "The offer covers membership. Account approval and banking eligibility are separate.",
       "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
     ],
-    "entry": "https://www.lennysproductpass.com/",
-    "illustration": [
-      "Check access",
-      "Review terms",
-      "Confirm offer"
-    ]
+    "entry": "https://www.lennysproductpass.com/"
   },
   {
     "id": "lenny-n8n",
@@ -4451,12 +4396,7 @@
       "Review the final formation fee and ongoing obligations before proceeding.",
       "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
     ],
-    "entry": "https://www.lennysproductpass.com/",
-    "illustration": [
-      "Check access",
-      "Review terms",
-      "Confirm offer"
-    ]
+    "entry": "https://www.lennysproductpass.com/"
   },
   {
     "id": "lenny-x",
@@ -4577,12 +4517,7 @@
       "Check the seat count and monthly outcome budget before turning on live automation.",
       "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
     ],
-    "entry": "https://www.lennysproductpass.com/",
-    "illustration": [
-      "Check access",
-      "Review terms",
-      "Confirm offer"
-    ]
+    "entry": "https://www.lennysproductpass.com/"
   },
   {
     "id": "lenny-framer",
@@ -4786,12 +4721,7 @@
       "Check the monthly balance after redemption and before running agents.",
       "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
     ],
-    "entry": "https://www.lennysproductpass.com/",
-    "illustration": [
-      "Check access",
-      "Review terms",
-      "Confirm offer"
-    ]
+    "entry": "https://www.lennysproductpass.com/"
   },
   {
     "id": "lenny-mobbin",
@@ -4909,12 +4839,7 @@
       "Confirm the doubled thresholds and spending caps before sending events.",
       "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
     ],
-    "entry": "https://www.lennysproductpass.com/",
-    "illustration": [
-      "Check access",
-      "Review terms",
-      "Confirm offer"
-    ]
+    "entry": "https://www.lennysproductpass.com/"
   },
   {
     "id": "lenny-railway",
@@ -5005,12 +4930,7 @@
       "Check the organization credit balance and event budget before sending errors.",
       "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
     ],
-    "entry": "https://www.lennysproductpass.com/",
-    "illustration": [
-      "Check access",
-      "Review terms",
-      "Confirm offer"
-    ]
+    "entry": "https://www.lennysproductpass.com/"
   },
   {
     "id": "lenny-supercut",
@@ -5279,5 +5199,61 @@
     "status": "pending",
     "checked_on": null,
     "review_days": 14
+  },
+  {
+    "id": "ant-maas-free",
+    "zone": "china",
+    "discover": [
+      "Sign-up bonuses"
+    ],
+    "name": "Ant Digital MaaS · 新客免费版",
+    "categories": [
+      "llm",
+      "multimodal"
+    ],
+    "offer": "trial",
+    "allowance": "1,000 Credit for eligible new users. Credits are shared across supported models. Token usage varies by model.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "New users only. Look for 免费版 on the official pricing page and confirm the zero price before claiming.",
+    "overage": "Check expiry and remaining credit in the console. Paid packages are separate.",
+    "notes": "No invitation code is required for the free plan. Do not assume another campaign can be combined with it.",
+    "sources": [
+      "https://maas.antdigital.com/pricing",
+      "https://maas.antdigital.com/chat/text"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Ant Digital",
+    "product": "Token Plan for Agent",
+    "entry": "https://maas.antdigital.com/pricing",
+    "review_days": 7
+  },
+  {
+    "id": "ant-maas-alipay-winter",
+    "zone": "china",
+    "discover": [
+      "Bonus campaigns",
+      "Limited time"
+    ],
+    "name": "Alipay AI 福利社 · 蚂蚁 MaaS 冬促体验包",
+    "categories": [
+      "llm",
+      "multimodal"
+    ],
+    "offer": "application",
+    "allowance": "A CNY 0 trial with 2,000 Credit appeared in Alipay on 23 December 2026. Current availability is unconfirmed.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "In Alipay, search for AI 福利社 and open 写代码. Look for the CNY 0 trial. If only a paid offer appears, stop.",
+    "overage": "Check the expiry shown for the individual pack. The CNY 29.90 package is a separate purchase.",
+    "notes": "The public campaign page now advertises a paid package. Do not count the trial as a current grant or add it to the new-user plan.",
+    "sources": [
+      "https://maas.antdigital.com/h5/token-plan-for-agent"
+    ],
+    "status": "pending",
+    "checked_on": null,
+    "provider": "Ant Digital",
+    "product": "Token Plan for Agent"
   }
 ]

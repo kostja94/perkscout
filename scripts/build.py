@@ -6,7 +6,6 @@ import json
 from pathlib import Path
 import sys
 from urllib.parse import urlparse
-from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {'web-search': 'Web Search', 'web-scraping': 'Web Scraping',
@@ -30,7 +29,7 @@ SECTIONS = {'personal': 'Personal accounts', 'targeted': 'Invitation only',
             'other': 'More products and plans'}
 
 
-DISCOVERY = ['Sign-up bonuses', 'Bonus campaigns', 'Limited time', 'Discounts', 'Invites & referrals', 'Top-up bonuses', 'Member perks', 'Students', 'Startups', 'Open source', 'Other eligibility', 'Trials & starter credits', 'Free tiers']
+DISCOVERY = ['Educators', 'Research', 'Nonprofits', 'Teams', 'Sign-up bonuses', 'Bonus campaigns', 'Limited time', 'Discounts', 'Invites & referrals', 'Top-up bonuses', 'Member perks', 'Students', 'Startups', 'Open source', 'Other eligibility', 'Trials & starter credits', 'Free tiers']
 
 
 def validate(rows):
@@ -40,7 +39,7 @@ def validate(rows):
               'credit_card', 'eligibility', 'overage', 'notes', 'sources', 'status', 'checked_on', 'provider', 'product'}
     for r in rows:
         optional = {'discover', 'zone', 'ends_on', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
-                    'steps', 'illustration', 'entry', 'report', 'review_days', 'pass_tier', 'referral'}
+                    'steps', 'walkthrough', 'entry', 'report', 'review_days', 'pass_tier', 'referral'}
         assert r.get('zone', 'unconfirmed') in ('global', 'china', 'unconfirmed')
         tags = r.get('discover', [])
         assert isinstance(tags, list) and len(tags) == len(set(tags)) and set(tags) <= set(DISCOVERY)
@@ -62,14 +61,9 @@ def validate(rows):
             assert r['pass_tier'] in ('both', 'insider')
         if 'steps' in r:
             assert 'entry' in r
-        for key in ('steps', 'illustration'):
-            if key in r:
-                assert isinstance(r[key], list) and r[key] and all(isinstance(v, str) and v.strip() for v in r[key])
-        if 'illustration' in r:
-            assert 3 <= len(r['illustration']) == len(r['steps']) <= 4
-            assert all(len(v) <= 16 for v in r['illustration'])
-            assert r['id'].isascii() and r['id'].replace('-', '').isalnum()
-        for key in ('entry', 'report'):
+            assert isinstance(r['steps'], list) and r['steps'] and all(
+                isinstance(v, str) and v.strip() for v in r['steps'])
+        for key in ('entry', 'report', 'walkthrough'):
             if key in r:
                 assert urlparse(r[key]).scheme == 'https' and urlparse(r[key]).hostname
         if 'report' in r:
@@ -191,89 +185,154 @@ def discovery_index(rows):
         group = [r for r in active if (r.get('zone') == 'china' if title == 'China Zone'
                  else r.get('zone') == 'global' and title in r.get('discover', []))]
         if group:
-            lines += [f'### {title}', '', ' · '.join(offer_link(r) for r in group), '']
+            lines += [f'### {title}', '', f'[Compare eligibility and rewards](products/{next(k for k, v in COLLECTIONS.items() if v[1] == title)}.md)', '', ' · '.join(offer_link(r) for r in group), '']
     return lines
 
 
+COLLECTIONS = {
+    'signup': ('Sign-up bonuses', 'Sign-up bonuses', 'See what arrives at registration and what needs verification.'),
+    'campaigns': ('Bonus campaigns', 'Bonus campaigns', 'Earn credits, tokens or additional usage by completing a task.'),
+    'limited': ('Limited-time offers', 'Limited time', 'Check campaign deadlines separately from the life of your credits.'),
+    'discounts': ('Discounts & promo codes', 'Discounts', 'Compare the price you still pay and any plan restrictions.'),
+    'invites': ('Invites & referrals', 'Invites & referrals', 'Check what both parties receive and what triggers the reward.'),
+    'top-ups': ('Top-up bonuses', 'Top-up bonuses', 'A payment is required before you receive the bonus.'),
+    'free-tiers': ('Free tiers', 'Free tiers', 'Find ongoing access and recurring allowances. Check limits before automating.'),
+    'trials': ('Trials & starter credits', 'Trials & starter credits', 'Try a product for a fixed period or use a one-time credit.'),
+    'membership': ('Membership perks', 'Member perks', 'See what your paid plan or partner purchase already includes.'),
+    'students': ('Student deals', 'Students', 'Check enrollment, verification method, eligible countries and renewals.'),
+    'startups': ('Startup credits', 'Startups', 'Check company age, funding and partner requirements before applying.'),
+    'oss': ('Open source', 'Open source', 'Find grants for open-source projects and individual contributors.'),
+    'educators': ('Educators', 'Educators', 'Review teaching and institution requirements.'),
+    'research': ('Research', 'Research', 'Check academic affiliations and publication requirements.'),
+    'nonprofits': ('Nonprofits', 'Nonprofits', 'Check organization verification and minimum seat counts.'),
+    'teams': ('Teams & businesses', 'Teams', 'Compare team plans, workspace ownership and seat requirements.'),
+    'community': ('Community programs', 'Other eligibility', 'Explore offers for specific professions and communities.'),
+    'china': ('China Zone', 'China Zone', 'Mainland Chinese providers. Account and market restrictions vary by offer.'),
+    'no-card': ('No extra card', 'No extra card', 'No additional card is required for this offer. A paid membership may still be needed.'),
+    'no-signup': ('No registration', 'No registration', 'Try a service without creating an account. Shared usage limits may apply.'),
+}
+
+
+def collection_rows(rows, tag):
+    def matches(r):
+        if tag == 'China Zone':
+            return r.get('zone') == 'china'
+        if r.get('zone') != 'global':
+            return False
+        if tag == 'No extra card':
+            return r['credit_card'] == 'not-required'
+        if tag == 'No registration':
+            return r['registration'] == 'not-required'
+        return tag in r.get('discover', [])
+
+    return sorted((r for r in rows if fresh(r) and matches(r)),
+                  key=lambda r: (r.get('ends_on', '9999') if tag == 'Limited time' else '',
+                                 r['name'].casefold()))
+
+
+def collection_page(rows, slug):
+    title, tag, intro = COLLECTIONS[slug]
+    group = collection_rows(rows, tag)
+    lines = ['---', f'title: "PerkScout · {title}"', f'description: "{intro}"',
+             'type: index', 'date: 2026-12-30', '---', '', f'# {title}', '',
+             '[PerkScout](../README.md) / [All collections](../README.md#browse-perks) · [All products](index.md)', '',
+             intro, '']
+    if not group:
+        return '\n'.join(lines + ['No current offers. [Check pending reviews](../CATALOG.md#pending-review).', ''])
+    if slug == 'china':
+        for item in rows:
+            if item['id'] == 'ant-maas-alipay-winter' and item['status'] == 'pending':
+                lines += ['> **Historical offer · availability unconfirmed**',
+                          f'> [Alipay AI 福利社 · 蚂蚁 MaaS](../CATALOG.md#{item["id"]}) · {item["allowance"]}',
+                          f'> {item["eligibility"]}', '']
+    if slug == 'invites':
+        lines += ['[Personal invitation links and maintainer rewards](referrals.md)', '']
+    lines += [f'**{len(group)} current** · Select a product for limits, billing and verification dates.', '',
+              '| Product | What you get | Who qualifies |', '| --- | --- | --- |']
+    for r in group:
+        title = cell(r['name'])
+        source = r.get('entry') or r['sources'][0]
+        entry = f'**[{title}](../CATALOG.md#{r["id"]})**<br>[Official terms]({source})'
+        reward = cell(r['allowance'])
+        if r.get('ends_on') and 'Limited time' in r.get('discover', []):
+            last = date.fromisoformat(r['ends_on']) - timedelta(days=1)
+            reward += f'<br>**Through {last:%d %b %Y}**'
+        gate = cell(r['eligibility'])
+        if 'subscription-perks' in r['categories']:
+            gate = '**Paid plan** · ' + gate
+        if r.get('steps') and hub_for(r):
+            gate += f'<br>[Claim guide]({hub_for(r)}.md#guide-{r["id"]})'
+        lines.append(f'| {entry} | {reward} | {gate} |')
+    return '\n'.join(lines + ['', '[Back to collections](../README.md#browse-perks) · [Review policy](../CONTRIBUTING.md)', ''])
+
+
 def render_home(rows):
-    current = [row for row in rows if fresh(row) and row.get('zone') == 'global']
-    providers = {row['provider'] for row in current}
+    current = [r for r in rows if fresh(r) and r.get('zone') == 'global']
+    by_id = {r['id']: r for r in current}
+    counts = {k: len(collection_rows(rows, tag)) for k, (_, tag, _) in COLLECTIONS.items()}
+
+    def links(keys):
+        return ' · '.join(f'[{COLLECTIONS[k][0]}](products/{k}.md) ({counts[k]})'
+                          for k in keys.split() if counts[k])
+
     lines = [
         '# PerkScout: Free APIs, AI Credits & Subscription Perks', '',
-        '[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) '
-        '[![Validate](https://github.com/kostja94/perkscout/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/kostja94/perkscout/actions/workflows/validate.yml) '
-        '[![Stars](https://img.shields.io/github/stars/kostja94/perkscout?style=social)](https://github.com/kostja94/perkscout/stargazers) '
-        '[![Last commit](https://img.shields.io/github/last-commit/kostja94/perkscout/main)](https://github.com/kostja94/perkscout/commits/main/)', '',
-        f'Current offers: **{len(current)}** · Providers: **{len(providers)}** · [All offers →](CATALOG.md#browse)', '',
-        '**Explore** · [All collections](CATALOG.md#find-a-perk) · ' + ' · '.join(
-            f'[{name}](CATALOG.md#{slug})' for name, slug in
-            [('Students', 'students'), ('Startups', 'startups'), ('Open source', 'open-source'),
-             ('Sign-up bonuses', 'sign-up-bonuses'), ('Bonus campaigns', 'bonus-campaigns'),
-             ('Discounts', 'discounts'), ('Invites & referrals', 'invites--referrals'), ('China Zone', 'china-zone')]
-            if any((r.get('zone') == 'china' if name == 'China Zone' else
-                    r.get('zone') == 'global' and name in r.get('discover', [])) for r in rows if fresh(r))), '',
-        'The featured index covers global providers. The full catalog also includes China Zone and entries awaiting regional classification.', '',
-        *product_grid(current), '',
-        '**Membership bundles**  ·  [Lenny’s Product Pass](products/lenny.md)  ·  [Revolut](products/revolut.md)', '',
-        '[All products](products/index.md)  ·  [My referral codes](products/referrals.md)  ·  [Subscription perks](CATALOG.md#subscription-perks)  ·  [Billing conditions](CATALOG.md#browse-by-conditions)', '',
+        'Find a benefit you qualify for, see what it costs and claim it from the provider.', '',
+        ' **·** '.join(filter(None, ['[Browse perks](#browse-perks)', links('students startups oss china'),
+                                   '[All products](products/index.md)'])), '',
     ]
-    urgent = sorted((r for r in current if 'ends_on' in r and 'Limited time' in r.get('discover', []) and
-                     date.fromisoformat(r['ends_on']) <= date.today() + timedelta(days=14)),
-                    key=lambda r: r['ends_on'])
+    picks = [by_id[k] for k in ('google-cloud-welcome', 'codex-students', 'claude-oss',
+                                 'you-signup', 'chatgpt-adobe-promo') if k in by_id]
+    if picks:
+        lines += ['## Start here', '', '| Offer | What you get | Eligibility |', '| --- | --- | --- |']
+        for r in picks:
+            target = f'products/{hub_for(r)}.md#guide-{r["id"]}' if r.get('steps') and hub_for(r) else f'CATALOG.md#{r["id"]}'
+            lines.append(f'| **[{cell(r["name"])}]({target})** | {cell(r["allowance"])} | {cell(r["eligibility"])} |')
+        lines.append('')
+    lines += ['## Browse perks', '', '| I want to… | Collections |', '| --- | --- |']
+    for action, keys in [
+        ('Get credits', 'signup campaigns top-ups'),
+        ('Try a product', 'free-tiers trials'),
+        ('Save on a purchase', 'discounts limited'),
+        ('Use an invitation or a membership', 'invites membership'),
+        ('Use my school affiliation', 'students educators research'),
+        ('Apply for project funding', 'startups oss'),
+        ('Check other eligibility', 'nonprofits teams community'),
+        ('Reduce signup requirements', 'no-card no-signup'),
+        ('Browse mainland Chinese providers', 'china')]:
+        if links(keys):
+            lines.append(f'| {action} | {links(keys)} |')
+    lines += ['', f'Global index · Current offers: **{len(current)}** · Providers: **{len({r["provider"] for r in current})}**', '',
+              'Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.', '']
+    urgent = collection_rows(rows, 'Limited time')
+    urgent = [r for r in urgent if r.get('ends_on') and date.fromisoformat(r['ends_on']) <= date.today() + timedelta(days=14)]
     if urgent:
         lines += ['## Ending soon', '']
         for r in urgent:
             last = date.fromisoformat(r['ends_on']) - timedelta(days=1)
             lines.append(f'- **{last:%d %b %Y}** · {offer_link(r, "CATALOG.md")}')
         lines.append('')
-    guides = [r for r in current if 'illustration' in r and hub_for(r) and not r.get('pass_tier')]
-    if guides:
-        lines += ['## Step-by-step guides', '', '| I want to… | Start here |', '|---|---|']
-        groups = {'Use my student status': ('codex-students', 'github-student-pack', 'perplexity-education'),
-                  'Claim API credits': ('chatgpt-pro-api', 'claude-individual-api'),
-                  'Build software': ('claude-oss', 'github-codespaces', 'cursor-build-free'),
-                  'Redeem a partner benefit': ('chatgpt-adobe-promo', 'lenny-product-pass', 'perplexity-hp')}
-        for goal, ids in groups.items():
-            links = [f'[{r["name"]}](products/{hub_for(r)}.md#guide-{r["id"]})' for r in guides if r['id'] in ids]
-            if links:
-                lines.append(f'| {goal} | {" · ".join(links)} |')
-        for r in guides:
-            if not any(r['id'] in ids for ids in groups.values()):
-                lines.append(f'| Follow a guide | [{r["name"]}](products/{hub_for(r)}.md#guide-{r["id"]}) |')
-        lines.append('')
-    example = next((row for row in current if row['id'] == 'cloudflare-workers-ai'), None)
+    lines += ['## Browse by product', '', *product_grid(current), '',
+              '[All products](products/index.md) · [Lenny’s Product Pass](products/lenny.md) · [Revolut](products/revolut.md) · [Personal referral disclosures](products/referrals.md)', '',
+              '## Build a project', '',
+              '[Model APIs](CATALOG.md#llm) · [Search](CATALOG.md#web-search) · [Fetch URLs](CATALOG.md#url-fetch) · [Scraping](CATALOG.md#web-scraping) · [Browsers](CATALOG.md#browser-infrastructure) · [Cloud credits](CATALOG.md#cloud-credits) · [All tasks](CATALOG.md#tasks)', '',
+              'Check [billing conditions](CATALOG.md#browse-by-conditions) before running unattended jobs. A plan may require payment even when the API needs no additional card.', '']
+    example = by_id.get('cloudflare-workers-ai')
     if example:
-        lines += ['<details><summary>What happens if my script keeps running?</summary>', '',
-                  f'**{example["name"]}** — {example["overage"]}', '',
-                  f'[See the free allowance and how to get an API token →](CATALOG.md#{example["id"]})', '', '</details>', '']
-    lines += [
-        '<details><summary>Browse APIs and infrastructure by task</summary>', '',
-        '| I want to… | Start here |', '| --- | --- |',
-        '| Call a language model from my app | [LLM APIs](CATALOG.md#llm) |',
-        '| Add search or read a web page | [Web search](CATALOG.md#web-search) · [URL fetching](CATALOG.md#url-fetch) |',
-        '| Scrape a site or automate a browser | [Web scraping](CATALOG.md#web-scraping) · [Hosted browsers](CATALOG.md#browser-infrastructure) |',
-        '| Check a plan I already pay for | [Subscription perks](CATALOG.md#subscription-perks) |',
-        '| Fund infrastructure for a project | [Cloud credits](CATALOG.md#cloud-credits) |', '',
-        '[Browse by provider](CATALOG.md#providers)', '', '</details>', '',
-        '<details><summary>Review policy and contributions</summary>', '',
-        'We check eligibility, allowances and billing terms against official sources and flag unknown conditions. '
-        'Entries due for another check move to [pending review](CATALOG.md#pending-review).', '',
-        'Found a new offer or a billing rule that changed? [Suggest an update with the official source](CONTRIBUTING.md).', '',
-        '</details>', '', '<a id="for-agents"></a>', '<a id="query-the-catalog"></a>',
-        '<details><summary>For developers and agents · JSON, CLI and examples</summary>', '',
-        '[Raw JSON catalog](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema](CONTRIBUTING.md)', '',
-        'From the repository root with Python 3.11+:', '',
-        '```sh', 'python scripts/build.py --query --category llm --credit-card not-required',
-        'python scripts/build.py --query --provider Google --client "Antigravity CLI"',
-        'python scripts/build.py --query --brand OpenAI', '```', '',
-        'The CLI returns current offers by default. The [JSON file](data/resources.json) also includes historical records. '
-        'To include those in a query, use `--status all` and inspect `effective_status`.', '',
-        'The card filter means no **additional** card is required. Some offers require a paid subscription. '
-        'Read `eligibility` and `overage` for the plan before concluding that calls stop at the limit. '
-        'Client filters match documented access routes only.', '',
-        '</details>', '', '[Suggest an offer](CONTRIBUTING.md) · [Audit](AUDIT.md) · [License](LICENSE) · [Logo credits](products/logos/sources.json)', '',
-        '<details>', '<summary>Links from earlier catalog editions</summary>', '',
-    ]
+        lines += [f'**[Cloudflare Workers AI](CATALOG.md#cloudflare-workers-ai)** · {example["overage"]}', '']
+    guides = [r for r in current if r.get('steps') and hub_for(r)]
+    if guides:
+        lines += ['<details><summary>Step-by-step claim guides</summary>', '']
+        lines += [f'- [{r["name"]}](products/{hub_for(r)}.md#guide-{r["id"]})' for r in guides]
+        lines += ['', '</details>', '']
+    lines += ['<details><summary>Query the catalog with Python or JSON</summary>', '',
+              '[Raw JSON](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema](CONTRIBUTING.md)', '',
+              'Python 3.11+ from the repository root. The CLI shows current records by default. The raw data includes history. Use `--status all` to inspect `effective_status`.', '',
+              '```sh', 'python scripts/build.py --query --category llm --credit-card not-required',
+              'python scripts/build.py --query --provider Google --client "Antigravity CLI"',
+              'python scripts/build.py --query --brand OpenAI', '```', '', '</details>', '',
+              '[Suggest a correction](CONTRIBUTING.md) · [Pending reviews](CATALOG.md#pending-review) · [Audit](AUDIT.md) · [License](LICENSE) · [Icon credits](products/logos/sources.json)', '',
+              '<details><summary>Legacy bookmarks and complete offer index</summary>', '']
     sections = {'browse': 'Browse', 'how-to-read-this-list': 'How to read this list', **CATEGORIES,
                 'browse-by-conditions': 'Browse by conditions', 'offer-details': 'Offer details',
                 'pending-review': 'Pending review', 'no-confirmed-free-offer': 'No confirmed free offer',
@@ -456,32 +515,13 @@ def render_referrals(rows):
                 r['eligibility'], '',
                 f'[My referral · {code}]({url}) · [Without my code]({r["sources"][0]}) · '
                 f'[Terms and sources](../CATALOG.md#{r["id"]}) · Checked {r["checked_on"]}', '']
-        if 'illustration' in r:
-            out += [f'![{" → ".join(r["illustration"])}](images/{r["id"]}.svg)', '']
         out.extend(f'{i}. {step}' for i, step in enumerate(r.get('steps', []), 1))
         out.append('')
     for r in rows:
         if 'referral' in r and r['status'] == 'pending' and r.get('ends_on', '9999') > date.today().isoformat():
             out += [f'## {r["provider"]} (unconfirmed)', '', r['notes'], '',
-                    f'[My unverified referral link]({r["referral"]}) · [Without my code]({r["sources"][0]})', '']
+                    f'[Check current terms]({r["sources"][0]})', '']
     return '\n'.join(out).rstrip() + '\n'
-
-
-def diagram(row):
-    labels = row['illustration']
-    width = 218 * len(labels)
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 128" role="img">',
-           f'<title>{escape(row["name"])} — illustrated steps</title>',
-           f'<rect width="{width}" height="128" rx="14" fill="#11283b"/>',
-           '<g font-family="Arial, sans-serif" text-anchor="middle">']
-    for i, label in enumerate(labels):
-        x = 109 + 218 * i
-        if i:
-            out.append(f'<path d="M{x-189} 43h160m-9-6 9 6-9 6" fill="none" stroke="#72cfc7" stroke-width="2"/>')
-        out += [f'<circle cx="{x}" cy="43" r="21" fill="#91e7d6"/>',
-                f'<text x="{x}" y="50" fill="#11283b" font-size="20" font-weight="bold">{i+1}</text>',
-                f'<text x="{x}" y="99" fill="white" font-size="20">{escape(label)}</text>']
-    return '\n'.join(out + ['</g>', '</svg>', ''])
 
 
 def render_hub(rows, brand):
@@ -524,7 +564,7 @@ def render_hub(rows, brand):
             target = '#guide-' if 'steps' in r else '../CATALOG.md#'
             out.append(f'| [{cell(r["name"])}]({target}{r["id"]}) | {cell(r["allowance"])} | {cell(r["eligibility"])} |')
         out.append('')
-    guides = sorted((r for r in current if 'steps' in r), key=lambda r: 'illustration' not in r)
+    guides = [r for r in current if 'steps' in r]
     if guides:
         out += ['## Redemption guides', '']
     for r in guides:
@@ -532,9 +572,8 @@ def render_hub(rows, brand):
         out += [f'<a id="guide-{rid}"></a>', '', f'### {r["name"]}', '',
                 f'[Official entry]({r["entry"]}) · [Terms and sources](../CATALOG.md#{rid}) · Reviewed {r["checked_on"]}', '',
                 f'**{r["allowance"]}** {r["eligibility"]}', '']
-        if 'illustration' in r:
-            alt = ' → '.join(r['illustration'])
-            out += [f'![PerkScout diagram showing {alt}](images/{rid}.svg)', '', '*PerkScout illustration of the steps.*', '']
+        if 'walkthrough' in r:
+            out += [f'[View the provider’s screenshots]({r["walkthrough"]})', '']
         out += [f'{i}. {step}' for i, step in enumerate(r['steps'], 1)]
         out += ['', f'**Before you continue** — {r["overage"]} {r["notes"]}', '']
     hidden = [r for r in group if not fresh(r) and
@@ -600,11 +639,10 @@ def main():
                'products/index.md': render_directory(rows),
                'products/referrals.md': render_referrals(rows),
                'AUDIT.md': render_audit(rows, read_audit(rows))}
+    for slug in COLLECTIONS:
+        outputs[f'products/{slug}.md'] = collection_page(rows, slug)
     for brand, slug in HUBS.items():
         outputs[f'products/{slug}.md'] = render_hub(rows, brand)
-    for row in rows:
-        if 'illustration' in row:
-            outputs[f'products/images/{row["id"]}.svg'] = diagram(row)
     if args.check:
         report_reviews(rows)
     for filename, expected in outputs.items():
