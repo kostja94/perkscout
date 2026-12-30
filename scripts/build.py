@@ -29,9 +29,6 @@ SECTIONS = {'personal': 'Personal accounts', 'targeted': 'Invitation only',
             'other': 'More products and plans'}
 
 
-DISCOVERY = ['Educators', 'Research', 'Nonprofits', 'Teams', 'Sign-up bonuses', 'Bonus campaigns', 'Limited time', 'Discounts', 'Invites & referrals', 'Top-up bonuses', 'Member perks', 'Students', 'Startups', 'Open source', 'Other eligibility', 'Trials & starter credits', 'Free tiers']
-
-
 def validate(rows):
     assert isinstance(rows, list) and rows, 'Catalog must be a nonempty array'
     ids = set()
@@ -215,6 +212,29 @@ COLLECTIONS = {
 }
 
 
+NAVIGATION = [
+    ('Get credits', 'signup campaigns top-ups'),
+    ('Try a product', 'free-tiers trials'),
+    ('Save on a purchase', 'discounts limited'),
+    ('Use an invitation or a membership', 'invites membership'),
+    ('Use my school affiliation', 'students educators research'),
+    ('Apply for project funding', 'startups oss'),
+    ('Check other eligibility', 'nonprofits teams community'),
+    ('Reduce signup requirements', 'no-card no-signup'),
+    ('Browse mainland Chinese providers', 'china'),
+]
+DERIVED_COLLECTIONS = {'china', 'no-card', 'no-signup'}
+DISCOVERY = [COLLECTIONS[key][1] for _, keys in NAVIGATION
+             for key in keys.split() if key not in DERIVED_COLLECTIONS]
+
+
+def navigation_snapshot():
+    return [dict(label=label, collections=[
+        dict(slug=key, title=COLLECTIONS[key][0], tag=COLLECTIONS[key][1],
+             description=COLLECTIONS[key][2]) for key in keys.split()
+    ]) for label, keys in NAVIGATION]
+
+
 def collection_rows(rows, tag):
     def matches(r):
         if tag == 'China Zone':
@@ -285,6 +305,12 @@ def render_home(rows):
         ' **·** '.join(filter(None, ['[Browse perks](#browse-perks)', links('students startups oss china'),
                                    '[All products](products/index.md)'])), '',
     ]
+    lines += ['## Browse perks', '', '| I want to… | Collections |', '| --- | --- |']
+    for action, keys in NAVIGATION:
+        if links(keys):
+            lines.append(f'| {action} | {links(keys)} |')
+    lines += ['', f'Global index · Current offers: **{len(current)}** · Providers: **{len({r["provider"] for r in current})}**', '',
+              'Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.', '']
     picks = [by_id[k] for k in ('google-cloud-welcome', 'codex-students', 'claude-oss',
                                  'you-signup', 'chatgpt-adobe-promo') if k in by_id]
     if picks:
@@ -293,21 +319,6 @@ def render_home(rows):
             target = f'products/{hub_for(r)}.md#guide-{r["id"]}' if r.get('steps') and hub_for(r) else f'CATALOG.md#{r["id"]}'
             lines.append(f'| **[{cell(r["name"])}]({target})** | {cell(r["allowance"])} | {cell(r["eligibility"])} |')
         lines.append('')
-    lines += ['## Browse perks', '', '| I want to… | Collections |', '| --- | --- |']
-    for action, keys in [
-        ('Get credits', 'signup campaigns top-ups'),
-        ('Try a product', 'free-tiers trials'),
-        ('Save on a purchase', 'discounts limited'),
-        ('Use an invitation or a membership', 'invites membership'),
-        ('Use my school affiliation', 'students educators research'),
-        ('Apply for project funding', 'startups oss'),
-        ('Check other eligibility', 'nonprofits teams community'),
-        ('Reduce signup requirements', 'no-card no-signup'),
-        ('Browse mainland Chinese providers', 'china')]:
-        if links(keys):
-            lines.append(f'| {action} | {links(keys)} |')
-    lines += ['', f'Global index · Current offers: **{len(current)}** · Providers: **{len({r["provider"] for r in current})}**', '',
-              'Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.', '']
     urgent = collection_rows(rows, 'Limited time')
     urgent = [r for r in urgent if r.get('ends_on') and date.fromisoformat(r['ends_on']) <= date.today() + timedelta(days=14)]
     if urgent:
@@ -608,7 +619,7 @@ def site_snapshot(rows):
         svg = (ROOT / 'products' / 'logos' / (icon + '.svg')).read_bytes()
         logos[name] = 'data:image/svg+xml;base64,' + base64.b64encode(svg).decode()
     return dict(asOf=date.today().isoformat(), tasks=CATEGORIES, logos=logos,
-                groups=DISCOVERY, rows=[dict(r, due=review_due(r).isoformat()) for r in rows
+                navigation=navigation_snapshot(), groups=DISCOVERY, rows=[dict(r, due=review_due(r).isoformat()) for r in rows
                                        if fresh(r) and r.get('zone') in ('global', 'china')])
 
 

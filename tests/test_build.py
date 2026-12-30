@@ -11,6 +11,15 @@ from scripts import build
 
 
 class CatalogTests(unittest.TestCase):
+    def test_shared_navigation(self):
+        snapshot = build.site_snapshot([])
+        links = [item for group in snapshot['navigation'] for item in group['collections']]
+        self.assertCountEqual([item['slug'] for item in links], list(build.COLLECTIONS))
+        tags = [item['tag'] for item in links if item['slug'] not in build.DERIVED_COLLECTIONS]
+        self.assertEqual(tags, snapshot['groups'])
+        self.assertEqual(len(tags), len(set(tags)))
+        self.assertNotIn('China Zone', tags)
+
     def test_campaign_and_activation_boundaries(self):
         rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
         by_id = {r['id']: r for r in rows}

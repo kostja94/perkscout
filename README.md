@@ -4,16 +4,6 @@ Find a benefit you qualify for, see what it costs and claim it from the provider
 
 [Browse perks](#browse-perks) **·** [Student deals](products/students.md) (7) · [Startup credits](products/startups.md) (10) · [Open source](products/oss.md) (5) · [China Zone](products/china.md) (11) **·** [All products](products/index.md)
 
-## Start here
-
-| Offer | What you get | Eligibility |
-| --- | --- | --- |
-| **[Google Cloud welcome credit](CATALOG.md#google-cloud-welcome)** | USD 300 for 90 days, once per eligible new customer. | New Google Cloud customers subject to verification and trial terms. |
-| **[Codex for Students](products/openai.md#guide-codex-students)** | 2,500 credits (USD 100) for Codex, once per student. Valid for 12 months in eligible markets. | Free, Go, Plus or Pro. Study at a degree-granting university in the US or Canada and reside in either country when claiming. |
-| **[Claude for Open Source](products/claude.md#guide-claude-oss)** | Six months of Claude Ultra for approved contributors. | Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered. |
-| **[You.com API signup credits](CATALOG.md#you-signup)** | USD 10 in Web Search API credit at signup, plus USD 90 after account verification, for up to USD 100 total. | Create a developer account; complete verification for the additional credit. No payment card is required. |
-| **[ChatGPT Adobe plugin promotion](products/openai.md#guide-chatgpt-adobe-promo)** | One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant. | Eligible US personal Plus or Pro accounts while the offer is displayed and supplies last. |
-
 ## Browse perks
 
 | I want to… | Collections |
@@ -31,6 +21,16 @@ Find a benefit you qualify for, see what it costs and claim it from the provider
 Global index · Current offers: **190** · Providers: **97**
 
 Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.
+
+## Start here
+
+| Offer | What you get | Eligibility |
+| --- | --- | --- |
+| **[Google Cloud welcome credit](CATALOG.md#google-cloud-welcome)** | USD 300 for 90 days, once per eligible new customer. | New Google Cloud customers subject to verification and trial terms. |
+| **[Codex for Students](products/openai.md#guide-codex-students)** | 2,500 credits (USD 100) for Codex, once per student. Valid for 12 months in eligible markets. | Free, Go, Plus or Pro. Study at a degree-granting university in the US or Canada and reside in either country when claiming. |
+| **[Claude for Open Source](products/claude.md#guide-claude-oss)** | Six months of Claude Ultra for approved contributors. | Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered. |
+| **[You.com API signup credits](CATALOG.md#you-signup)** | USD 10 in Web Search API credit at signup, plus USD 90 after account verification, for up to USD 100 total. | Create a developer account; complete verification for the additional credit. No payment card is required. |
+| **[ChatGPT Adobe plugin promotion](products/openai.md#guide-chatgpt-adobe-promo)** | One-time award of 250 ChatGPT credits (USD 10 value), valid for 30 days after grant. | Eligible US personal Plus or Pro accounts while the offer is displayed and supplies last. |
 
 ## Ending soon
 

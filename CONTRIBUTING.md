@@ -20,6 +20,8 @@ Classify the provider using evidence about the entity operating the product. Rec
 
 ### How readers can find an offer
 
+Maintain navigation in `scripts/build.py`. Define each page once in `COLLECTIONS` and place its slug in one `NAVIGATION` group. The README and the static export share these groups. Derive region and signup requirements from the record fields. Keep time limits independent of audience and reward type. Run the navigation test before adding offers to a new category.
+
 Use the optional `discover` list for overlapping collections defined in `scripts/build.py`. Assign `zone` as `global`, `china` or `unconfirmed`. Missing or unresolved placement stays in the full catalog and out of the regional views. Use one canonical ID per distinct entitlement. Link to it from every applicable view and count it once. Split offers when qualifying actions, balances or billing terms differ. For a shared balance, describe the pool once and link the eligible tools. Keep existing `offer` values until the schema, generator and tests change together.
 
 | Reader entry | Inclusion rule |

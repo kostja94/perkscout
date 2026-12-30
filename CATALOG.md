@@ -23,30 +23,6 @@ For agents: read [canonical JSON](data/resources.json) or run `python scripts/bu
 
 Browse by how you qualify. One offer can appear in several collections. Check local eligibility on the detail page.
 
-### Educators
-
-[Compare eligibility and rewards](products/educators.md)
-
-[Copilot Pro for teachers and maintainers](#copilot-pro-community) · [Education Pro](#perplexity-education) (paid discount)
-
-### Research
-
-[Compare eligibility and rewards](products/research.md)
-
-[ChatGPT for Academic Researchers](#chatgpt-academic-researchers)
-
-### Nonprofits
-
-[Compare eligibility and rewards](products/nonprofits.md)
-
-[Claude for Nonprofits](#claude-nonprofit) (paid discount) · [GitHub for Nonprofits](#github-nonprofit)
-
-### Teams
-
-[Compare eligibility and rewards](products/teams.md)
-
-[ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [GitHub for Nonprofits](#github-nonprofit)
-
 ### Sign-up bonuses
 
 [Compare eligibility and rewards](products/signup.md)
@@ -59,11 +35,23 @@ Browse by how you qualify. One offer can appear in several collections. Check lo
 
 [Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [OpenAI API data-sharing incentive](#openai-data-sharing) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [AWS Free Tier signup and activity credits](#aws-free-tier-credits)
 
-### Limited time
+### Top-up bonuses
 
-[Compare eligibility and rewards](products/limited.md)
+[Compare eligibility and rewards](products/top-ups.md)
 
-[Google Custom Search JSON API](#google-cse) · [Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required)
+[Inference.net First-payment bonus](#inference-net-welcome)
+
+### Free tiers
+
+[Compare eligibility and rewards](products/free-tiers.md)
+
+[Tavily](#tavily) · [Exa](#exa) · [Firecrawl](#firecrawl) · [Google Gemini API](#gemini) · [OpenRouter free models](#openrouter) · [Nimble](#nimble) · [You.com free MCP](#you) · [Parallel Developer API](#parallel) · [Linkup](#linkup) · [Bright Data shared account credits](#brightdata) · [Brave Search API](#brave) · [YouTube Data API v3](#youtube) · [SerpApi](#serpapi) · [Google Custom Search JSON API](#google-cse) · [Parallel Personal MCP](#parallel-mcp) · [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) · [Gemini Flash free-tier grounding](#gemini-grounding-free) · [TinyFish TinySearch](#tinysearch) · [TinyFish TinyFetch](#tinyfetch) · [Browserbase Free Plan](#browserbase) · [Apify](#apify) · [Browserless](#browserless) · [Kernel](#kernel) · [Browse AI](#browse-ai) · [Lightpanda Cloud](#lightpanda) · [Cloudflare Browser Run](#cloudflare-browser-run) · [Algolia Free Plan](#algolia) · [BuiltWith Free API](#builtwith) · [Consensus API](#consensus) · [Lovable workspace grants](#lovable-workspace-grants) · [Meta Muse free weekly usage](#meta-muse-free) · [Outcrawl](#outcrawl) · [Vercel AI Gateway](#vercel-ai-gateway) · [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) · [Cloudflare Workers AI](#cloudflare-workers-ai) · [Netlify AI Gateway](#netlify-ai-gateway) · [GroqCloud Free](#groqcloud) · [Cohere Trial API key](#cohere-trial-key) · [SambaNova Cloud Free](#sambanova-cloud) · [Google Flow daily allowance](#flow-daily) · [Claude Free](#claude-free) · [Copilot Free](#copilot-free) · [Personal Codespaces allowance](#github-codespaces) · [Actions compute and artifact storage](#github-actions) · [Cursor / Grok Build Free](#cursor-build-free) · [Standard search](#perplexity-standard) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [Neon Free plan (serverless Postgres)](#neon-free) · [Supabase Free plan](#supabase-free) · [Clerk Hobby free plan (authentication)](#clerk-hobby) · [Resend Free plan (email API)](#resend-free) · [Turso Free plan (SQLite databases)](#turso-free) · [Upstash Redis Free tier](#upstash-redis-free) · [IBM watsonx.ai free playground](#ibm-watsonx-lite) · [Decodo Web Data API Free Plan](#decodo-web-data) · [Valyu Free Monthly Credits](#valyu) · [Common Crawl CDXJ Index](#common-crawl) · [Pinecone Starter Plan](#pinecone-starter) · [Qdrant Cloud Free Tier](#qdrant-cloud) · [Upstash Vector Free Plan](#upstash-vector)
+
+### Trials & starter credits
+
+[Compare eligibility and rewards](products/trials.md)
+
+[Serper](#serper) · [Browserbeam](#browserbeam) · [ScrapingBee](#scrapingbee) · [ScraperAPI](#scraperapi) · [Zyte API](#zyte) · [Oxylabs Web API](#oxylabs) · [Andi Search API](#andi) · [Meilisearch Cloud](#meilisearch) · [Voyage AI retrieval models](#voyage-ai) · [NVIDIA Build developer API](#nvidia-build) · [Cerebras Inference trial](#cerebras-trial) · [Microsoft Azure free account credit](#azure-free-account) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [AI21 Labs trial credit](#ai21-trial-credit) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Logitech Perplexity Pro membership](#logitech-perplexity-pro) · [Apple One device trial](#apple-one-trial) · [Steel Launch Credits](#steel) · [Typesense Cloud Starter Allowance](#typesense-cloud)
 
 ### Discounts
 
@@ -71,17 +59,17 @@ Browse by how you qualify. One offer can appear in several collections. Check lo
 
 [Claude for Nonprofits](#claude-nonprofit) (paid discount) · [GitHub for Nonprofits](#github-nonprofit) · [Education Pro](#perplexity-education) (paid discount) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount) · [Verizon Google AI Pro perk](#verizon-google-ai-pro-perk) (paid subscription required) · [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required)
 
+### Limited time
+
+[Compare eligibility and rewards](products/limited.md)
+
+[Google Custom Search JSON API](#google-cse) · [Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required)
+
 ### Invites & referrals
 
 [Compare eligibility and rewards](products/invites.md)
 
 [Lovable referral rewards](#lovable-referral) · [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [ChatGPT Desktop referrals](#chatgpt-desktop-referrals) · [ChatGPT subscription invitations](#chatgpt-trial-invite) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Suno referral rewards](#suno-referral)
-
-### Top-up bonuses
-
-[Compare eligibility and rewards](products/top-ups.md)
-
-[Inference.net First-payment bonus](#inference-net-welcome)
 
 ### Member perks
 
@@ -95,6 +83,18 @@ Browse by how you qualify. One offer can appear in several collections. Check lo
 
 [Codex for Students](#codex-students) · [GitHub Student Developer Pack](#github-student-pack) · [Copilot Student](#copilot-student) · [Personal Codespaces allowance](#github-codespaces) · [Education Pro](#perplexity-education) (paid discount) · [JetBrains Student Pack (free IDEs)](#jetbrains-student-pack) · [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required)
 
+### Educators
+
+[Compare eligibility and rewards](products/educators.md)
+
+[Copilot Pro for teachers and maintainers](#copilot-pro-community) · [Education Pro](#perplexity-education) (paid discount)
+
+### Research
+
+[Compare eligibility and rewards](products/research.md)
+
+[ChatGPT for Academic Researchers](#chatgpt-academic-researchers)
+
 ### Startups
 
 [Compare eligibility and rewards](products/startups.md)
@@ -107,23 +107,23 @@ Browse by how you qualify. One offer can appear in several collections. Check lo
 
 [OpenAI Codex for Open Source](#openai-codex-for-oss) · [Inference.net Open-source compute grant](#inference-net-oss) · [Claude for Open Source](#claude-oss) · [Copilot Pro for teachers and maintainers](#copilot-pro-community) · [Sentry for Open Source sponsored account](#sentry-open-source)
 
+### Nonprofits
+
+[Compare eligibility and rewards](products/nonprofits.md)
+
+[Claude for Nonprofits](#claude-nonprofit) (paid discount) · [GitHub for Nonprofits](#github-nonprofit)
+
+### Teams
+
+[Compare eligibility and rewards](products/teams.md)
+
+[ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [GitHub for Nonprofits](#github-nonprofit)
+
 ### Other eligibility
 
 [Compare eligibility and rewards](products/community.md)
 
 [ChatGPT Plus for US service members](#chatgpt-veterans) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Logitech Perplexity Pro membership](#logitech-perplexity-pro) · [Apple One device trial](#apple-one-trial)
-
-### Trials & starter credits
-
-[Compare eligibility and rewards](products/trials.md)
-
-[Serper](#serper) · [Browserbeam](#browserbeam) · [ScrapingBee](#scrapingbee) · [ScraperAPI](#scraperapi) · [Zyte API](#zyte) · [Oxylabs Web API](#oxylabs) · [Andi Search API](#andi) · [Meilisearch Cloud](#meilisearch) · [Voyage AI retrieval models](#voyage-ai) · [NVIDIA Build developer API](#nvidia-build) · [Cerebras Inference trial](#cerebras-trial) · [Microsoft Azure free account credit](#azure-free-account) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [AI21 Labs trial credit](#ai21-trial-credit) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Logitech Perplexity Pro membership](#logitech-perplexity-pro) · [Apple One device trial](#apple-one-trial) · [Steel Launch Credits](#steel) · [Typesense Cloud Starter Allowance](#typesense-cloud)
-
-### Free tiers
-
-[Compare eligibility and rewards](products/free-tiers.md)
-
-[Tavily](#tavily) · [Exa](#exa) · [Firecrawl](#firecrawl) · [Google Gemini API](#gemini) · [OpenRouter free models](#openrouter) · [Nimble](#nimble) · [You.com free MCP](#you) · [Parallel Developer API](#parallel) · [Linkup](#linkup) · [Bright Data shared account credits](#brightdata) · [Brave Search API](#brave) · [YouTube Data API v3](#youtube) · [SerpApi](#serpapi) · [Google Custom Search JSON API](#google-cse) · [Parallel Personal MCP](#parallel-mcp) · [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) · [Gemini Flash free-tier grounding](#gemini-grounding-free) · [TinyFish TinySearch](#tinysearch) · [TinyFish TinyFetch](#tinyfetch) · [Browserbase Free Plan](#browserbase) · [Apify](#apify) · [Browserless](#browserless) · [Kernel](#kernel) · [Browse AI](#browse-ai) · [Lightpanda Cloud](#lightpanda) · [Cloudflare Browser Run](#cloudflare-browser-run) · [Algolia Free Plan](#algolia) · [BuiltWith Free API](#builtwith) · [Consensus API](#consensus) · [Lovable workspace grants](#lovable-workspace-grants) · [Meta Muse free weekly usage](#meta-muse-free) · [Outcrawl](#outcrawl) · [Vercel AI Gateway](#vercel-ai-gateway) · [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) · [Cloudflare Workers AI](#cloudflare-workers-ai) · [Netlify AI Gateway](#netlify-ai-gateway) · [GroqCloud Free](#groqcloud) · [Cohere Trial API key](#cohere-trial-key) · [SambaNova Cloud Free](#sambanova-cloud) · [Google Flow daily allowance](#flow-daily) · [Claude Free](#claude-free) · [Copilot Free](#copilot-free) · [Personal Codespaces allowance](#github-codespaces) · [Actions compute and artifact storage](#github-actions) · [Cursor / Grok Build Free](#cursor-build-free) · [Standard search](#perplexity-standard) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [Neon Free plan (serverless Postgres)](#neon-free) · [Supabase Free plan](#supabase-free) · [Clerk Hobby free plan (authentication)](#clerk-hobby) · [Resend Free plan (email API)](#resend-free) · [Turso Free plan (SQLite databases)](#turso-free) · [Upstash Redis Free tier](#upstash-redis-free) · [IBM watsonx.ai free playground](#ibm-watsonx-lite) · [Decodo Web Data API Free Plan](#decodo-web-data) · [Valyu Free Monthly Credits](#valyu) · [Common Crawl CDXJ Index](#common-crawl) · [Pinecone Starter Plan](#pinecone-starter) · [Qdrant Cloud Free Tier](#qdrant-cloud) · [Upstash Vector Free Plan](#upstash-vector)
 
 ### China Zone
 
