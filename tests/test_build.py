@@ -11,6 +11,32 @@ from scripts import build
 
 
 class CatalogTests(unittest.TestCase):
+    def test_partner_appears_once_per_brand(self):
+        for brand in ('Google', "Lenny's Newsletter"):
+            rows = self.query('--brand', brand, '--status', 'all')
+            self.assertEqual(sum(r['id'] == 'lenny-google-ai-pro' for r in rows), 1)
+        self.assertNotIn('lenny-google-ai-pro', {r['id'] for r in self.query('--provider', 'Google', '--status', 'all')})
+
+    def test_guide_expiry_and_short_review(self):
+        r = dict(self.row, provider='Meta', id='demo', entry='https://example.org/',
+                 steps=['a', 'b', 'c'], illustration=['Go', 'A & B', 'Check'], review_days=7)
+        today = date.today()
+        r['checked_on'] = (today - timedelta(days=7)).isoformat()
+        self.assertIn('guide-demo', build.render_home([r]))
+        self.assertIn('images/demo.svg', build.render_hub([r], 'Meta'))
+        self.assertIn('A &amp; B', build.diagram(r))
+        r['checked_on'] = (today - timedelta(days=8)).isoformat()
+        self.assertNotIn('guide-demo', build.render_home([r]))
+        self.assertNotIn(r['entry'], build.render_hub([r], 'Meta'))
+        r.update(checked_on=today.isoformat(), ends_on=today.isoformat())
+        self.assertNotIn('#demo', build.render_hub([r], 'Meta'))
+        self.assertNotIn('guide-demo', build.render_home([r]))
+
+    def test_guides_have_complete_steps(self):
+        for changes in (dict(illustration=['one']), dict(review_days=0), dict(entry='file:///tmp')):
+            with self.assertRaises(AssertionError):
+                build.validate([dict(self.row, **changes)])
+
     def setUp(self):
         rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
         self.row = dict(rows[0], status='verified', offer='recurring', checked_on=date.today().isoformat())

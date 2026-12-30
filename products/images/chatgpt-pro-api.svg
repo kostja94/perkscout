@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 128" role="img">
+<title>ChatGPT Pro API credits — illustrated steps</title>
+<rect width="872" height="128" rx="14" fill="#11283b"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<circle cx="109" cy="43" r="21" fill="#91e7d6"/>
+<text x="109" y="50" fill="#11283b" font-size="20" font-weight="bold">1</text>
+<text x="109" y="99" fill="white" font-size="20">Open Billing</text>
+<path d="M138 43h160m-9-6 9 6-9 6" fill="none" stroke="#72cfc7" stroke-width="2"/>
+<circle cx="327" cy="43" r="21" fill="#91e7d6"/>
+<text x="327" y="50" fill="#11283b" font-size="20" font-weight="bold">2</text>
+<text x="327" y="99" fill="white" font-size="20">Choose org</text>
+<path d="M356 43h160m-9-6 9 6-9 6" fill="none" stroke="#72cfc7" stroke-width="2"/>
+<circle cx="545" cy="43" r="21" fill="#91e7d6"/>
+<text x="545" y="50" fill="#11283b" font-size="20" font-weight="bold">3</text>
+<text x="545" y="99" fill="white" font-size="20">Confirm link</text>
+<path d="M574 43h160m-9-6 9 6-9 6" fill="none" stroke="#72cfc7" stroke-width="2"/>
+<circle cx="763" cy="43" r="21" fill="#91e7d6"/>
+<text x="763" y="50" fill="#11283b" font-size="20" font-weight="bold">4</text>
+<text x="763" y="99" fill="white" font-size="20">Check grants</text>
+</g>
+</svg>

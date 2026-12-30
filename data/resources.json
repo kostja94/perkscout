@@ -1832,13 +1832,20 @@
   },
   {
     "id": "openai-codex-for-oss",
+    "section": "personal",
+    "entry": "https://openai.com/form/codex-for-oss/",
+    "steps": [
+      "Choose a public project you actively maintain. Gather links to releases, reviews and adoption evidence.",
+      "Describe your role, ecosystem impact and proposed Codex use in the official application.",
+      "Check the decision for personal Pro access, project credits and separate security eligibility."
+    ],
     "name": "OpenAI Codex for Open Source",
     "categories": [
       "developer-tools",
       "llm"
     ],
     "offer": "application",
-    "allowance": "OpenAI reviews API credit grants per project, up to $25,000 per approved project. Selected maintainers receive six months of ChatGPT Pro with Codex.",
+    "allowance": "Six months of ChatGPT Pro with Codex for selected maintainers. Project API grants vary by award.",
     "registration": "required",
     "credit_card": "unknown",
     "eligibility": "Maintainers of active open-source projects can apply. OpenAI reviews applications on a rolling basis and considers project adoption, ecosystem importance and evidence of ongoing maintenance.",
@@ -1846,10 +1853,10 @@
     "notes": "Project credits support work such as pull request review, release automation and issue triage. The Pro benefit covers day-to-day maintainer use of Codex. Access to Codex Security is reviewed separately. The Codex client tag refers to the included Pro subscription. Project API grants are approved separately.",
     "sources": [
       "https://openai.com/form/codex-for-oss/",
-      "https://openai.com/form/codex-open-source-fund/"
+      "https://developers.openai.com/community/codex-for-oss"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-30",
     "provider": "OpenAI",
     "product": "Codex for Open Source",
     "clients": [
@@ -1858,6 +1865,15 @@
   },
   {
     "id": "chatgpt-pro-api",
+    "section": "api",
+    "entry": "https://chatgpt.com/settings/billing",
+    "illustration": ["Open Billing", "Choose org", "Confirm link", "Check grants"],
+    "steps": [
+      "Open Settings → Billing and find the API credits benefit. A plan change may restart the seven-day wait.",
+      "Check the receiving API organization name and ID. Grants cannot be transferred. Unlinking immediately forfeits unused credits from this benefit.",
+      "Confirm the link. In the API Platform, open Billing → Credit grants in the same organization. Verify the amount and expiry before use.",
+      "Use a project key from that organization. Check purchased balances and auto-recharge before running jobs."
+    ],
     "name": "ChatGPT Pro API credits",
     "categories": [
       "llm",
@@ -1868,7 +1884,7 @@
     "allowance": "Paid Pro 100, 200 or 500 includes USD 100, 200 or 500 respectively per full monthly billing period.",
     "registration": "required",
     "credit_card": "not-required",
-    "eligibility": "Linking disables Codex access through all API keys in the selected organization, including use funded by purchased credits. Remove the benefit to restore that access. Subscription sign-in to Codex and ordinary API calls remain available. Subscription owner. Plus and free trials excluded. Eligible paid plan for at least seven days. Use the same email and own the receiving API organization with billing access. Availability varies.",
+    "eligibility": "Paid Pro subscription owner for at least seven days. Plus and trials excluded. Use the same email and own the receiving API organization with billing access. Availability varies by country and account.",
     "overage": "Promotional credits apply first. Purchased credits or auto-recharge may then cover usage. Requests stop without funds.",
     "notes": "Claim in Billing under API credits. One linked organization. First grant prorated, renewals automatic while eligible, no rollover. No additional API payment method required. Excludes Codex, including API-key use.",
     "sources": [
@@ -1877,12 +1893,13 @@
       "https://chatgpt.com/settings/billing"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-30",
     "provider": "OpenAI",
     "product": "ChatGPT"
   },
   {
     "id": "chatgpt-business-api",
+    "section": "teams",
     "name": "ChatGPT Business API credits",
     "categories": [
       "llm",
@@ -2154,6 +2171,16 @@
   },
   {
     "id": "chatgpt-adobe-promo",
+    "review_days": 7,
+    "section": "personal",
+    "entry": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+    "illustration": ["Accept offer", "Connect Adobe", "Run a task", "Check usage"],
+    "steps": [
+      "Switch to your personal account on ChatGPT web or desktop. Open the Adobe listing. If you only see Install, stop and check eligibility.",
+      "Accept the reward before installing or connecting Adobe. Acceptance does not reserve credits.",
+      "Within seven days, attach a non-sensitive photo in ChatGPT or Codex on that account. Ask “@Adobe crop this photo to a square.” Check that Adobe returns the edit.",
+      "Check Settings → Usage. If the grant is missing, confirm the account, task result and timing before contacting support."
+    ],
     "name": "ChatGPT Adobe plugin promotion",
     "categories": [
       "developer-tools",
@@ -2170,7 +2197,7 @@
       "https://help.openai.com/en/articles/20001729-chatgpt-plus-and-pro-plugin-credit-promotions"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-30",
     "provider": "OpenAI",
     "product": "ChatGPT",
     "clients": [
@@ -2574,6 +2601,7 @@
   },
   {
     "id": "openai-data-sharing",
+    "section": "api",
     "name": "OpenAI API data-sharing incentive",
     "categories": [
       "llm"
@@ -2723,5 +2751,486 @@
     "checked_on": "2026-12-21",
     "provider": "Amazon Web Services",
     "product": "Activate credits for Bedrock"
+  },
+  {
+    "id": "codex-students",
+    "name": "Codex for Students",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "2,500 credits (USD 100) for Codex, once per student. Valid for 12 months in eligible markets.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Free, Go, Plus or Pro. Study at a degree-granting university in the US or Canada and reside in either country when claiming.",
+    "overage": "Plan limits apply after depletion unless you buy more credits.",
+    "notes": "Extends Codex usage. No API balance is issued.",
+    "sources": [
+      "https://chatgpt.com/codex/offers/students",
+      "https://developers.openai.com/community/students",
+      "https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "OpenAI",
+    "product": "Codex",
+    "section": "personal",
+    "entry": "https://chatgpt.com/codex/offers/students",
+    "steps": [
+      "Sign in to the personal ChatGPT account that should receive the grant.",
+      "Verify current enrollment using your university email. It can differ from your sign-in email.",
+      "Return to that personal workspace and check Usage for the grant and expiry."
+    ],
+    "clients": [
+      "Codex"
+    ],
+    "illustration": [
+      "Sign in",
+      "Verify student",
+      "Check usage"
+    ]
+  },
+  {
+    "id": "chatgpt-veterans",
+    "name": "ChatGPT Plus for US service members",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "One year of Plus.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "US service members leaving active duty within the next 12 months or veterans and retirees who left in the last 12 months. Enterprise workspace members excluded.",
+    "overage": "Renews at the standard rate unless canceled before billing resumes.",
+    "notes": "One offer per eligible subscriber. Cannot be combined with other promotions.",
+    "sources": [
+      "https://chatgpt.com/veterans-claim",
+      "https://help.openai.com/en/articles/12803158-chatgpt-plus-for-service-members-veterans-retirees-terms-of-service"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "OpenAI",
+    "product": "ChatGPT",
+    "section": "personal",
+    "entry": "https://chatgpt.com/veterans-claim",
+    "steps": [
+      "Sign in to your personal account. Verify through ID.me and confirm the service end date if prompted.",
+      "Claim the offer and check your renewal date."
+    ]
+  },
+  {
+    "id": "chatgpt-academic-researchers",
+    "name": "ChatGPT for Academic Researchers",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Up to three Plus seats for up to 12 months on the self-service route.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible faculty or postdocs at supported institutions with a relevant publication in the past three years. Approval required.",
+    "overage": "Seats share an end date. Check the award terms for renewal conditions.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://chatgpt.com/academic-researchers/apply",
+      "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "OpenAI",
+    "product": "ChatGPT",
+    "section": "teams",
+    "entry": "https://chatgpt.com/academic-researchers/apply",
+    "steps": [
+      "Check field and institution eligibility. Prepare recent publication details and apply.",
+      "After approval, verify the amount due before workspace setup. For institutional access, follow your administrator’s instructions.",
+      "Invite up to two eligible collaborators. Late joiners receive only the remaining term."
+    ]
+  },
+  {
+    "id": "chatgpt-desktop-referrals",
+    "review_days": 7,
+    "name": "ChatGPT Desktop referrals",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Variable credits, a reset or temporary extra usage.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Selected accounts. Some campaigns require a specific Business workspace.",
+    "overage": "Check your offer for expiry. A reset creates no spendable balance.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://help.openai.com/en/articles/20001271-chatgpt-desktop-referral-promotions"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "OpenAI",
+    "product": "ChatGPT",
+    "section": "targeted",
+    "entry": "https://help.openai.com/en/articles/20001271-chatgpt-desktop-referral-promotions",
+    "steps": [
+      "Check the reward recipient, workspace and deadline before inviting anyone.",
+      "The invitee must accept and complete the qualifying action. Check the original account after verification."
+    ]
+  },
+  {
+    "id": "chatgpt-trial-invite",
+    "review_days": 7,
+    "name": "ChatGPT subscription invitations",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Trial plan and duration depend on the invitation.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Users with a valid invitation meeting its plan and region requirements.",
+    "overage": "Check payment and renewal terms. Cancel before renewal to avoid charges.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "OpenAI",
+    "product": "ChatGPT",
+    "section": "targeted",
+    "entry": "https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq",
+    "steps": [
+      "Open the invitation from ChatGPT or the official email. Sign in to the intended account.",
+      "Check the plan, trial period and amount due before confirming."
+    ]
+  },
+  {
+    "id": "revolut-go-invite",
+    "name": "Revolut Standard or Plus invitation",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "trial",
+    "allowance": "Three months of ChatGPT Go.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Invited adult Standard or Plus customers in listed markets with no current subscription or ChatGPT plan in the past three months.",
+    "overage": "Renews automatically. Cancel with ChatGPT at least 24 hours before billing.",
+    "notes": "Redeem by 29 July 2027 at 23:59 UTC. Marketing opt-in may be required.",
+    "sources": [
+      "https://www.revolut.com/legal/chatgpt-3-months-trial-offer/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Revolut",
+    "product": "ChatGPT Go",
+    "section": "partners",
+    "entry": "https://www.revolut.com/legal/chatgpt-3-months-trial-offer/",
+    "steps": [
+      "Open your invitation in Revolut. Verify the registered market and eligibility.",
+      "Follow the personal link and check the trial and renewal price at checkout."
+    ],
+    "beneficiary": "OpenAI",
+    "ends_on": "2027-07-30"
+  },
+  {
+    "id": "revolut-go-premium",
+    "name": "Revolut Premium in Germany",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "ChatGPT Go for 6 months.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Premium customers under German terms. Other markets may vary.",
+    "overage": "Ending the Revolut plan removes the benefit. Check billing terms on activation.",
+    "notes": "Existing subscription timing depends on how you pay.",
+    "sources": [
+      "https://help.revolut.com/en-DE/help/profile-and-plan/my-plan-benefits/partnership-benefits/question-chatgpt/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Revolut",
+    "product": "ChatGPT Go",
+    "section": "partners",
+    "entry": "https://help.revolut.com/en-DE/help/profile-and-plan/my-plan-benefits/partnership-benefits/question-chatgpt/",
+    "steps": [
+      "Open Revolut → Your plan → See all → ChatGPT.",
+      "Continue to ChatGPT. Verify the account, start date and billing channel before claiming."
+    ],
+    "beneficiary": "OpenAI"
+  },
+  {
+    "id": "revolut-go-metal",
+    "name": "Revolut Metal in Germany",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "ChatGPT Go for 12 months.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Metal customers under German terms. Other markets may vary.",
+    "overage": "Ending the Revolut plan removes the benefit. Check billing terms on activation.",
+    "notes": "Existing subscription timing depends on how you pay.",
+    "sources": [
+      "https://help.revolut.com/en-DE/help/profile-and-plan/my-plan-benefits/partnership-benefits/question-chatgpt/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Revolut",
+    "product": "ChatGPT Go",
+    "section": "partners",
+    "entry": "https://help.revolut.com/en-DE/help/profile-and-plan/my-plan-benefits/partnership-benefits/question-chatgpt/",
+    "steps": [
+      "Open Revolut → Your plan → See all → ChatGPT.",
+      "Continue to ChatGPT. Verify the account, start date and billing channel before claiming."
+    ],
+    "beneficiary": "OpenAI"
+  },
+  {
+    "id": "revolut-go-ultra",
+    "name": "Revolut Ultra in Germany",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "ChatGPT Go for 12 months for you and a guest.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Ultra customers under German terms. Other markets may vary.",
+    "overage": "Ending the Revolut plan removes the benefit. Check billing terms on activation.",
+    "notes": "Existing subscription timing depends on how you pay.",
+    "sources": [
+      "https://help.revolut.com/en-DE/help/profile-and-plan/my-plan-benefits/partnership-benefits/question-chatgpt/"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Revolut",
+    "product": "ChatGPT Go",
+    "section": "partners",
+    "entry": "https://help.revolut.com/en-DE/help/profile-and-plan/my-plan-benefits/partnership-benefits/question-chatgpt/",
+    "steps": [
+      "Open Revolut → Your plan → See all → ChatGPT.",
+      "Continue to ChatGPT. Verify the account, start date and billing channel before claiming.",
+      "Share the separate guest pass privately from Revolut."
+    ],
+    "beneficiary": "OpenAI"
+  },
+  {
+    "id": "flow-daily",
+    "name": "Google Flow daily allowance",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "50 Flow credits per day, including for subscribers.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Available in supported markets without a paid plan.",
+    "overage": "Wait for refresh or check paid options. Unused daily credits lapse.",
+    "notes": "The first generation triggers the daily refresh cycle.",
+    "sources": [
+      "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Google",
+    "product": "Google Flow",
+    "section": "personal",
+    "entry": "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0",
+    "steps": [
+      "Sign in to Google Flow with the Google account that owns the benefit.",
+      "Open your profile picture to check remaining credits. Subscribers can check the next refresh in Google One."
+    ]
+  },
+  {
+    "id": "google-one-flow",
+    "name": "Extra Google Flow credits via Google One",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Monthly extras by Google AI plan: Plus 200, Pro 1,000, Ultra USD 100 tier 10,000 or USD 200 tier 25,000.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Google AI plans only. Check your tier and region.",
+    "overage": "Unused monthly credits expire each billing cycle. Check top-up settings before buying additional usage.",
+    "notes": "Added to the daily allowance. Separate from Google Cloud credits and separately purchased AI credits.",
+    "sources": [
+      "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Google",
+    "product": "Google Flow",
+    "section": "personal",
+    "entry": "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0",
+    "steps": [
+      "Sign in to Google Flow with the Google account that owns the benefit.",
+      "Open your profile picture to check remaining credits. Subscribers can check the next refresh in Google One."
+    ],
+    "clients": [
+      "Google One"
+    ]
+  },
+  {
+    "id": "google-one-notebook",
+    "name": "Gemini Notebook (formerly NotebookLM) via Google One",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Plus: 200 notebooks and 100 non-note sources per notebook. Pro: 500 and 300. Ultra 20 TB: 500 and 500. Ultra 30 TB: 500 and 600.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Google AI Plus, Pro or Ultra plan in a supported region.",
+    "overage": "Limits vary by tier. Check capacity before adding sources.",
+    "notes": "Included higher limits. A storage-only Google One plan does not establish eligibility.",
+    "sources": [
+      "https://support.google.com/gemininotebook/answer/16213268?hl=en-IN",
+      "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?hl=ca"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Google",
+    "product": "Gemini Notebook",
+    "section": "personal",
+    "entry": "https://support.google.com/gemininotebook/answer/16213268?hl=en-IN",
+    "steps": [
+      "Check your Google AI tier in Google One.",
+      "Open Gemini Notebook on the same account. Compare the notebook and source limits with the official plan table."
+    ],
+    "clients": [
+      "Google One",
+      "NotebookLM"
+    ],
+    "routes": {
+      "NotebookLM": "Former name for Gemini Notebook."
+    }
+  },
+  {
+    "id": "lenny-product-pass",
+    "name": "Lenny’s Product Pass",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "recurring",
+    "allowance": "Annual (USD 200/year) lists 22 tools. Insider (USD 400/year) lists 36 with priority access. Inventory varies.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Annual and Insider subscriptions. Listening to the podcast or holding a regular monthly plan does not qualify.",
+    "overage": "Check each partner’s billing terms. Cancel the newsletter in Substack. Losing eligibility may revoke benefits.",
+    "notes": "Offer values are estimates. Availability can change before redemption.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Product Pass",
+    "section": "personal",
+    "entry": "https://www.lennysproductpass.com/",
+    "steps": [
+      "Sign in with your eligible newsletter account. Check the tier required for the product.",
+      "Claim each code separately while available. A subscription does not reserve codes.",
+      "Redeem on the partner site before its deadline. A claimed code alone does not activate the trial.",
+      "Check the amount due, end date and renewal settings with each partner."
+    ],
+    "illustration": [
+      "Check plan",
+      "Claim code",
+      "Redeem",
+      "Check billing"
+    ],
+    "review_days": 7
+  },
+  {
+    "id": "lenny-google-ai-pro",
+    "name": "Product Pass Insider → Google AI Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Google AI Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Confirm account history, country and live inventory before subscribing.",
+    "overage": "Check the partner’s paid rates and renewal terms before redemption.",
+    "notes": "Official offer announced. Individual code availability has not been tested.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Google AI Pro",
+    "section": "partners",
+    "entry": "https://www.lennysproductpass.com/",
+    "steps": [
+      "Check availability and restrictions inside Product Pass.",
+      "Claim and activate on the partner site before the displayed deadline."
+    ],
+    "beneficiary": "Google",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-openrouter",
+    "name": "Product Pass Insider → OpenRouter",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "USD 100 in OpenRouter credits plus a year without platform or BYOK fees.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Confirm account history, country and live inventory before subscribing.",
+    "overage": "Check the partner’s paid rates and renewal terms before redemption.",
+    "notes": "Official offer announced. Individual code availability has not been tested.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "OpenRouter",
+    "section": "partners",
+    "entry": "https://www.lennysproductpass.com/",
+    "steps": [
+      "Check availability and restrictions inside Product Pass.",
+      "Claim and activate on the partner site before the displayed deadline."
+    ],
+    "beneficiary": "OpenRouter",
+    "review_days": 7
+  },
+  {
+    "id": "muse-referral",
+    "name": "Meta Muse referral rewards",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Reported: 1 billion Muse tokens per side per qualifying referral, up to 30 billion for the inviter across 30 referrals.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Reports describe one code per new user within 48 hours. Check current in-app terms.",
+    "overage": "Expiry and current availability are unconfirmed.",
+    "notes": "Official plan information does not confirm this campaign. No API grant established. Independent of weekly usage.",
+    "sources": [
+      "https://www.meta.com/help/subscriptions/1021145227643680/"
+    ],
+    "status": "pending",
+    "checked_on": null,
+    "provider": "Meta",
+    "product": "Meta Muse",
+    "section": "targeted",
+    "entry": "https://www.meta.com/help/subscriptions/1021145227643680/",
+    "steps": [
+      "Check reward terms in Muse before using a code."
+    ],
+    "report": "https://unwire.hk/2026/12/11/taobao-meta-muse-invite-token-service/ai/"
   }
 ]

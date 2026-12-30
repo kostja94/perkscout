@@ -1,6 +1,6 @@
 # PerkScout
 
-**Find free APIs and get more from the developer subscriptions you already pay for.**
+**Find free APIs, extra credits and membership benefits by product.**
 
 See who qualifies, whether you can use your own API key, and what happens when a quota runs out.
 
@@ -9,7 +9,20 @@ See who qualifies, whether you can use your own API key, and what happens when a
 <a id="for-agents"></a>
 **For agents:** [Raw JSON catalog](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema and review rules](CONTRIBUTING.md) · [Query examples](#query-the-catalog)
 
-Current offers: **102** · Providers: **75**. See official sources and review dates in each entry.
+Current offers: **117** · Providers: **77**. See official sources and review dates in each entry.
+
+## Browse by product
+
+[OpenAI](products/openai.md) · [Google](products/google.md) · [Lenny's Newsletter](products/lenny.md) · [Meta](products/meta.md) · [Revolut](products/revolut.md) · [OpenRouter](products/openrouter.md)
+
+[All providers and products](CATALOG.md#providers) · [Pending reviews](CATALOG.md#pending-review)
+
+### Illustrated guides
+
+- [ChatGPT Pro API credits](products/openai.md#guide-chatgpt-pro-api)
+- [ChatGPT Adobe plugin promotion](products/openai.md#guide-chatgpt-adobe-promo)
+- [Codex for Students](products/openai.md#guide-codex-students)
+- [Lenny’s Product Pass](products/lenny.md#guide-lenny-product-pass)
 
 ## What happens if my script keeps running?
 
@@ -44,6 +57,7 @@ From the repository root with Python 3.11+:
 ```sh
 python scripts/build.py --query --category llm --credit-card not-required
 python scripts/build.py --query --provider Google --client "Antigravity CLI"
+python scripts/build.py --query --brand OpenAI
 ```
 
 The CLI returns current offers by default. The [JSON file](data/resources.json) also includes historical records. To include those in a query, use `--status all` and inspect `effective_status`.
@@ -102,28 +116,36 @@ The card filter means no **additional** card is required. Some offers require a 
 - <a id="cerebras-trial"></a>[Cerebras Inference trial](CATALOG.md#cerebras-trial)
 - <a id="chatgpt-adobe-promo"></a>[ChatGPT Adobe plugin promotion](CATALOG.md#chatgpt-adobe-promo) (paid subscription required)
 - <a id="chatgpt-business-api"></a>[ChatGPT Business API credits](CATALOG.md#chatgpt-business-api) (paid subscription required)
+- <a id="chatgpt-desktop-referrals"></a>[ChatGPT Desktop referrals](CATALOG.md#chatgpt-desktop-referrals)
+- <a id="chatgpt-veterans"></a>[ChatGPT Plus for US service members](CATALOG.md#chatgpt-veterans)
 - <a id="chatgpt-pro-api"></a>[ChatGPT Pro API credits](CATALOG.md#chatgpt-pro-api) (paid subscription required)
+- <a id="chatgpt-academic-researchers"></a>[ChatGPT for Academic Researchers](CATALOG.md#chatgpt-academic-researchers)
+- <a id="chatgpt-trial-invite"></a>[ChatGPT subscription invitations](CATALOG.md#chatgpt-trial-invite)
 - <a id="claude-individual-api"></a>[Claude Max and Ultra API credits](CATALOG.md#claude-individual-api) (paid subscription required)
 - <a id="claude-team-api"></a>[Claude Team API credits](CATALOG.md#claude-team-api) (paid subscription required)
 - <a id="claude-search"></a>[Claude Web Search](CATALOG.md#claude-search) (no confirmed free offer)
 - <a id="cloudflare-browser-run"></a>[Cloudflare Browser Run](CATALOG.md#cloudflare-browser-run)
 - <a id="cloudflare-workers-ai"></a>[Cloudflare Workers AI](CATALOG.md#cloudflare-workers-ai)
+- <a id="codex-students"></a>[Codex for Students](CATALOG.md#codex-students)
 - <a id="cohere-trial-key"></a>[Cohere Trial API key](CATALOG.md#cohere-trial-key)
 - <a id="consensus"></a>[Consensus API](CATALOG.md#consensus)
 - <a id="deepseek-search"></a>[DeepSeek Search and Fetch](CATALOG.md#deepseek-search) (no confirmed free offer)
 - <a id="doubao-search"></a>[Doubao Search (豆包搜索)](CATALOG.md#doubao-search)
 - <a id="exa"></a>[Exa](CATALOG.md#exa)
+- <a id="google-one-flow"></a>[Extra Google Flow credits via Google One](CATALOG.md#google-one-flow) (paid subscription required)
 - <a id="felo-api"></a>[Felo v2 search-grounded chat and web extraction](CATALOG.md#felo-api)
 - <a id="firecrawl"></a>[Firecrawl](CATALOG.md#firecrawl)
 - <a id="glm-search"></a>[GLM Web Search](CATALOG.md#glm-search) (no confirmed free offer)
 - <a id="gemini-grounding-free"></a>[Gemini Flash free-tier grounding](CATALOG.md#gemini-grounding-free)
 - <a id="gemini-grounding"></a>[Gemini Google Search grounding](CATALOG.md#gemini-grounding)
+- <a id="google-one-notebook"></a>[Gemini Notebook (formerly NotebookLM) via Google One](CATALOG.md#google-one-notebook) (paid subscription required)
 - <a id="google-ai-pro-cloud-credit"></a>[Google AI Pro monthly developer credits](CATALOG.md#google-ai-pro-cloud-credit) (paid subscription required)
 - <a id="google-ai-ultra-20x"></a>[Google AI Ultra 20x developer credits](CATALOG.md#google-ai-ultra-20x) (paid subscription required)
 - <a id="google-ai-ultra-5x"></a>[Google AI Ultra 5x developer credits](CATALOG.md#google-ai-ultra-5x) (paid subscription required)
 - <a id="google-ai-ultra-agent-pilot"></a>[Google AI Ultra third-party coding agent pilot](CATALOG.md#google-ai-ultra-agent-pilot) (paid subscription required)
 - <a id="google-cloud-welcome"></a>[Google Cloud welcome credit](CATALOG.md#google-cloud-welcome)
 - <a id="google-cse"></a>[Google Custom Search JSON API](CATALOG.md#google-cse)
+- <a id="flow-daily"></a>[Google Flow daily allowance](CATALOG.md#flow-daily)
 - <a id="gemini"></a>[Google Gemini API](CATALOG.md#gemini)
 - <a id="grok-bot-referral"></a>[Grok Bot referral credits](CATALOG.md#grok-bot-referral) (paid subscription required)
 - <a id="grok-bot-build"></a>[Grok Bot with legacy Cursor / Grok Build](CATALOG.md#grok-bot-build) (paid subscription required)
@@ -140,6 +162,7 @@ The card filter means no **additional** card is required. Some offers require a 
 - <a id="kimi-trial"></a>[Kimi API first top-up voucher](CATALOG.md#kimi-trial)
 - <a id="kimi-search"></a>[Kimi Web Search](CATALOG.md#kimi-search) (no confirmed free offer)
 - <a id="llmlayer"></a>[LLMLayer](CATALOG.md#llmlayer)
+- <a id="lenny-product-pass"></a>[Lenny’s Product Pass](CATALOG.md#lenny-product-pass) (paid subscription required)
 - <a id="lightpanda"></a>[Lightpanda Cloud](CATALOG.md#lightpanda)
 - <a id="liner"></a>[Liner Search API](CATALOG.md#liner) (no confirmed free offer)
 - <a id="linkup"></a>[Linkup](CATALOG.md#linkup)
@@ -150,6 +173,7 @@ The card filter means no **additional** card is required. Some offers require a 
 - <a id="meilisearch"></a>[Meilisearch Cloud](CATALOG.md#meilisearch)
 - <a id="meta-muse-paid"></a>[Meta Muse Power and Max](CATALOG.md#meta-muse-paid) (paid subscription required)
 - <a id="meta-muse-free"></a>[Meta Muse free weekly usage](CATALOG.md#meta-muse-free)
+- <a id="muse-referral"></a>[Meta Muse referral rewards](CATALOG.md#muse-referral) (pending review)
 - <a id="mistral-search"></a>[Mistral Websearch](CATALOG.md#mistral-search) (no confirmed free offer)
 - <a id="modelscope-inference"></a>[ModelScope API Inference](CATALOG.md#modelscope-inference)
 - <a id="nvidia-build"></a>[NVIDIA Build developer API](CATALOG.md#nvidia-build)
@@ -167,6 +191,12 @@ The card filter means no **additional** card is required. Some offers require a 
 - <a id="parallel"></a>[Parallel Developer API](CATALOG.md#parallel)
 - <a id="parallel-mcp"></a>[Parallel Personal MCP](CATALOG.md#parallel-mcp)
 - <a id="perplexity"></a>[Perplexity Search API](CATALOG.md#perplexity) (no confirmed free offer)
+- <a id="lenny-google-ai-pro"></a>[Product Pass Insider → Google AI Pro](CATALOG.md#lenny-google-ai-pro) (paid subscription required)
+- <a id="lenny-openrouter"></a>[Product Pass Insider → OpenRouter](CATALOG.md#lenny-openrouter) (paid subscription required)
+- <a id="revolut-go-metal"></a>[Revolut Metal in Germany](CATALOG.md#revolut-go-metal) (paid subscription required)
+- <a id="revolut-go-premium"></a>[Revolut Premium in Germany](CATALOG.md#revolut-go-premium) (paid subscription required)
+- <a id="revolut-go-invite"></a>[Revolut Standard or Plus invitation](CATALOG.md#revolut-go-invite)
+- <a id="revolut-go-ultra"></a>[Revolut Ultra in Germany](CATALOG.md#revolut-go-ultra) (paid subscription required)
 - <a id="sambanova-cloud"></a>[SambaNova Cloud Free](CATALOG.md#sambanova-cloud)
 - <a id="sarvam-signup"></a>[Sarvam AI Model APIs signup credit](CATALOG.md#sarvam-signup)
 - <a id="scraperapi"></a>[ScraperAPI](CATALOG.md#scraperapi)

@@ -46,6 +46,8 @@ jobs:
             README.md
             CATALOG.md
             AUDIT.md
+            products/*.md
+            products/images/*.svg
           title: Refresh catalog review status
           commit-message: Refresh catalog review status
           body: Review the offers moved out of the active catalog. Update review dates only after checking official sources.

@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import sys
 from urllib.parse import urlparse
+from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {'web-search': 'Web Search', 'web-scraping': 'Web Scraping',
@@ -16,6 +17,11 @@ CATEGORIES = {'web-search': 'Web Search', 'web-scraping': 'Web Scraping',
 OFFERS = {'ongoing': 'Ongoing free access', 'recurring': 'Recurring allowance',
           'trial': 'One-time trial', 'application': 'Application / promotion', 'none': 'No free offer reported'}
 CONDITIONS = {'required': 'Required', 'not-required': 'Not required', 'unknown': 'Unknown'}
+HUBS = {'OpenAI': 'openai', 'Google': 'google', "Lenny's Newsletter": 'lenny',
+        'Meta': 'meta', 'Revolut': 'revolut', 'OpenRouter': 'openrouter'}
+SECTIONS = {'personal': 'Personal accounts', 'targeted': 'Invitation only',
+            'partners': 'Partner offers', 'api': 'API benefits', 'teams': 'Teams and research',
+            'other': 'More products and plans'}
 
 
 def validate(rows):
@@ -24,7 +30,25 @@ def validate(rows):
     fields = {'id', 'name', 'categories', 'offer', 'allowance', 'registration',
               'credit_card', 'eligibility', 'overage', 'notes', 'sources', 'status', 'checked_on', 'provider', 'product'}
     for r in rows:
-        assert set(r) - {'ends_on', 'clients', 'aliases', 'routes'} == fields, f'Unexpected fields: {r.get("id")}'
+        optional = {'ends_on', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
+                    'steps', 'illustration', 'entry', 'report', 'review_days'}
+        assert set(r) - optional == fields, f'Unexpected fields: {r.get("id")}'
+        assert r.get('section', 'other') in SECTIONS
+        assert type(r.get('review_days', 90)) is int and 1 <= r.get('review_days', 90) <= 90
+        if 'beneficiary' in r:
+            assert r['beneficiary'] in HUBS and r['beneficiary'] != r['provider']
+        for key in ('steps', 'illustration'):
+            if key in r:
+                assert isinstance(r[key], list) and r[key] and all(isinstance(v, str) and v.strip() for v in r[key])
+        if 'illustration' in r:
+            assert 3 <= len(r['illustration']) == len(r['steps']) <= 4
+            assert all(len(v) <= 16 for v in r['illustration'])
+            assert r['id'].isascii() and r['id'].replace('-', '').isalnum()
+        for key in ('entry', 'report'):
+            if key in r:
+                assert urlparse(r[key]).scheme == 'https' and urlparse(r[key]).hostname
+        if 'report' in r:
+            assert r['status'] == 'pending'
         if 'clients' in r:
             clients = r['clients']
             assert isinstance(clients, list) and clients and all(isinstance(c, str) and c.strip() for c in clients)
@@ -63,7 +87,7 @@ def cell(s):
 
 
 def review_due(r):
-    due = date.fromisoformat(r['checked_on']) + timedelta(days=91)
+    due = date.fromisoformat(r['checked_on']) + timedelta(days=r.get('review_days', 90) + 1)
     return min(due, date.fromisoformat(r['ends_on'])) if 'ends_on' in r else due
 
 
@@ -72,8 +96,8 @@ def fresh(r):
 
 
 def report_reviews(rows):
-    cutoff = date.today() + timedelta(days=30)
     for r in rows:
+        cutoff = date.today() + timedelta(days=min(30, r.get('review_days', 90) // 3))
         if r['status'] == 'verified' and review_due(r) <= cutoff:
             print(f"::warning file=data/resources.json::Review {r['id']} by {review_due(r)}")
 
@@ -126,7 +150,7 @@ def render_home(rows):
     providers = {row['provider'] for row in current}
     lines = [
         '# PerkScout', '',
-        '**Find free APIs and get more from the developer subscriptions you already pay for.**', '',
+        '**Find free APIs, extra credits and membership benefits by product.**', '',
         'See who qualifies, whether you can use your own API key, and what happens when a quota runs out.', '',
         '**[Explore the catalog →](CATALOG.md#browse)** · [Check my subscription perks](CATALOG.md#subscription-perks)', '',
         '<a id="for-agents"></a>',
@@ -134,6 +158,14 @@ def render_home(rows):
         ' · [Schema and review rules](CONTRIBUTING.md) · [Query examples](#query-the-catalog)', '',
         f'Current offers: **{len(current)}** · Providers: **{len(providers)}**. See official sources and review dates in each entry.', '',
     ]
+    lines += ['## Browse by product', '',
+              ' · '.join(f'[{name}](products/{slug}.md)' for name, slug in HUBS.items()),
+              '', '[All providers and products](CATALOG.md#providers) · [Pending reviews](CATALOG.md#pending-review)', '']
+    guides = [r for r in current if 'illustration' in r and r['provider'] in HUBS]
+    if guides:
+        lines += ['### Illustrated guides', '']
+        lines += [f'- [{r["name"]}](products/{HUBS[r["provider"]]}.md#guide-{r["id"]})' for r in guides]
+        lines.append('')
     example = next((row for row in current if row['id'] == 'cloudflare-workers-ai'), None)
     if example:
         lines += ['## What happens if my script keeps running?', '',
@@ -155,7 +187,8 @@ def render_home(rows):
         '<a id="query-the-catalog"></a>', '<details>', '<summary>Query the catalog with Python</summary>', '',
         'From the repository root with Python 3.11+:', '',
         '```sh', 'python scripts/build.py --query --category llm --credit-card not-required',
-        'python scripts/build.py --query --provider Google --client "Antigravity CLI"', '```', '',
+        'python scripts/build.py --query --provider Google --client "Antigravity CLI"',
+        'python scripts/build.py --query --brand OpenAI', '```', '',
         'The CLI returns current offers by default. The [JSON file](data/resources.json) also includes historical records. '
         'To include those in a query, use `--status all` and inspect `effective_status`.', '',
         'The card filter means no **additional** card is required. Some offers require a paid subscription. '
@@ -199,7 +232,7 @@ def render(rows):
             'For agents: read [canonical JSON](data/resources.json) or run `python scripts/build.py --query --provider Google --client "Antigravity CLI"` for currently reviewed matches.', '',
             '## How to read this list', '',
             'Subscription perks require a paid plan. For bundled API credits, card requirements refer to the additional API account. Product credits are usable only as described in each offer. Free access and signup conditions are independent. Ongoing free access can still require registration, have rate limits, or restrict eligible regions. Unknown means not confirmed, not unrestricted.', '',
-            'Verified means the core offer was reviewed in official material on the listed date; it does not mean we tested signup or API calls. When regenerated, entries move to pending review after 90 days or on a documented end date, whichever comes first. Credits from different providers are not directly comparable. Read the details before enabling billing or paid fallbacks.', '',
+            'Verified means we checked official terms. We have not necessarily redeemed the offer. Entries leave current listings after their review window (up to 90 days) or on the first unavailable day, whichever comes first.', '',
             f'{len(active)} reviewed offers; {len(pending)} pending; {len(paid)} with no confirmed free offer; {len(retired)} retired. A provider may offer more than one distinct free route.', '']
     out += ['## Providers', '', '| Provider | Product | Offers and review status |', '|---|---|---|']
     for name in providers:
@@ -231,10 +264,19 @@ def render(rows):
         result = [f'<a id="{key}"></a>' for key in [r['id'], *r.get('aliases', [])]]
         result += ['', f'### {r["name"]}', '']
         if pending:
+            expired = 'ends_on' in r and date.fromisoformat(r['ends_on']) <= date.today()
             label = {'not-free': 'No confirmed free offer — excluded from the free catalog.',
                      'retired': 'Retired — unavailable as a current API offer.'}.get(r['status'],
                      'Pending review — not a confirmed current free offer.')
+            if expired:
+                label = f'Expired — unavailable since {r["ends_on"]}. Archived for reference.'
             result += [f'**{label}**', '']
+            if 'report' in r:
+                result += [f'[Community report]({r["report"]}) · Reward terms unverified.', '']
+        elif r.get('steps') and r['provider'] in HUBS:
+            result += [f'[Redemption guide](products/{HUBS[r["provider"]]}.md#guide-{r["id"]})', '']
+        if 'ends_on' in r:
+            result.append(f'- First unavailable day: {r["ends_on"]}')
         for route, metering in r.get('routes', {}).items():
             result.append(f'- {route}: {metering}')
         if 'clients' in r:
@@ -282,6 +324,69 @@ def render_audit(rows, audit):
     return '\n'.join(out)
 
 
+def matches_brand(row, brand):
+    return brand.casefold() in (row['provider'].casefold(), row.get('beneficiary', '').casefold())
+
+
+def diagram(row):
+    labels = row['illustration']
+    width = 218 * len(labels)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 128" role="img">',
+           f'<title>{escape(row["name"])} — illustrated steps</title>',
+           f'<rect width="{width}" height="128" rx="14" fill="#11283b"/>',
+           '<g font-family="Arial, sans-serif" text-anchor="middle">']
+    for i, label in enumerate(labels):
+        x = 109 + 218 * i
+        if i:
+            out.append(f'<path d="M{x-189} 43h160m-9-6 9 6-9 6" fill="none" stroke="#72cfc7" stroke-width="2"/>')
+        out += [f'<circle cx="{x}" cy="43" r="21" fill="#91e7d6"/>',
+                f'<text x="{x}" y="50" fill="#11283b" font-size="20" font-weight="bold">{i+1}</text>',
+                f'<text x="{x}" y="99" fill="white" font-size="20">{escape(label)}</text>']
+    return '\n'.join(out + ['</g>', '</svg>', ''])
+
+
+def render_hub(rows, brand):
+    group = [r for r in rows if matches_brand(r, brand)]
+    current = [r for r in group if fresh(r)]
+    out = ['---', f'title: {brand} benefits', 'description: Current offers and redemption guides.',
+           'type: index', 'date: 2026-12-30', '---', '', f'# {brand} benefits', '',
+           '[Home](../README.md) · [All products](../CATALOG.md#providers) · [Review queue](../CATALOG.md#pending-review)', '',
+           f'**{len(current)} current offers** · Check eligibility and renewal terms before signing up.', '']
+    if brand == 'OpenAI':
+        out += ['Personal usage credits, API grants and workspace balances have separate limits. Check where the reward lands.', '']
+    if brand == 'Google':
+        out += ['For Google One, check your Google AI tier first. Search for Gemini Notebook (NotebookLM) and Google Flow below.', '']
+    for key, title in SECTIONS.items():
+        entries = [r for r in current if r.get('section', 'other') == key]
+        if not entries:
+            continue
+        out += [f'## {title}', '', '| Offer | Benefit | Eligibility |', '|---|---|---|']
+        for r in entries:
+            target = '#guide-' if 'steps' in r else '../CATALOG.md#'
+            out.append(f'| [{cell(r["name"])}]({target}{r["id"]}) | {cell(r["allowance"])} | {cell(r["eligibility"])} |')
+        out.append('')
+    guides = sorted((r for r in current if 'steps' in r), key=lambda r: 'illustration' not in r)
+    if guides:
+        out += ['## Redemption guides', '']
+    for r in guides:
+        rid = r['id']
+        out += [f'<a id="guide-{rid}"></a>', '', f'### {r["name"]}', '',
+                f'[Official entry]({r["entry"]}) · [Terms and sources](../CATALOG.md#{rid}) · Reviewed {r["checked_on"]}', '',
+                f'**{r["allowance"]}** {r["eligibility"]}', '']
+        if 'illustration' in r:
+            alt = ' → '.join(r['illustration'])
+            out += [f'![PerkScout diagram showing {alt}](images/{rid}.svg)', '', '*PerkScout illustration of the steps.*', '']
+        out += [f'{i}. {step}' for i, step in enumerate(r['steps'], 1)]
+        out += ['', f'**Before you continue** — {r["overage"]} {r["notes"]}', '']
+    hidden = [r for r in group if not fresh(r) and
+              ('ends_on' not in r or date.fromisoformat(r['ends_on']) > date.today())]
+    if hidden:
+        out += ['## Outside the current list', '']
+        out += [f'- {index_link(r, "../CATALOG.md")}' for r in hidden]
+        out.append('')
+    return '\n'.join(out)
+
+
 def main():
     parser = argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
@@ -289,6 +394,7 @@ def main():
     mode.add_argument('--query', action='store_true', help='Print current matching records as JSON')
     parser.add_argument('--id', help='Canonical offer ID or legacy alias')
     parser.add_argument('--provider')
+    parser.add_argument('--brand', help='Include both direct and partner benefits')
     parser.add_argument('--product')
     parser.add_argument('--status', choices=('verified', 'pending', 'retired', 'not-free', 'all'))
     parser.add_argument('--client')
@@ -302,6 +408,7 @@ def main():
         matches = [dict(r, effective_status=effective_status(r)) for r in rows
                    if (args.status == 'all' or effective_status(r) == (args.status or 'verified'))
                    and all(not value or r.get(key, '').casefold() == value.casefold() for key, value in filters.items())
+                   and (not args.brand or matches_brand(r, args.brand))
                    and (not args.id or args.id in [r['id'], *r.get('aliases', [])])
                    and (not args.product or args.product.casefold() in
                         [name.casefold() for name in [r['product'], *r.get('routes', {})]])
@@ -309,10 +416,15 @@ def main():
                    and (not args.client or args.client.casefold() in [c.casefold() for c in r.get('clients', [])])]
         print(json.dumps(matches, indent=2))
         return
-    if any((*filters.values(), args.category, args.client, args.status, args.id, args.product)):
+    if any((*filters.values(), args.brand, args.category, args.client, args.status, args.id, args.product)):
         parser.error('filters require --query')
     outputs = {'README.md': render_home(rows), 'CATALOG.md': render(rows),
                'AUDIT.md': render_audit(rows, read_audit(rows))}
+    for brand, slug in HUBS.items():
+        outputs[f'products/{slug}.md'] = render_hub(rows, brand)
+    for row in rows:
+        if 'illustration' in row:
+            outputs[f'products/images/{row["id"]}.svg'] = diagram(row)
     if args.check:
         report_reviews(rows)
     for filename, expected in outputs.items():
@@ -321,8 +433,9 @@ def main():
             if not target.is_file() or target.read_text(encoding='utf-8') != expected:
                 sys.exit(f'{filename} is stale. Run python scripts/build.py and commit the result.')
         else:
+            target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(expected, encoding='utf-8', newline='\n')
-    print(f'Validated {len(rows)} offers and {len(outputs)} generated pages.')
+    print(f'Validated {len(rows)} offers and {len(outputs)} generated files.')
 
 
 if __name__ == '__main__':
