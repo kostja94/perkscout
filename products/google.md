@@ -9,7 +9,7 @@ date: 2026-12-30
 
 [Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
-**14 current offers** · Check eligibility and renewal terms before signing up.
+**18 current offers** · Check eligibility and renewal terms before signing up.
 
 For Google One, check your Google AI tier first. Search for Gemini Notebook (NotebookLM) and Google Flow below.
 
@@ -41,6 +41,10 @@ For Google One, check your Google AI tier first. Search for Gemini Notebook (Not
 | [Google AI Ultra 20x developer credits](../CATALOG.md#google-ai-ultra-20x) | Paid Ultra 20x subscription required. USD 100 in Google Cloud credits each month, valid for one year per grant. | Link an active Google AI Ultra 20x subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method. |
 | [Google AI Ultra third-party coding agent pilot](../CATALOG.md#google-ai-ultra-agent-pilot) | One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits. | In a supported client, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible. |
 | [Google Cloud welcome credit](../CATALOG.md#google-cloud-welcome) | USD 300 for 90 days, once per eligible new customer. | New Google Cloud customers subject to verification and trial terms. |
+| [Google for Startups Cloud Program credits](../CATALOG.md#google-for-startups-cloud) | Start offers up to $2,000 for one year. Scale offers up to $200,000 over two years, or up to $350,000 for eligible AI startups. | Approval depends on startup age, funding and prior credits. |
+| [Samsung Galaxy Google AI Pro trial](../CATALOG.md#samsung-galaxy-google-ai-pro) | Six months of Google AI Pro with select Galaxy devices. | US offer. Purchase and activate a qualifying Galaxy device during its offer window. Check account exclusions. |
+| [Pixel 11 Pro Google AI Pro trial](../CATALOG.md#pixel11-google-ai-pro) | Six months of Google AI Pro including 5 TB of storage. | Qualifying Pixel 11 Pro, Pro XL or Pro Fold purchase. Check country and Google account eligibility. |
+| [Verizon Google AI Pro perk](../CATALOG.md#verizon-google-ai-pro-perk) | Google AI Pro for $10 per month on an eligible plan. | Eligible US Verizon mobile or home plans. Check availability in My Verizon. |
 
 ## Redemption guides
 

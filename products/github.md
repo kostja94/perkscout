@@ -15,7 +15,7 @@ date: 2026-12-30
 
 | Offer | Benefit | Eligibility |
 |---|---|---|
-| [GitHub Student Developer Pack](#guide-github-student-pack) | A collection of partner benefits with individual redemption rules. | Verified students enrolled at eligible educational institutions. |
+| [GitHub Student Developer Pack](#guide-github-student-pack) | GitHub Pro and Copilot Student plus partner offers including $100 in Azure credit for eligible students aged 18 or older. | Verified students enrolled at eligible educational institutions. |
 | [Copilot Student](#guide-copilot-student) | Free Copilot Student features while verified. | GitHub Education student verification required. |
 | [Copilot Pro for teachers and maintainers](#guide-copilot-pro-community) | Copilot Pro at no charge while eligible. | Verified teachers or qualifying maintainers of popular open-source repositories. GitHub reviews eligibility monthly. |
 | [Copilot Free](#guide-copilot-free) | Up to 2,000 inline completions per month. Chat features have separate limits. | Individual GitHub accounts eligible for the Free plan. |
@@ -36,14 +36,14 @@ date: 2026-12-30
 
 [Official entry](https://github.com/settings/education/benefits) · [Terms and sources](../CATALOG.md#github-student-pack) · Reviewed 2026-12-30
 
-**A collection of partner benefits with individual redemption rules.** Verified students enrolled at eligible educational institutions.
+**GitHub Pro and Copilot Student plus partner offers including $100 in Azure credit for eligible students aged 18 or older.** Verified students enrolled at eligible educational institutions.
 
 1. Sign in to your own GitHub account and open Education benefits.
 2. Start the student application and submit the requested school evidence directly to GitHub.
 3. After approval, open the Student Developer Pack. Check each partner’s restrictions before redeeming.
 4. Confirm each activation and renewal date at the partner. GitHub approval alone does not activate partner plans.
 
-**Before you continue** — Each partner sets renewal prices, expiration and eligibility. Check the terms on your account before accepting.
+**Before you continue** — Each partner sets renewal prices, expiration and eligibility. Each partner verifies eligibility separately. Check redemption and renewal terms.
 
 <a id="guide-copilot-student"></a>
 

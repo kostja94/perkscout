@@ -11,6 +11,21 @@ from scripts import build
 
 
 class CatalogTests(unittest.TestCase):
+    def test_campaign_and_activation_boundaries(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        by_id = {r['id']: r for r in rows}
+        trial = by_id['ant-maas-alipay-winter']
+        if trial['status'] == 'pending':
+            self.assertNotIn('ends_on', trial)
+            self.assertFalse(build.site_snapshot([trial])['rows'])
+        chase = dict(by_id['chase-reserve-apple'], checked_on=date.today().isoformat(),
+                     ends_on=(date.today() + timedelta(days=3)).isoformat())
+        page = build.collection_page([chase], 'limited')
+        self.assertIn('**Activate by ', page)
+        self.assertNotIn('**Through ', page)
+        with self.assertRaises(AssertionError):
+            build.validate([{k: v for k, v in chase.items() if k != 'ends_on'}])
+
     def test_personal_referrals_and_home(self):
         rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
         row = next(r for r in rows if r['id'] == 'lovable-referral')

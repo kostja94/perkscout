@@ -11,9 +11,10 @@ date: 2026-12-30
 
 Mainland Chinese providers. Account and market restrictions vary by offer.
 
-> **Historical offer · availability unconfirmed**
-> [Alipay AI 福利社 · 蚂蚁 MaaS](../CATALOG.md#ant-maas-alipay-winter) · A CNY 0 trial with 2,000 Credit appeared in Alipay on 23 December 2026. Current availability is unconfirmed.
-> In Alipay, search for AI 福利社 and open 写代码. Look for the CNY 0 trial. If only a paid offer appears, stop.
+> **Alipay campaign · individual offers unconfirmed**
+> [Alipay AI 福利社 · 蚂蚁 MaaS](../CATALOG.md#ant-maas-alipay-winter) · Reported CNY 0 trial for 2,000 credits. Availability, redemption window and credit expiry remain unconfirmed.
+> In Alipay 10.2.6 or later search AI福利社, then check 写代码. Mainland China only, with a verified Alipay account and linked mobile number. Hong Kong, Macao, Taiwan and foreign identities or phone numbers are excluded.
+> [General rules](https://render.alipay.com/p/yuyan/180022670000250968/index.html) · The general campaign runs from 2026-12-14 00:00:00 to 2027-02-28 23:59:59 Beijing time. Individual cards follow their own rules and may close earlier. Check each offer in the app. This trial is separate from the standard new-user plan.
 
 **11 current** · Select a product for limits, billing and verification dates.
 

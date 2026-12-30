@@ -51,25 +51,25 @@ Browse by how you qualify. One offer can appear in several collections. Check lo
 
 [Compare eligibility and rewards](products/signup.md)
 
-[Searlo](#searlo) · [LLMLayer](#llmlayer) · [You.com API signup credits](#you-signup) · [Ceramic Search](#ceramic) · [Browser Use Cloud](#browser-use) · [Hyperbrowser](#hyperbrowser) · [Google Cloud welcome credit](#google-cloud-welcome) · [Sarvam AI Model APIs signup credit](#sarvam-signup) · [Nebius Token Factory trial](#nebius-token-factory) · [API sign-up credit](#perplexity-api-welcome)
+[Searlo](#searlo) · [LLMLayer](#llmlayer) · [You.com API signup credits](#you-signup) · [Ceramic Search](#ceramic) · [Browser Use Cloud](#browser-use) · [Hyperbrowser](#hyperbrowser) · [Google Cloud welcome credit](#google-cloud-welcome) · [Sarvam AI Model APIs signup credit](#sarvam-signup) · [Nebius Token Factory trial](#nebius-token-factory) · [API sign-up credit](#perplexity-api-welcome) · [AWS Free Tier signup and activity credits](#aws-free-tier-credits) · [Microsoft Azure free account credit](#azure-free-account) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [AI21 Labs trial credit](#ai21-trial-credit) · [Steel Launch Credits](#steel)
 
 ### Bonus campaigns
 
 [Compare eligibility and rewards](products/campaigns.md)
 
-[Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [OpenAI API data-sharing incentive](#openai-data-sharing) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required)
+[Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [OpenAI API data-sharing incentive](#openai-data-sharing) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [AWS Free Tier signup and activity credits](#aws-free-tier-credits)
 
 ### Limited time
 
 [Compare eligibility and rewards](products/limited.md)
 
-[Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp)
+[Google Custom Search JSON API](#google-cse) · [Felo v2 search-grounded chat and web extraction](#felo-api) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required)
 
 ### Discounts
 
 [Compare eligibility and rewards](products/discounts.md)
 
-[Claude for Nonprofits](#claude-nonprofit) (paid discount) · [GitHub for Nonprofits](#github-nonprofit) · [Education Pro](#perplexity-education) (paid discount) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount)
+[Claude for Nonprofits](#claude-nonprofit) (paid discount) · [GitHub for Nonprofits](#github-nonprofit) · [Education Pro](#perplexity-education) (paid discount) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount) · [Verizon Google AI Pro perk](#verizon-google-ai-pro-perk) (paid subscription required) · [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required)
 
 ### Invites & referrals
 
@@ -87,43 +87,43 @@ Browse by how you qualify. One offer can appear in several collections. Check lo
 
 [Compare eligibility and rewards](products/membership.md)
 
-[Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) · [Ahrefs API test queries](#ahrefs-test) (paid subscription required) · [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) · [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) · [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) · [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required) · [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required) · [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required) · [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required) · [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required) · [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required) · [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required) · [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp) · [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required) · [Gamma · Pro](#lenny-gamma) (paid subscription required) · [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required) · [Lovable · Pro](#lenny-lovable) (paid subscription required) · [Mercury · Personal](#lenny-mercury) (paid subscription required) · [n8n · Cloud Starter](#lenny-n8n) (paid subscription required) · [Pangram · Professional](#lenny-pangram) (paid subscription required) · [Replit · Core](#lenny-replit) (paid subscription required) · [Resend · Transactional Pro](#lenny-resend) (paid subscription required) · [Runway · Pro](#lenny-runway) (paid subscription required) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount) · [Brain.fm](#lenny-brain-fm) (paid subscription required) · [Customer.io · Essentials](#lenny-customer-io) (paid subscription required) · [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required) · [Framer · Pro](#lenny-framer) (paid subscription required) · [Granola · Business](#lenny-granola) (paid subscription required) · [Jam · Team](#lenny-jam) (paid subscription required) · [LangSmith · Plus](#lenny-langsmith) (paid subscription required) · [Linear · Business](#lenny-linear) (paid subscription required) · [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required) · [Mobbin · Team](#lenny-mobbin) (paid subscription required) · [Notion · Business](#lenny-notion) (paid subscription required) · [Ploy · Starter](#lenny-ploy) (paid subscription required) · [PostHog · Scale](#lenny-posthog) (paid subscription required) · [Railway · Hobby](#lenny-railway) (paid subscription required) · [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required) · [Sentry · Team](#lenny-sentry) (paid subscription required) · [Supercut · Pro](#lenny-supercut) (paid subscription required) · [TextExpander · Pro](#lenny-textexpander) (paid subscription required) · [Waking Up](#lenny-waking-up) (paid subscription required) · [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required)
+[Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) · [Ahrefs API test queries](#ahrefs-test) (paid subscription required) · [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) · [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) · [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required) · [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required) · [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) · [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) · [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required) · [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required) · [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required) · [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required) · [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required) · [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required) · [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required) · [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required) · [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) · [HP Windows device offer](#perplexity-hp) · [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required) · [Gamma · Pro](#lenny-gamma) (paid subscription required) · [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required) · [Lovable · Pro](#lenny-lovable) (paid subscription required) · [Mercury · Personal](#lenny-mercury) (paid subscription required) · [n8n · Cloud Starter](#lenny-n8n) (paid subscription required) · [Pangram · Professional](#lenny-pangram) (paid subscription required) · [Replit · Core](#lenny-replit) (paid subscription required) · [Resend · Transactional Pro](#lenny-resend) (paid subscription required) · [Runway · Pro](#lenny-runway) (paid subscription required) · [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount) · [Brain.fm](#lenny-brain-fm) (paid subscription required) · [Customer.io · Essentials](#lenny-customer-io) (paid subscription required) · [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required) · [Framer · Pro](#lenny-framer) (paid subscription required) · [Granola · Business](#lenny-granola) (paid subscription required) · [Jam · Team](#lenny-jam) (paid subscription required) · [LangSmith · Plus](#lenny-langsmith) (paid subscription required) · [Linear · Business](#lenny-linear) (paid subscription required) · [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required) · [Mobbin · Team](#lenny-mobbin) (paid subscription required) · [Notion · Business](#lenny-notion) (paid subscription required) · [Ploy · Starter](#lenny-ploy) (paid subscription required) · [PostHog · Scale](#lenny-posthog) (paid subscription required) · [Railway · Hobby](#lenny-railway) (paid subscription required) · [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required) · [Sentry · Team](#lenny-sentry) (paid subscription required) · [Supercut · Pro](#lenny-supercut) (paid subscription required) · [TextExpander · Pro](#lenny-textexpander) (paid subscription required) · [Waking Up](#lenny-waking-up) (paid subscription required) · [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required) · [Every All Access Builder Pack](#every-builder-pack) (paid subscription required) · [Every Builder Pack OpenAI offer](#every-openai-builder-pack) (paid subscription required) · [Verizon Google AI Pro perk](#verizon-google-ai-pro-perk) (paid subscription required) · [Amex Business Platinum ChatGPT Business credit](#amex-business-chatgpt-credit) (paid subscription required) · [Amex Platinum Digital Entertainment credit](#amex-platinum-digital-entertainment) (paid subscription required) · [Amex Platinum Walmart+ credit](#amex-platinum-walmart-plus) (paid subscription required) · [Walmart+ streaming choice](#walmart-plus-streaming) (paid subscription required) · [Monzo Perks partner bundle](#monzo-perks) (paid subscription required) · [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required) · [Microsoft 365 Personal with Copilot](#microsoft365-personal-copilot) (paid subscription required) · [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required)
 
 ### Students
 
 [Compare eligibility and rewards](products/students.md)
 
-[Codex for Students](#codex-students) · [GitHub Student Developer Pack](#github-student-pack) · [Copilot Student](#copilot-student) · [Personal Codespaces allowance](#github-codespaces) · [Education Pro](#perplexity-education) (paid discount)
+[Codex for Students](#codex-students) · [GitHub Student Developer Pack](#github-student-pack) · [Copilot Student](#copilot-student) · [Personal Codespaces allowance](#github-codespaces) · [Education Pro](#perplexity-education) (paid discount) · [JetBrains Student Pack (free IDEs)](#jetbrains-student-pack) · [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required)
 
 ### Startups
 
 [Compare eligibility and rewards](products/startups.md)
 
-[fal Startup Program](#fal) · [Baseten Startup Model API credits](#baseten-startups) · [Upstage Startup Solar API credits](#upstage-startups) · [Amazon Web Services Activate credits for Bedrock](#aws-activate) · [Partner VC startup grants](#claude-startup-vc)
+[fal Startup Program](#fal) · [Baseten Startup Model API credits](#baseten-startups) · [Upstage Startup Solar API credits](#upstage-startups) · [Amazon Web Services Activate credits for Bedrock](#aws-activate) · [Partner VC startup grants](#claude-startup-vc) · [DeepInfra DeepStart](#deepinfra-deepstart) · [Cloudflare for Startups credits](#cloudflare-for-startups) · [Google for Startups Cloud Program credits](#google-for-startups-cloud) · [Microsoft for Startups Azure credits](#microsoft-for-startups) · [PostHog for Startups credits](#posthog-for-startups)
 
 ### Open source
 
 [Compare eligibility and rewards](products/oss.md)
 
-[OpenAI Codex for Open Source](#openai-codex-for-oss) · [Inference.net Open-source compute grant](#inference-net-oss) · [Claude for Open Source](#claude-oss) · [Copilot Pro for teachers and maintainers](#copilot-pro-community)
+[OpenAI Codex for Open Source](#openai-codex-for-oss) · [Inference.net Open-source compute grant](#inference-net-oss) · [Claude for Open Source](#claude-oss) · [Copilot Pro for teachers and maintainers](#copilot-pro-community) · [Sentry for Open Source sponsored account](#sentry-open-source)
 
 ### Other eligibility
 
 [Compare eligibility and rewards](products/community.md)
 
-[ChatGPT Plus for US service members](#chatgpt-veterans)
+[ChatGPT Plus for US service members](#chatgpt-veterans) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Logitech Perplexity Pro membership](#logitech-perplexity-pro) · [Apple One device trial](#apple-one-trial)
 
 ### Trials & starter credits
 
 [Compare eligibility and rewards](products/trials.md)
 
-[Serper](#serper) · [Browserbeam](#browserbeam) · [ScrapingBee](#scrapingbee) · [ScraperAPI](#scraperapi) · [Zyte API](#zyte) · [Oxylabs Web API](#oxylabs) · [Andi Search API](#andi) · [Meilisearch Cloud](#meilisearch) · [Voyage AI retrieval models](#voyage-ai) · [NVIDIA Build developer API](#nvidia-build) · [Cerebras Inference trial](#cerebras-trial)
+[Serper](#serper) · [Browserbeam](#browserbeam) · [ScrapingBee](#scrapingbee) · [ScraperAPI](#scraperapi) · [Zyte API](#zyte) · [Oxylabs Web API](#oxylabs) · [Andi Search API](#andi) · [Meilisearch Cloud](#meilisearch) · [Voyage AI retrieval models](#voyage-ai) · [NVIDIA Build developer API](#nvidia-build) · [Cerebras Inference trial](#cerebras-trial) · [Microsoft Azure free account credit](#azure-free-account) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [AI21 Labs trial credit](#ai21-trial-credit) · [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) · [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) · [Logitech Perplexity Pro membership](#logitech-perplexity-pro) · [Apple One device trial](#apple-one-trial) · [Steel Launch Credits](#steel) · [Typesense Cloud Starter Allowance](#typesense-cloud)
 
 ### Free tiers
 
 [Compare eligibility and rewards](products/free-tiers.md)
 
-[Tavily](#tavily) · [Exa](#exa) · [Firecrawl](#firecrawl) · [Google Gemini API](#gemini) · [OpenRouter free models](#openrouter) · [Nimble](#nimble) · [You.com free MCP](#you) · [Parallel Developer API](#parallel) · [Linkup](#linkup) · [Bright Data shared account credits](#brightdata) · [Brave Search API](#brave) · [YouTube Data API v3](#youtube) · [SerpApi](#serpapi) · [Parallel Personal MCP](#parallel-mcp) · [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) · [Gemini Flash free-tier grounding](#gemini-grounding-free) · [TinyFish TinySearch](#tinysearch) · [TinyFish TinyFetch](#tinyfetch) · [Browserbase Free Plan](#browserbase) · [Apify](#apify) · [Browserless](#browserless) · [Kernel](#kernel) · [Browse AI](#browse-ai) · [Lightpanda Cloud](#lightpanda) · [Cloudflare Browser Run](#cloudflare-browser-run) · [Algolia Free Plan](#algolia) · [BuiltWith Free API](#builtwith) · [Consensus API](#consensus) · [Lovable workspace grants](#lovable-workspace-grants) · [Meta Muse free weekly usage](#meta-muse-free) · [Outcrawl](#outcrawl) · [Vercel AI Gateway](#vercel-ai-gateway) · [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) · [Cloudflare Workers AI](#cloudflare-workers-ai) · [Netlify AI Gateway](#netlify-ai-gateway) · [GroqCloud Free](#groqcloud) · [Cohere Trial API key](#cohere-trial-key) · [SambaNova Cloud Free](#sambanova-cloud) · [Google Flow daily allowance](#flow-daily) · [Claude Free](#claude-free) · [Copilot Free](#copilot-free) · [Personal Codespaces allowance](#github-codespaces) · [Actions compute and artifact storage](#github-actions) · [Cursor / Grok Build Free](#cursor-build-free) · [Standard search](#perplexity-standard)
+[Tavily](#tavily) · [Exa](#exa) · [Firecrawl](#firecrawl) · [Google Gemini API](#gemini) · [OpenRouter free models](#openrouter) · [Nimble](#nimble) · [You.com free MCP](#you) · [Parallel Developer API](#parallel) · [Linkup](#linkup) · [Bright Data shared account credits](#brightdata) · [Brave Search API](#brave) · [YouTube Data API v3](#youtube) · [SerpApi](#serpapi) · [Google Custom Search JSON API](#google-cse) · [Parallel Personal MCP](#parallel-mcp) · [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) · [Gemini Flash free-tier grounding](#gemini-grounding-free) · [TinyFish TinySearch](#tinysearch) · [TinyFish TinyFetch](#tinyfetch) · [Browserbase Free Plan](#browserbase) · [Apify](#apify) · [Browserless](#browserless) · [Kernel](#kernel) · [Browse AI](#browse-ai) · [Lightpanda Cloud](#lightpanda) · [Cloudflare Browser Run](#cloudflare-browser-run) · [Algolia Free Plan](#algolia) · [BuiltWith Free API](#builtwith) · [Consensus API](#consensus) · [Lovable workspace grants](#lovable-workspace-grants) · [Meta Muse free weekly usage](#meta-muse-free) · [Outcrawl](#outcrawl) · [Vercel AI Gateway](#vercel-ai-gateway) · [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) · [Cloudflare Workers AI](#cloudflare-workers-ai) · [Netlify AI Gateway](#netlify-ai-gateway) · [GroqCloud Free](#groqcloud) · [Cohere Trial API key](#cohere-trial-key) · [SambaNova Cloud Free](#sambanova-cloud) · [Google Flow daily allowance](#flow-daily) · [Claude Free](#claude-free) · [Copilot Free](#copilot-free) · [Personal Codespaces allowance](#github-codespaces) · [Actions compute and artifact storage](#github-actions) · [Cursor / Grok Build Free](#cursor-build-free) · [Standard search](#perplexity-standard) · [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) · [Neon Free plan (serverless Postgres)](#neon-free) · [Supabase Free plan](#supabase-free) · [Clerk Hobby free plan (authentication)](#clerk-hobby) · [Resend Free plan (email API)](#resend-free) · [Turso Free plan (SQLite databases)](#turso-free) · [Upstash Redis Free tier](#upstash-redis-free) · [IBM watsonx.ai free playground](#ibm-watsonx-lite) · [Decodo Web Data API Free Plan](#decodo-web-data) · [Valyu Free Monthly Credits](#valyu) · [Common Crawl CDXJ Index](#common-crawl) · [Pinecone Starter Plan](#pinecone-starter) · [Qdrant Cloud Free Tier](#qdrant-cloud) · [Upstash Vector Free Plan](#upstash-vector)
 
 ### China Zone
 
@@ -137,16 +137,20 @@ Subscription perks require a paid plan. For bundled API credits, card requiremen
 
 Verified means we checked official terms. We have not necessarily redeemed the offer. Entries leave current listings after their review window (up to 90 days) or on the first unavailable day, whichever comes first.
 
-171 reviewed offers; 7 pending; 13 with no confirmed free offer; 3 retired. A provider may offer more than one distinct free route.
+214 reviewed offers; 8 pending; 13 with no confirmed free offer; 3 retired. A provider may offer more than one distinct free route.
 
 ## Providers
 
 | Provider | Product | Offers and review status |
 |---|---|---|
 | <a id="provider-ahrefs"></a>Ahrefs | Ahrefs API | [Ahrefs API test queries](#ahrefs-test) (paid subscription required) |
+| <a id="provider-ai21-labs"></a>AI21 Labs | AI21 Platform | [AI21 Labs trial credit](#ai21-trial-credit) |
 | <a id="provider-algolia"></a>Algolia | Algolia | [Algolia Free Plan](#algolia) |
 | <a id="provider-alibaba-cloud"></a>Alibaba Cloud | Model Studio free inference (Beijing) | [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio) |
 | <a id="provider-amazon-web-services"></a>Amazon Web Services | Activate credits for Bedrock | [Amazon Web Services Activate credits for Bedrock](#aws-activate) |
+|  | AWS Free Tier | [AWS Free Tier signup and activity credits](#aws-free-tier-credits) |
+| <a id="provider-american-express"></a>American Express | Business Platinum Card | [Amex Business Platinum ChatGPT Business credit](#amex-business-chatgpt-credit) (paid subscription required) |
+|  | Platinum Card | [Amex Platinum Digital Entertainment credit](#amex-platinum-digital-entertainment) (paid subscription required) · [Amex Platinum Walmart+ credit](#amex-platinum-walmart-plus) (paid subscription required) |
 | <a id="provider-andi"></a>Andi | Andi Search API | [Andi Search API](#andi) |
 | <a id="provider-ant-digital"></a>Ant Digital | Token Plan for Agent | [Alipay AI 福利社 · 蚂蚁 MaaS 冬促体验包](#ant-maas-alipay-winter) (pending review) · [Ant Digital MaaS · 新客免费版](#ant-maas-free) |
 | <a id="provider-anthropic"></a>Anthropic | Claude | [Claude Free](#claude-free) · [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [Claude for Open Source](#claude-oss) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) |
@@ -154,9 +158,11 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 |  | Claude Platform | [Partner VC startup grants](#claude-startup-vc) |
 |  | Claude Team | [Claude for Nonprofits](#claude-nonprofit) (paid discount) |
 | <a id="provider-apify"></a>Apify | Apify | [Apify](#apify) |
+| <a id="provider-apple"></a>Apple | Apple One | [Apple One device trial](#apple-one-trial) |
 | <a id="provider-baidu"></a>Baidu | AI Search | [Baidu AI Search](#baidu-search) (pending review) |
 | <a id="provider-baidu-ai-cloud"></a>Baidu AI Cloud | Qianfan new-user inference | [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan) |
 | <a id="provider-baseten"></a>Baseten | Startup Model API credits | [Baseten Startup Model API credits](#baseten-startups) |
+| <a id="provider-bell"></a>Bell | Mobility plans | [Bell Mobility Perplexity Pro offer](#bell-perplexity-pro) (paid subscription required) (pending review) |
 | <a id="provider-bocha"></a>Bocha | Bocha Search API | [Bocha (博查)](#bocha) |
 | <a id="provider-brave"></a>Brave | Brave Search API | [Brave Search API](#brave) |
 | <a id="provider-bright-data"></a>Bright Data | Account free tier | [Bright Data shared account credits](#brightdata) |
@@ -168,13 +174,21 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 | <a id="provider-builtwith"></a>BuiltWith | BuiltWith API | [BuiltWith Free API](#builtwith) |
 | <a id="provider-ceramic"></a>Ceramic | Ceramic Search | [Ceramic Search](#ceramic) |
 | <a id="provider-cerebras"></a>Cerebras | Inference trial | [Cerebras Inference trial](#cerebras-trial) |
+| <a id="provider-chase"></a>Chase | Sapphire Reserve | [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required) |
+| <a id="provider-clerk"></a>Clerk | Clerk | [Clerk Hobby free plan (authentication)](#clerk-hobby) |
 | <a id="provider-cloudflare"></a>Cloudflare | Browser Run | [Cloudflare Browser Run](#cloudflare-browser-run) |
+|  | Cloudflare for Startups | [Cloudflare for Startups credits](#cloudflare-for-startups) |
 |  | Workers AI | [Cloudflare Workers AI](#cloudflare-workers-ai) |
 | <a id="provider-cohere"></a>Cohere | Trial API key | [Cohere Trial API key](#cohere-trial-key) |
+| <a id="provider-common-crawl-foundation"></a>Common Crawl Foundation | CDXJ Index | [Common Crawl CDXJ Index](#common-crawl) |
 | <a id="provider-consensus"></a>Consensus | Consensus API | [Consensus API](#consensus) |
 | <a id="provider-cursor"></a>Cursor | Cursor | [Campus promotions](#cursor-campus) (pending review) |
 | <a id="provider-cutout.pro"></a>Cutout.Pro | Cutout.Pro | [Cutout.Pro referral rewards](#cutout-pro-referral) |
+| <a id="provider-decodo"></a>Decodo | Web Data API | [Decodo Web Data API Free Plan](#decodo-web-data) |
+| <a id="provider-deepinfra"></a>DeepInfra | DeepStart | [DeepInfra DeepStart](#deepinfra-deepstart) |
 | <a id="provider-deepseek"></a>DeepSeek | DeepSeek API | [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer) |
+| <a id="provider-every"></a>Every | All Access | [Every All Access Builder Pack](#every-builder-pack) (paid subscription required) |
+|  | Builder Pack | [Every Builder Pack OpenAI offer](#every-openai-builder-pack) (paid subscription required) |
 | <a id="provider-exa"></a>Exa | Exa | [Exa](#exa) |
 | <a id="provider-fal.ai"></a>fal.ai | fal.ai | [fal Startup Program](#fal) |
 | <a id="provider-felo"></a>Felo | Felo API | [Felo v2 search-grounded chat and web extraction](#felo-api) |
@@ -190,13 +204,17 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 |  | Google AI Ultra | [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required) · [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required) · [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required) |
 |  | Google Cloud | [Google Cloud welcome credit](#google-cloud-welcome) |
 |  | Google Flow | [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required) · [Google Flow daily allowance](#flow-daily) |
+|  | Google for Startups Cloud Program | [Google for Startups Cloud Program credits](#google-for-startups-cloud) |
+|  | Pixel 11 Pro | [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro) |
 |  | Programmable Search Engine | [Google Custom Search JSON API](#google-cse) |
 |  | YouTube | [YouTube Data API v3](#youtube) |
 | <a id="provider-groq"></a>Groq | GroqCloud Free | [GroqCloud Free](#groqcloud) |
 | <a id="provider-hugging-face"></a>Hugging Face | Subscription compute credits | [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required) |
 | <a id="provider-hyperbrowser"></a>Hyperbrowser | Hyperbrowser | [Hyperbrowser](#hyperbrowser) |
+| <a id="provider-ibm"></a>IBM | watsonx.ai | [IBM watsonx.ai free playground](#ibm-watsonx-lite) |
 | <a id="provider-inference.net"></a>Inference.net | First-payment bonus | [Inference.net First-payment bonus](#inference-net-welcome) |
 |  | Open-source compute grant | [Inference.net Open-source compute grant](#inference-net-oss) |
+| <a id="provider-jetbrains"></a>JetBrains | Student Pack | [JetBrains Student Pack (free IDEs)](#jetbrains-student-pack) |
 | <a id="provider-jina-ai"></a>Jina AI | Reader | [Jina Reader (no key)](#jina-reader) |
 |  | Search Foundation | [Jina Search Foundation (free key)](#jina-key) |
 | <a id="provider-keenable"></a>Keenable | Keenable Search API | [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) |
@@ -230,15 +248,22 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 | <a id="provider-liner"></a>Liner | Liner Search API | [Liner Search API](#liner) (no confirmed free offer) |
 | <a id="provider-linkup"></a>Linkup | Linkup | [Linkup](#linkup) |
 | <a id="provider-llmlayer"></a>LLMLayer | LLMLayer | [LLMLayer](#llmlayer) |
+| <a id="provider-logitech"></a>Logitech | MX / Ergo / iPad keyboard cases | [Logitech Perplexity Pro membership](#logitech-perplexity-pro) |
 | <a id="provider-lovable"></a>Lovable | Lovable | [Lovable referral rewards](#lovable-referral) · [Lovable workspace grants](#lovable-workspace-grants) |
 | <a id="provider-manus"></a>Manus | Manus | [Manus daily credits](#manus-daily) · [Manus signup credits](#manus-signup) |
+| <a id="provider-markdown.new-ltd"></a>Markdown.new Ltd | markdown.new | [markdown.new (no signup)](#markdown-new) |
 | <a id="provider-meilisearch"></a>Meilisearch | Meilisearch Cloud | [Meilisearch Cloud](#meilisearch) |
 | <a id="provider-meta"></a>Meta | Meta Muse | [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required) · [Meta Muse free weekly usage](#meta-muse-free) · [Meta Muse referral rewards](#muse-referral) (pending review) |
 | <a id="provider-microsoft"></a>Microsoft | Bing Search APIs | [Bing Search APIs](#bing-search) (retired) |
+|  | Microsoft 365 Personal | [Microsoft 365 Personal with Copilot](#microsoft365-personal-copilot) (paid subscription required) |
+|  | Microsoft Azure | [Microsoft Azure free account credit](#azure-free-account) |
+|  | Microsoft for Startups | [Microsoft for Startups Azure credits](#microsoft-for-startups) |
 | <a id="provider-mistral-ai"></a>Mistral AI | Mistral Agents API | [Mistral Websearch](#mistral-search) (no confirmed free offer) |
 | <a id="provider-modelscope"></a>ModelScope | API Inference | [ModelScope API Inference](#modelscope-inference) |
+| <a id="provider-monzo"></a>Monzo | Perks | [Monzo Perks partner bundle](#monzo-perks) (paid subscription required) |
 | <a id="provider-moonshot-ai"></a>Moonshot AI | Kimi API | [Kimi API first top-up voucher](#kimi-trial) · [Kimi Web Search](#kimi-search) (no confirmed free offer) |
 | <a id="provider-nebius"></a>Nebius | Token Factory trial | [Nebius Token Factory trial](#nebius-token-factory) |
+| <a id="provider-neon"></a>Neon | Neon Postgres | [Neon Free plan (serverless Postgres)](#neon-free) |
 | <a id="provider-netlify"></a>Netlify | AI Gateway | [Netlify AI Gateway](#netlify-ai-gateway) |
 | <a id="provider-nimble"></a>Nimble | Nimble | [Nimble](#nimble) |
 | <a id="provider-nvidia"></a>NVIDIA | Build developer API | [NVIDIA Build developer API](#nvidia-build) |
@@ -249,6 +274,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 |  | Codex for Open Source | [OpenAI Codex for Open Source](#openai-codex-for-oss) |
 |  | OpenAI API | [OpenAI Web Search](#openai-search) (no confirmed free offer) |
 | <a id="provider-openrouter"></a>OpenRouter | OpenRouter API | [OpenRouter Web Search](#openrouter-search) (no confirmed free offer) · [OpenRouter free models](#openrouter) |
+| <a id="provider-oracle"></a>Oracle | Oracle Cloud Infrastructure Free Tier | [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier) |
 | <a id="provider-outcrawl"></a>Outcrawl | Outcrawl | [Outcrawl](#outcrawl) |
 | <a id="provider-oxylabs"></a>Oxylabs | Web API | [Oxylabs Web API](#oxylabs) |
 | <a id="provider-parallel"></a>Parallel | Parallel Developer API | [Parallel Developer API](#parallel) |
@@ -258,33 +284,50 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 |  | Perplexity | [Standard search](#perplexity-standard) |
 |  | Perplexity Pro | [Airtel India promotion](#perplexity-airtel) (retired) · [HP Windows device offer](#perplexity-hp) |
 |  | Search API | [Perplexity Search API](#perplexity) (no confirmed free offer) |
+| <a id="provider-pinecone"></a>Pinecone | Pinecone Database | [Pinecone Starter Plan](#pinecone-starter) |
 | <a id="provider-pollo-ai"></a>Pollo AI | Pollo AI | [Pollo AI referral rewards](#pollo-ai-referral) |
+| <a id="provider-posthog"></a>PostHog | PostHog | [PostHog for Startups credits](#posthog-for-startups) |
 | <a id="provider-promeai"></a>PromeAI | PromeAI | [PromeAI referral rewards](#promeai-referral) |
+| <a id="provider-qdrant"></a>Qdrant | Qdrant Cloud | [Qdrant Cloud Free Tier](#qdrant-cloud) |
+| <a id="provider-resend"></a>Resend | Resend | [Resend Free plan (email API)](#resend-free) |
 | <a id="provider-revolut"></a>Revolut | ChatGPT Go | [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required) · [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required) |
 | <a id="provider-sambanova"></a>SambaNova | Cloud Free | [SambaNova Cloud Free](#sambanova-cloud) |
+| <a id="provider-samsung"></a>Samsung | Galaxy | [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro) |
 | <a id="provider-sarvam-ai"></a>Sarvam AI | Model APIs signup credit | [Sarvam AI Model APIs signup credit](#sarvam-signup) |
 | <a id="provider-scraperapi"></a>ScraperAPI | ScraperAPI | [ScraperAPI](#scraperapi) |
+| <a id="provider-scrapingant"></a>ScrapingAnt | Web Scraping API | [ScrapingAnt Free Plan](#scrapingant) |
 | <a id="provider-scrapingbee"></a>ScrapingBee | ScrapingBee | [ScrapingBee](#scrapingbee) |
 | <a id="provider-search1api"></a>Search1API | Search1API | [Search1API](#search1) |
 | <a id="provider-searchx"></a>SearchX | SearchX | [SearchX](#searchx) |
 | <a id="provider-searlo"></a>Searlo | Searlo | [Searlo](#searlo) |
+| <a id="provider-sentry"></a>Sentry | Sentry | [Sentry for Open Source sponsored account](#sentry-open-source) |
 | <a id="provider-serpapi"></a>SerpApi | SerpApi | [SerpApi](#serpapi) |
 | <a id="provider-serper"></a>Serper | Serper | [Serper](#serper) |
 | <a id="provider-siliconflow"></a>SiliconFlow | Free inference models (China) | [SiliconFlow Free inference models (China)](#siliconflow-free) |
+| <a id="provider-spotify"></a>Spotify | Premium Student | [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required) |
+| <a id="provider-steel"></a>Steel | Steel Browser | [Steel Launch Credits](#steel) |
 | <a id="provider-suno"></a>Suno | Suno | [Suno referral rewards](#suno-referral) |
+| <a id="provider-supabase"></a>Supabase | Supabase | [Supabase Free plan](#supabase-free) |
 | <a id="provider-tavily"></a>Tavily | Tavily | [Tavily](#tavily) |
 | <a id="provider-tencent-cloud"></a>Tencent Cloud | TokenHub new-user trial | [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub) |
 |  | Web Search API | [Tencent Yuanbao Search / WSA](#tencent-search) (no confirmed free offer) |
 | <a id="provider-tinyfish"></a>TinyFish | TinyFetch | [TinyFish TinyFetch](#tinyfetch) |
 |  | TinySearch | [TinyFish TinySearch](#tinysearch) |
+| <a id="provider-turso"></a>Turso | Turso Cloud | [Turso Free plan (SQLite databases)](#turso-free) |
+| <a id="provider-typesense"></a>Typesense | Typesense Cloud | [Typesense Cloud Starter Allowance](#typesense-cloud) |
 | <a id="provider-unifuncs"></a>UniFuncs | UniFuncs | [UniFuncs](#unifuncs) (no confirmed free offer) |
 | <a id="provider-unsearch"></a>UnSearch | UnSearch | [UnSearch](#unsearch) |
 | <a id="provider-upstage"></a>Upstage | Startup Solar API credits | [Upstage Startup Solar API credits](#upstage-startups) |
+| <a id="provider-upstash"></a>Upstash | Upstash Redis | [Upstash Redis Free tier](#upstash-redis-free) |
+|  | Upstash Vector | [Upstash Vector Free Plan](#upstash-vector) |
+| <a id="provider-valyu"></a>Valyu | Search API | [Valyu Free Monthly Credits](#valyu) |
 | <a id="provider-vercel"></a>Vercel | AI Gateway | [Vercel AI Gateway](#vercel-ai-gateway) |
 |  | AI Gateway free Nemotron endpoint | [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free) |
+| <a id="provider-verizon"></a>Verizon | Google AI Pro perk | [Verizon Google AI Pro perk](#verizon-google-ai-pro-perk) (paid subscription required) |
 | <a id="provider-volcengine"></a>Volcengine | Ark free inference | [Volcengine Ark free inference](#volcengine-ark) |
 |  | Doubao Search | [Doubao Search (豆包搜索)](#doubao-search) |
 | <a id="provider-voyage-ai"></a>Voyage AI | Voyage AI API | [Voyage AI retrieval models](#voyage-ai) |
+| <a id="provider-walmart"></a>Walmart | Walmart+ | [Walmart+ streaming choice](#walmart-plus-streaming) (paid subscription required) |
 | <a id="provider-webpeel"></a>WebPeel | WebPeel | [WebPeel](#webpeel) (pending review) |
 | <a id="provider-xai"></a>xAI | Grok Bot | [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) |
 |  | Grok Build | [Cursor / Grok Build Free](#cursor-build-free) |
@@ -297,7 +340,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 
 ## Tasks
 
-[Web Search](#web-search) · [Web Scraping](#web-scraping) · [URL Fetch](#url-fetch) · [Browser Infrastructure](#browser-infrastructure) · [Site Search](#site-search) · [Web Data](#web-data) · [LLM](#llm) · [Multimodal](#multimodal) · [Embeddings](#embeddings) · [Developer Tools](#developer-tools)
+[Web Search](#web-search) · [Web Scraping](#web-scraping) · [URL Fetch](#url-fetch) · [Browser Infrastructure](#browser-infrastructure) · [Site Search](#site-search) · [Web Data](#web-data) · [LLM](#llm) · [Multimodal](#multimodal) · [Embeddings](#embeddings) · [Developer Tools](#developer-tools) · [Device Bundles](#device-bundles)
 
 ## Web Search
 
@@ -311,6 +354,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Ceramic Search](#ceramic)
 - [Claude Web Search](#claude-search) (no confirmed free offer)
 - [Consensus API](#consensus)
+- [Decodo Web Data API Free Plan](#decodo-web-data)
 - [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer)
 - [Doubao Search (豆包搜索)](#doubao-search)
 - [Exa](#exa)
@@ -348,6 +392,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [TinyFish TinySearch](#tinysearch)
 - [UnSearch](#unsearch)
 - [UniFuncs](#unifuncs) (no confirmed free offer)
+- [Valyu Free Monthly Credits](#valyu)
 - [You.com API signup credits](#you-signup)
 - [You.com free MCP](#you)
 - [YouTube Data API v3](#youtube)
@@ -363,6 +408,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Browserbeam](#browserbeam)
 - [Browserless](#browserless)
 - [Cloudflare Browser Run](#cloudflare-browser-run)
+- [Decodo Web Data API Free Plan](#decodo-web-data)
 - [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer)
 - [Exa](#exa)
 - [Firecrawl](#firecrawl)
@@ -379,15 +425,18 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Oxylabs Web API](#oxylabs)
 - [Parallel Personal MCP](#parallel-mcp)
 - [ScraperAPI](#scraperapi)
+- [ScrapingAnt Free Plan](#scrapingant)
 - [ScrapingBee](#scrapingbee)
 - [Search1API](#search1)
 - [SearchX](#searchx)
+- [Steel Launch Credits](#steel)
 - [Tavily](#tavily)
 - [TinyFish TinyFetch](#tinyfetch)
 - [UniFuncs](#unifuncs) (no confirmed free offer)
 - [WebPeel](#webpeel) (pending review)
 - [You.com API signup credits](#you-signup)
 - [Zyte API](#zyte)
+- [markdown.new (no signup)](#markdown-new)
 
 ## URL Fetch
 
@@ -398,6 +447,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Browserbeam](#browserbeam)
 - [Browserless](#browserless)
 - [Cloudflare Browser Run](#cloudflare-browser-run)
+- [Decodo Web Data API Free Plan](#decodo-web-data)
 - [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer)
 - [Exa](#exa)
 - [Felo v2 search-grounded chat and web extraction](#felo-api)
@@ -415,14 +465,18 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Parallel Developer API](#parallel)
 - [Parallel Personal MCP](#parallel-mcp)
 - [ScraperAPI](#scraperapi)
+- [ScrapingAnt Free Plan](#scrapingant)
 - [ScrapingBee](#scrapingbee)
 - [Search1API](#search1)
 - [SearchX](#searchx)
+- [Steel Launch Credits](#steel)
 - [TinyFish TinyFetch](#tinyfetch)
 - [UniFuncs](#unifuncs) (no confirmed free offer)
+- [Valyu Free Monthly Credits](#valyu)
 - [WebPeel](#webpeel) (pending review)
 - [You.com API signup credits](#you-signup)
 - [Zyte API](#zyte)
+- [markdown.new (no signup)](#markdown-new)
 
 ## Browser Infrastructure
 
@@ -438,19 +492,25 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Lightpanda Cloud](#lightpanda)
 - [Outcrawl](#outcrawl)
 - [Oxylabs Web API](#oxylabs)
+- [Steel Launch Credits](#steel)
 
 ## Site Search
 
 - [Algolia Free Plan](#algolia)
 - [Meilisearch Cloud](#meilisearch)
+- [Pinecone Starter Plan](#pinecone-starter)
+- [Typesense Cloud Starter Allowance](#typesense-cloud)
 
 ## Web Data
 
 - [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
 - [BuiltWith Free API](#builtwith)
+- [Common Crawl CDXJ Index](#common-crawl)
+- [Valyu Free Monthly Credits](#valyu)
 
 ## LLM
 
+- [AI21 Labs trial credit](#ai21-trial-credit)
 - [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio)
 - [Alipay AI 福利社 · 蚂蚁 MaaS 冬促体验包](#ant-maas-alipay-winter) (pending review)
 - [Amazon Web Services Activate credits for Bedrock](#aws-activate)
@@ -465,6 +525,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Claude Web Search](#claude-search) (no confirmed free offer)
 - [Cloudflare Workers AI](#cloudflare-workers-ai)
 - [Cohere Trial API key](#cohere-trial-key)
+- [DeepInfra DeepStart](#deepinfra-deepstart)
 - [Felo v2 search-grounded chat and web extraction](#felo-api)
 - [GLM Web Search](#glm-search) (no confirmed free offer)
 - [Gemini Flash free-tier grounding](#gemini-grounding-free)
@@ -474,8 +535,10 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
 - [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required)
 - [Google Gemini API](#gemini)
+- [Google for Startups Cloud Program credits](#google-for-startups-cloud)
 - [GroqCloud Free](#groqcloud)
 - [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required)
+- [IBM watsonx.ai free playground](#ibm-watsonx-lite)
 - [Inference.net First-payment bonus](#inference-net-welcome)
 - [Inference.net Open-source compute grant](#inference-net-oss)
 - [Kimi API first top-up voucher](#kimi-trial)
@@ -510,6 +573,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required)
 - [Claude Team API credits](#claude-team-api) (paid subscription required)
 - [Cutout.Pro referral rewards](#cutout-pro-referral)
+- [DeepInfra DeepStart](#deepinfra-deepstart)
 - [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required)
 - [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required)
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
@@ -523,12 +587,19 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 ## Embeddings
 
 - [Jina Search Foundation (free key)](#jina-key)
+- [Qdrant Cloud Free Tier](#qdrant-cloud)
+- [Upstash Vector Free Plan](#upstash-vector)
 - [Voyage AI retrieval models](#voyage-ai)
 
 ## Subscription Perks
 
 - [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
+- [Amex Business Platinum ChatGPT Business credit](#amex-business-chatgpt-credit) (paid subscription required)
+- [Amex Platinum Digital Entertainment credit](#amex-platinum-digital-entertainment) (paid subscription required)
+- [Amex Platinum Walmart+ credit](#amex-platinum-walmart-plus) (paid subscription required)
+- [Bell Mobility Perplexity Pro offer](#bell-perplexity-pro) (paid subscription required) (pending review)
 - [Brain.fm](#lenny-brain-fm) (paid subscription required)
+- [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required)
 - [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 - [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required)
 - [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required)
@@ -537,6 +608,8 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required)
 - [Customer.io · Essentials](#lenny-customer-io) (paid subscription required)
 - [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required)
+- [Every All Access Builder Pack](#every-builder-pack) (paid subscription required)
+- [Every Builder Pack OpenAI offer](#every-openai-builder-pack) (paid subscription required)
 - [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required)
 - [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required)
 - [Framer · Pro](#lenny-framer) (paid subscription required)
@@ -560,7 +633,9 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Manus](#lenny-manus) (paid subscription required)
 - [Mercury · Personal](#lenny-mercury) (paid subscription required)
 - [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required)
+- [Microsoft 365 Personal with Copilot](#microsoft365-personal-copilot) (paid subscription required)
 - [Mobbin · Team](#lenny-mobbin) (paid subscription required)
+- [Monzo Perks partner bundle](#monzo-perks) (paid subscription required)
 - [Notion · Business](#lenny-notion) (paid subscription required)
 - [Pangram · Professional](#lenny-pangram) (paid subscription required)
 - [Ploy · Starter](#lenny-ploy) (paid subscription required)
@@ -576,10 +651,13 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required)
 - [Runway · Pro](#lenny-runway) (paid subscription required)
 - [Sentry · Team](#lenny-sentry) (paid subscription required)
+- [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required)
 - [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount)
 - [Supercut · Pro](#lenny-supercut) (paid subscription required)
 - [TextExpander · Pro](#lenny-textexpander) (paid subscription required)
+- [Verizon Google AI Pro perk](#verizon-google-ai-pro-perk) (paid subscription required)
 - [Waking Up](#lenny-waking-up) (paid subscription required)
+- [Walmart+ streaming choice](#walmart-plus-streaming) (paid subscription required)
 - [Warp · Build](#lenny-warp) (paid subscription required) (retired)
 - [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required)
 - [X · The X Subscription](#lenny-x) (paid subscription required) (pending review)
@@ -587,11 +665,17 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 
 ## Cloud Credits
 
+- [AWS Free Tier signup and activity credits](#aws-free-tier-credits)
 - [Amazon Web Services Activate credits for Bedrock](#aws-activate)
+- [Cloudflare for Startups credits](#cloudflare-for-startups)
 - [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required)
 - [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required)
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
 - [Google Cloud welcome credit](#google-cloud-welcome)
+- [Google for Startups Cloud Program credits](#google-for-startups-cloud)
+- [Microsoft Azure free account credit](#azure-free-account)
+- [Microsoft for Startups Azure credits](#microsoft-for-startups)
+- [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier)
 
 ## Developer Tools
 
@@ -607,6 +691,8 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Claude Free](#claude-free)
 - [Claude for Nonprofits](#claude-nonprofit) (paid discount)
 - [Claude for Open Source](#claude-oss)
+- [Clerk Hobby free plan (authentication)](#clerk-hobby)
+- [Cloudflare for Startups credits](#cloudflare-for-startups)
 - [Codex for Students](#codex-students)
 - [Copilot Free](#copilot-free)
 - [Copilot Pro for teachers and maintainers](#copilot-pro-community)
@@ -620,6 +706,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Grok Bot referral credits](#grok-bot-referral) (paid subscription required)
 - [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required)
 - [HP Windows device offer](#perplexity-hp)
+- [JetBrains Student Pack (free IDEs)](#jetbrains-student-pack)
 - [Lovable referral rewards](#lovable-referral)
 - [Lovable workspace grants](#lovable-workspace-grants)
 - [Manus daily credits](#manus-daily)
@@ -627,23 +714,38 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required)
 - [Meta Muse free weekly usage](#meta-muse-free)
 - [Meta Muse referral rewards](#muse-referral) (pending review)
+- [Neon Free plan (serverless Postgres)](#neon-free)
 - [OpenAI Codex for Open Source](#openai-codex-for-oss)
+- [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier)
 - [Partner VC startup grants](#claude-startup-vc)
 - [Personal Codespaces allowance](#github-codespaces)
+- [PostHog for Startups credits](#posthog-for-startups)
+- [Resend Free plan (email API)](#resend-free)
 - [Revolut Standard or Plus invitation](#revolut-go-invite)
+- [Sentry for Open Source sponsored account](#sentry-open-source)
 - [Standard search](#perplexity-standard)
+- [Supabase Free plan](#supabase-free)
+- [Turso Free plan (SQLite databases)](#turso-free)
+- [Upstash Redis Free tier](#upstash-redis-free)
 - [YouMind referral rewards](#youmind-referral) (pending review)
+
+## Device Bundles
+
+- [Apple One device trial](#apple-one-trial)
+- [Logitech Perplexity Pro membership](#logitech-perplexity-pro)
+- [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro)
+- [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro)
 
 ## Browse by conditions
 
 These views link to the same canonical offers; they do not maintain separate quotas.
 
-- **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
-- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl), [SambaNova Cloud Free](#sambanova-cloud)
-- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required), [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free), [SiliconFlow Free inference models (China)](#siliconflow-free), [Claude Free](#claude-free), [Cursor / Grok Build Free](#cursor-build-free), [Standard search](#perplexity-standard)
-- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [OpenRouter free models](#openrouter), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl), [Vercel AI Gateway](#vercel-ai-gateway), [Cloudflare Workers AI](#cloudflare-workers-ai), [Netlify AI Gateway](#netlify-ai-gateway), [GroqCloud Free](#groqcloud), [ModelScope API Inference](#modelscope-inference), [Cohere Trial API key](#cohere-trial-key), [SambaNova Cloud Free](#sambanova-cloud), [OpenAI API data-sharing incentive](#openai-data-sharing), [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required), [Google Flow daily allowance](#flow-daily), [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required), [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required), [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required), [Copilot Free](#copilot-free), [Personal Codespaces allowance](#github-codespaces), [Actions compute and artifact storage](#github-actions)
-- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup), [NVIDIA Build developer API](#nvidia-build), [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub), [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio), [Volcengine Ark free inference](#volcengine-ark), [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan), [Cerebras Inference trial](#cerebras-trial), [Sarvam AI Model APIs signup credit](#sarvam-signup), [Nebius Token Factory trial](#nebius-token-factory), [Inference.net First-payment bonus](#inference-net-welcome), [Revolut Standard or Plus invitation](#revolut-go-invite), [API sign-up credit](#perplexity-api-welcome), [Ant Digital MaaS · 新客免费版](#ant-maas-free)
-- **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required), [Inference.net Open-source compute grant](#inference-net-oss), [Baseten Startup Model API credits](#baseten-startups), [Upstage Startup Solar API credits](#upstage-startups), [Amazon Web Services Activate credits for Bedrock](#aws-activate), [Codex for Students](#codex-students), [ChatGPT Plus for US service members](#chatgpt-veterans), [ChatGPT for Academic Researchers](#chatgpt-academic-researchers), [ChatGPT Desktop referrals](#chatgpt-desktop-referrals), [ChatGPT subscription invitations](#chatgpt-trial-invite), [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required), [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required), [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required), [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required), [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required), [Claude for Open Source](#claude-oss), [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required), [Partner VC startup grants](#claude-startup-vc), [GitHub Student Developer Pack](#github-student-pack), [Copilot Student](#copilot-student), [Copilot Pro for teachers and maintainers](#copilot-pro-community), [GitHub for Nonprofits](#github-nonprofit), [HP Windows device offer](#perplexity-hp), [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required), [Gamma · Pro](#lenny-gamma) (paid subscription required), [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required), [Lovable · Pro](#lenny-lovable) (paid subscription required), [Mercury · Personal](#lenny-mercury) (paid subscription required), [n8n · Cloud Starter](#lenny-n8n) (paid subscription required), [Pangram · Professional](#lenny-pangram) (paid subscription required), [Replit · Core](#lenny-replit) (paid subscription required), [Resend · Transactional Pro](#lenny-resend) (paid subscription required), [Runway · Pro](#lenny-runway) (paid subscription required), [Brain.fm](#lenny-brain-fm) (paid subscription required), [Customer.io · Essentials](#lenny-customer-io) (paid subscription required), [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required), [Framer · Pro](#lenny-framer) (paid subscription required), [Granola · Business](#lenny-granola) (paid subscription required), [Jam · Team](#lenny-jam) (paid subscription required), [LangSmith · Plus](#lenny-langsmith) (paid subscription required), [Linear · Business](#lenny-linear) (paid subscription required), [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required), [Manus](#lenny-manus) (paid subscription required), [Mobbin · Team](#lenny-mobbin) (paid subscription required), [Notion · Business](#lenny-notion) (paid subscription required), [Ploy · Starter](#lenny-ploy) (paid subscription required), [PostHog · Scale](#lenny-posthog) (paid subscription required), [Railway · Hobby](#lenny-railway) (paid subscription required), [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required), [Sentry · Team](#lenny-sentry) (paid subscription required), [Supercut · Pro](#lenny-supercut) (paid subscription required), [TextExpander · Pro](#lenny-textexpander) (paid subscription required), [Waking Up](#lenny-waking-up) (paid subscription required), [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required), [Pollo AI referral rewards](#pollo-ai-referral), [Suno referral rewards](#suno-referral), [Cutout.Pro referral rewards](#cutout-pro-referral), [PromeAI referral rewards](#promeai-referral)
+- **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [markdown.new (no signup)](#markdown-new), [Common Crawl CDXJ Index](#common-crawl)
+- **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Kernel](#kernel), [Zyte API](#zyte), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl), [SambaNova Cloud Free](#sambanova-cloud), [Upstash Redis Free tier](#upstash-redis-free), [AI21 Labs trial credit](#ai21-trial-credit), [ScrapingAnt Free Plan](#scrapingant), [Steel Launch Credits](#steel), [markdown.new (no signup)](#markdown-new), [Common Crawl CDXJ Index](#common-crawl), [Upstash Vector Free Plan](#upstash-vector)
+- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required), [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free), [SiliconFlow Free inference models (China)](#siliconflow-free), [Claude Free](#claude-free), [Cursor / Grok Build Free](#cursor-build-free), [Standard search](#perplexity-standard), [Oracle Cloud Free Tier (Always Free + trial credit)](#oracle-cloud-free-tier), [markdown.new (no signup)](#markdown-new), [Common Crawl CDXJ Index](#common-crawl), [Qdrant Cloud Free Tier](#qdrant-cloud), [Upstash Vector Free Plan](#upstash-vector)
+- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [OpenRouter free models](#openrouter), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl), [Vercel AI Gateway](#vercel-ai-gateway), [Cloudflare Workers AI](#cloudflare-workers-ai), [Netlify AI Gateway](#netlify-ai-gateway), [GroqCloud Free](#groqcloud), [ModelScope API Inference](#modelscope-inference), [Cohere Trial API key](#cohere-trial-key), [SambaNova Cloud Free](#sambanova-cloud), [OpenAI API data-sharing incentive](#openai-data-sharing), [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required), [Google Flow daily allowance](#flow-daily), [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required), [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required), [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required), [Copilot Free](#copilot-free), [Personal Codespaces allowance](#github-codespaces), [Actions compute and artifact storage](#github-actions), [Neon Free plan (serverless Postgres)](#neon-free), [Supabase Free plan](#supabase-free), [Clerk Hobby free plan (authentication)](#clerk-hobby), [Resend Free plan (email API)](#resend-free), [Turso Free plan (SQLite databases)](#turso-free), [Upstash Redis Free tier](#upstash-redis-free), [IBM watsonx.ai free playground](#ibm-watsonx-lite), [Every All Access Builder Pack](#every-builder-pack) (paid subscription required), [Verizon Google AI Pro perk](#verizon-google-ai-pro-perk) (paid subscription required), [Amex Business Platinum ChatGPT Business credit](#amex-business-chatgpt-credit) (paid subscription required), [Amex Platinum Digital Entertainment credit](#amex-platinum-digital-entertainment) (paid subscription required), [Amex Platinum Walmart+ credit](#amex-platinum-walmart-plus) (paid subscription required), [Walmart+ streaming choice](#walmart-plus-streaming) (paid subscription required), [Monzo Perks partner bundle](#monzo-perks) (paid subscription required), [Chase Sapphire Reserve Apple TV and Apple Music](#chase-reserve-apple) (paid subscription required), [Microsoft 365 Personal with Copilot](#microsoft365-personal-copilot) (paid subscription required), [Spotify Premium Student with Hulu](#spotify-student-hulu) (paid subscription required), [Decodo Web Data API Free Plan](#decodo-web-data), [ScrapingAnt Free Plan](#scrapingant), [Valyu Free Monthly Credits](#valyu), [Pinecone Starter Plan](#pinecone-starter)
+- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup), [NVIDIA Build developer API](#nvidia-build), [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub), [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio), [Volcengine Ark free inference](#volcengine-ark), [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan), [Cerebras Inference trial](#cerebras-trial), [Sarvam AI Model APIs signup credit](#sarvam-signup), [Nebius Token Factory trial](#nebius-token-factory), [Inference.net First-payment bonus](#inference-net-welcome), [Revolut Standard or Plus invitation](#revolut-go-invite), [API sign-up credit](#perplexity-api-welcome), [Ant Digital MaaS · 新客免费版](#ant-maas-free), [AWS Free Tier signup and activity credits](#aws-free-tier-credits), [Microsoft Azure free account credit](#azure-free-account), [AI21 Labs trial credit](#ai21-trial-credit), [Samsung Galaxy Google AI Pro trial](#samsung-galaxy-google-ai-pro), [Pixel 11 Pro Google AI Pro trial](#pixel11-google-ai-pro), [Logitech Perplexity Pro membership](#logitech-perplexity-pro), [Apple One device trial](#apple-one-trial), [Steel Launch Credits](#steel), [Typesense Cloud Starter Allowance](#typesense-cloud)
+- **Application / promotion:** [fal Startup Program](#fal), [Oxylabs Web API](#oxylabs), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required), [Inference.net Open-source compute grant](#inference-net-oss), [Baseten Startup Model API credits](#baseten-startups), [Upstage Startup Solar API credits](#upstage-startups), [Amazon Web Services Activate credits for Bedrock](#aws-activate), [Codex for Students](#codex-students), [ChatGPT Plus for US service members](#chatgpt-veterans), [ChatGPT for Academic Researchers](#chatgpt-academic-researchers), [ChatGPT Desktop referrals](#chatgpt-desktop-referrals), [ChatGPT subscription invitations](#chatgpt-trial-invite), [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required), [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required), [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required), [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required), [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required), [Claude for Open Source](#claude-oss), [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required), [Partner VC startup grants](#claude-startup-vc), [GitHub Student Developer Pack](#github-student-pack), [Copilot Student](#copilot-student), [Copilot Pro for teachers and maintainers](#copilot-pro-community), [GitHub for Nonprofits](#github-nonprofit), [HP Windows device offer](#perplexity-hp), [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required), [Gamma · Pro](#lenny-gamma) (paid subscription required), [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required), [Lovable · Pro](#lenny-lovable) (paid subscription required), [Mercury · Personal](#lenny-mercury) (paid subscription required), [n8n · Cloud Starter](#lenny-n8n) (paid subscription required), [Pangram · Professional](#lenny-pangram) (paid subscription required), [Replit · Core](#lenny-replit) (paid subscription required), [Resend · Transactional Pro](#lenny-resend) (paid subscription required), [Runway · Pro](#lenny-runway) (paid subscription required), [Brain.fm](#lenny-brain-fm) (paid subscription required), [Customer.io · Essentials](#lenny-customer-io) (paid subscription required), [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required), [Framer · Pro](#lenny-framer) (paid subscription required), [Granola · Business](#lenny-granola) (paid subscription required), [Jam · Team](#lenny-jam) (paid subscription required), [LangSmith · Plus](#lenny-langsmith) (paid subscription required), [Linear · Business](#lenny-linear) (paid subscription required), [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required), [Manus](#lenny-manus) (paid subscription required), [Mobbin · Team](#lenny-mobbin) (paid subscription required), [Notion · Business](#lenny-notion) (paid subscription required), [Ploy · Starter](#lenny-ploy) (paid subscription required), [PostHog · Scale](#lenny-posthog) (paid subscription required), [Railway · Hobby](#lenny-railway) (paid subscription required), [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required), [Sentry · Team](#lenny-sentry) (paid subscription required), [Supercut · Pro](#lenny-supercut) (paid subscription required), [TextExpander · Pro](#lenny-textexpander) (paid subscription required), [Waking Up](#lenny-waking-up) (paid subscription required), [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required), [Pollo AI referral rewards](#pollo-ai-referral), [Suno referral rewards](#suno-referral), [Cutout.Pro referral rewards](#cutout-pro-referral), [PromeAI referral rewards](#promeai-referral), [DeepInfra DeepStart](#deepinfra-deepstart), [JetBrains Student Pack (free IDEs)](#jetbrains-student-pack), [Cloudflare for Startups credits](#cloudflare-for-startups), [Google for Startups Cloud Program credits](#google-for-startups-cloud), [Microsoft for Startups Azure credits](#microsoft-for-startups), [PostHog for Startups credits](#posthog-for-startups), [Sentry for Open Source sponsored account](#sentry-open-source), [Every Builder Pack OpenAI offer](#every-openai-builder-pack) (paid subscription required)
 - **Paid discount:** [Claude for Nonprofits](#claude-nonprofit) (paid discount), [Education Pro](#perplexity-education) (paid discount), [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount)
 
 ## Offer details
@@ -968,7 +1070,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Reported allowance: 100 queries/day for existing customers only, until shutdown on 2027-01-01.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Not required.
-- Last verified: 2026-12-21.
+- Last verified: 2026-12-30.
 - Eligibility: Existing Custom Search JSON API customers only; requires a configured engine and API key.
 - Overage: Additional requests require enabling billing: $5/1K, up to 10K/day.
 - Notes: Closed to new customers. This is a legacy Programmable Search API, not Gemini grounding.
@@ -1095,7 +1197,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### TinyFish TinySearch
 
-- Reported allowance: Hobby includes up to 500 searches per hour.
+- Reported allowance: Hobby allows 500 searches per hour, with a 30 per minute limit.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Not required.
 - Last verified: 2026-12-30.
@@ -1108,7 +1210,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### TinyFish TinyFetch
 
-- Reported allowance: Hobby includes up to 1,000 URLs per day. Resets at 00:00 UTC.
+- Reported allowance: Hobby allows 1,000 URLs per day and 150 per minute. Resets at 00:00 UTC.
 - Reported offer type: Ongoing free access
 - Registration: Required; credit card: Not required.
 - Last verified: 2026-12-30.
@@ -1238,10 +1340,10 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Zyte API
 
-- Reported allowance: $5 credit for a 30-day trial.
+- Reported allowance: $5 in trial credit. Check the account for expiry.
 - Reported offer type: One-time trial
-- Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
 - Overage: Check account billing settings before enabling paid usage.
 - Notes: Success-based prices depend on the target and whether browser rendering is needed; no fixed request total.
@@ -1251,14 +1353,14 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Oxylabs Web API
 
-- Reported allowance: $5 welcome credit toward products.
-- Reported offer type: One-time trial
+- Reported allowance: Free trial on request, subject to approval.
+- Reported offer type: Application / promotion
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
-- Eligibility: Account and API key required; regional and identity conditions not confirmed.
+- Last verified: 2026-12-30.
+- Eligibility: Apply for Web API access and confirm the trial size and duration.
 - Overage: Check account billing settings before enabling paid usage.
-- Notes: Search, Scrape, proxies and Agent Browser share a product portfolio. Confirm welcome-credit expiry and product eligibility; not a monthly grant.
-- Official sources: [Source 1](https://oxylabs.io/pricing)
+- Notes: No fixed welcome credit assumed.
+- Official sources: [Source 1](https://oxylabs.io/products/web-api/scrape/pricing)
 
 <a id="browse-ai"></a>
 
@@ -1394,14 +1496,14 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Consensus API
 
-- Reported allowance: 30 API/MCP calls/month on Free; shared allowance, resets on the first.
+- Reported allowance: Monthly allowance shared across the app, API and MCP. Check your plan for the current limit.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-30.
 - Eligibility: Account and API key required; regional and identity conditions not confirmed.
-- Overage: Free plan is capped at 30 calls with no additional paid usage; paid plans have different caps.
+- Overage: Check the plan cap. Paid overage requires opting in.
 - Notes: Academic paper search. API and MCP share the same plan balance; request complexity and paper count can affect consumption.
-- Official sources: [Source 1](https://docs.consensus.app/api-get-started), [Source 2](https://help.consensus.app/en/articles/17680317-how-to-connect-consensus-to-other-ai-tools)
+- Official sources: [Source 1](https://docs.consensus.app/api-plans-and-access)
 
 <a id="ahrefs-test"></a>
 
@@ -1466,7 +1568,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Reported allowance: One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits.
 - Reported offer type: One-time trial
 - Registration: Required; credit card: Not required.
-- Last verified: 2026-12-21.
+- Last verified: 2026-12-30.
 - Eligibility: In a supported client, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible.
 - Overage: At the monthly cap, switch to a Gemini API key to continue under API billing. Eligible [Ultra 5x](#google-ai-ultra-5x) or [Ultra 20x](#google-ai-ultra-20x) developer credits can cover eligible API usage.
 - Notes: No API key is needed for plan sign-in. Requests follow Gemini API Unpaid Services terms. Prompts, code context, tool calls and responses may be used to improve Google products. Google advises against sending confidential enterprise code through this connection.
@@ -2321,13 +2423,13 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 [Redemption guide](products/github.md#guide-github-student-pack)
 
-- Reported allowance: A collection of partner benefits with individual redemption rules.
+- Reported allowance: GitHub Pro and Copilot Student plus partner offers including $100 in Azure credit for eligible students aged 18 or older.
 - Reported offer type: Application / promotion
 - Registration: Required; credit card: Unknown.
 - Last verified: 2026-12-30.
 - Eligibility: Verified students enrolled at eligible educational institutions.
 - Overage: Each partner sets renewal prices, expiration and eligibility.
-- Notes: Check the terms on your account before accepting.
+- Notes: Each partner verifies eligibility separately. Check redemption and renewal terms.
 - Official sources: [Source 1](https://education.github.com/pack), [Source 2](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students)
 
 <a id="copilot-student"></a>
@@ -3050,6 +3152,568 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Notes: No invitation code is required for the free plan. Do not assume another campaign can be combined with it.
 - Official sources: [Source 1](https://maas.antdigital.com/pricing), [Source 2](https://maas.antdigital.com/chat/text)
 
+<a id="aws-free-tier-credits"></a>
+
+### AWS Free Tier signup and activity credits
+
+- Reported allowance: $100 at registration and up to $100 more for qualifying activities.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: New AWS customers. The Free plan runs for up to six months or until credit runs out.
+- Overage: Convert to a paid plan to continue beyond the Free plan.
+- Notes: Separate from AWS Activate. Check eligible services before deploying.
+- Official sources: [Source 1](https://aws.amazon.com/free/free-tier-faqs/), [Source 2](https://aws.amazon.com/free/)
+
+<a id="azure-free-account"></a>
+
+### Microsoft Azure free account credit
+
+- Reported allowance: $200 for 30 days plus service-specific monthly free quotas.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: New Azure customers. Phone and payment verification apply.
+- Overage: Move to pay as you go to continue after the credit or 30 days.
+- Notes: Separate from student and startup offers.
+- Official sources: [Source 1](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account)
+
+<a id="oracle-cloud-free-tier"></a>
+
+### Oracle Cloud Free Tier (Always Free + trial credit)
+
+- Reported allowance: $300 trial for up to 30 days plus Always Free resources including 1,500 A1 OCPU-hours and 9,000 GB-hours monthly.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible new customers. Card verification is required and home-region capacity varies.
+- Overage: Paid use requires an upgrade. Check trial resources before the trial ends.
+- Notes: Monthly Arm capacity is equivalent to 2 OCPUs and 12 GB of RAM in total.
+- Official sources: [Source 1](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm), [Source 2](https://www.oracle.com/cloud/free/faq/)
+
+<a id="neon-free"></a>
+
+### Neon Free plan (serverless Postgres)
+
+- Reported allowance: Up to 100 projects with 100 CU-hours per project per month and 1 GB per project, capped at 20 GB total.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Free Postgres projects.
+- Overage: Storage growth stops at the applicable cap. Free space or upgrade.
+- Notes: Compute is allocated per project. The storage ceiling also applies across projects.
+- Official sources: [Source 1](https://neon.com/pricing)
+
+<a id="supabase-free"></a>
+
+### Supabase Free plan
+
+- Reported allowance: Two active projects, 500 MB of database storage per project and 50,000 monthly active users on Free.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Free plan with project limits.
+- Overage: Check usage before upgrading to a paid plan.
+- Notes: Inactive free projects may pause after one week.
+- Official sources: [Source 1](https://supabase.com/pricing)
+
+<a id="deepinfra-deepstart"></a>
+
+### DeepInfra DeepStart
+
+- Reported allowance: About 50 billion tokens at the reference model price. Credits expire one year after approval.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Startups founded in the last two years with $250,000 to $10 million raised, a working website and a business email.
+- Overage: Confirm usage pricing before spending beyond the grant.
+- Notes: Actual token count depends on model pricing.
+- Official sources: [Source 1](https://deepinfra.com/deepstart)
+
+<a id="clerk-hobby"></a>
+
+### Clerk Hobby free plan (authentication)
+
+- Reported allowance: 50,000 monthly retained users per application on Hobby.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Applications on the free Hobby plan.
+- Overage: Review paid-plan requirements before exceeding the cap.
+- Notes: A retained user returns at least 24 hours after signup.
+- Official sources: [Source 1](https://clerk.com/pricing)
+
+<a id="resend-free"></a>
+
+### Resend Free plan (email API)
+
+- Reported allowance: 3,000 transactional emails per month, capped at 100 a day.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Free email API accounts. Check sender verification requirements.
+- Overage: Review paid tiers for higher sending limits.
+- Notes: The daily limit applies even if monthly capacity remains.
+- Official sources: [Source 1](https://resend.com/pricing)
+
+<a id="turso-free"></a>
+
+### Turso Free plan (SQLite databases)
+
+- Reported allowance: 100 databases, 5 GB storage and 500 million row reads per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Turso Cloud Free accounts.
+- Overage: Check plan limits before scaling or enabling paid usage.
+- Notes: Row reads are measured separately from writes.
+- Official sources: [Source 1](https://turso.tech/pricing)
+
+<a id="upstash-redis-free"></a>
+
+### Upstash Redis Free tier
+
+- Reported allowance: 250 MB of data and 500,000 commands per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: Free Redis accounts.
+- Overage: Adding a card upgrades the database to pay as you go.
+- Notes: The plan FAQ specifies 250 MB. Check the console for exact capacity.
+- Official sources: [Source 1](https://upstash.com/pricing/redis)
+
+<a id="jetbrains-student-pack"></a>
+
+### JetBrains Student Pack (free IDEs)
+
+- Reported allowance: Free educational access to JetBrains IDEs, including IntelliJ IDEA and PyCharm.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible students who verify their student status. Noncommercial education and academic research only.
+- Overage: Renew while eligible or obtain a separate commercial license.
+- Notes: Check accepted verification methods in the application.
+- Official sources: [Source 1](https://www.jetbrains.com/academy/student-pack/)
+
+<a id="cloudflare-for-startups"></a>
+
+### Cloudflare for Startups credits
+
+- Reported allowance: $10,000, $100,000 or $350,000 in credits for up to one year, ending sooner if depleted.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: Technology startups incorporated within 10 years, through Series B. Tier 3 lists self-funded companies under $1M raised. Tiers 2 and 1 require affiliated funding below $5M and at least $5M respectively. Ask how the general 12-month funding rule applies to self-funded applicants.
+- Overage: Payment method required. Excess usage is billed automatically. R2 caps by tier (3/2/1) are $2,500/$5,000/$10,000 and PlanetScale caps are $2,500/$10,000/$50,000.
+- Notes: First approval only. Registrar and AI Gateway are excluded. Workers AI usage is excluded from December 1, 2026.
+- Official sources: [Source 1](https://www.cloudflare.com/startups/)
+
+<a id="google-for-startups-cloud"></a>
+
+### Google for Startups Cloud Program credits
+
+- Reported allowance: Start offers up to $2,000 for one year. Scale offers up to $200,000 over two years, or up to $350,000 for eligible AI startups.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Approval depends on startup age, funding and prior credits.
+- Overage: Eligible spend and coverage vary by year and tier. Check billing for uncovered usage.
+- Notes: The tiers are alternatives. The new-customer trial is separate.
+- Official sources: [Source 1](https://cloud.google.com/startup/benefits), [Source 2](https://cloud.google.com/startup/faq)
+
+<a id="microsoft-for-startups"></a>
+
+### Microsoft for Startups Azure credits
+
+- Reported allowance: Up to $5,000 after business verification, with a path to up to $150,000 over time.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible early-stage software startups. Higher levels depend on progress and Azure usage.
+- Overage: Monitor billing for usage beyond the credit balance.
+- Notes: The maximum is not an immediate grant. Separate from the Azure free account.
+- Official sources: [Source 1](https://www.microsoft.com/en-us/startups/apply)
+
+<a id="posthog-for-startups"></a>
+
+### PostHog for Startups credits
+
+- Reported allowance: $50,000 in PostHog credits for 12 months.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Apply with a company email. Company under two years old, under $5 million raised and subject to ownership restrictions.
+- Overage: Review billing before credits expire or are depleted.
+- Notes: Approval required. Check prior awards before applying.
+- Official sources: [Source 1](https://posthog.com/handbook/marketing/startups)
+
+<a id="sentry-open-source"></a>
+
+### Sentry for Open Source sponsored account
+
+- Reported allowance: Sponsored plan with 5 million errors, 5,000 GB of logs, 1 billion spans and 100,000 replays.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Apply with a qualifying open-source project and license.
+- Overage: Check paid usage settings and the approved plan limits.
+- Notes: The public benefit list does not specify the reset period for every metric.
+- Official sources: [Source 1](https://sentry.io/for/open-source/)
+
+<a id="ibm-watsonx-lite"></a>
+
+### IBM watsonx.ai free playground
+
+- Reported allowance: Up to 300,000 foundation model tokens, 20 compute usage hours and 100 text extraction documents per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: IBM watsonx.ai free Toolbox playground where available.
+- Overage: Review paid runtime terms before moving to production.
+- Notes: Playground limits do not establish an equivalent production API grant.
+- Official sources: [Source 1](https://www.ibm.com/products/watsonx-ai/pricing)
+
+<a id="ai21-trial-credit"></a>
+
+### AI21 Labs trial credit
+
+- Reported allowance: $10 of AI21 platform credit for three months.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: New AI21 platform accounts.
+- Overage: Billing information is required to continue after credit exhaustion or expiry.
+- Notes: Shared across eligible platform uses.
+- Official sources: [Source 1](https://docs.ai21.com/docs/usage-cost)
+
+<a id="every-builder-pack"></a>
+
+### Every All Access Builder Pack
+
+- Reported allowance: Annual All Access includes partner offers advertised at over $8,000 in combined value.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual All Access subscribers. Check the individual partner restrictions and availability.
+- Overage: A paid subscription is required. Check the renewal price and each partner’s terms.
+- Notes: Advertised value includes the listed partner benefits. Do not add those amounts twice.
+- Official sources: [Source 1](https://every.to/builder-pack)
+
+<a id="every-openai-builder-pack"></a>
+
+### Every Builder Pack OpenAI offer
+
+- Reported allowance: One month of ChatGPT Business for up to two seats and $1,000 in Codex credits valid for three months from redemption.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Active Every All Access members while supplies last. Requires a ChatGPT Business workspace, including eligible existing workspaces.
+- Overage: Review workspace changes and billing at checkout before redeeming.
+- Notes: No transfer to personal ChatGPT plans. Included in the Builder Pack total.
+- Official sources: [Source 1](https://help.every.to/en/articles/15951171-openai-builder-pack-offer)
+
+<a id="samsung-galaxy-google-ai-pro"></a>
+
+### Samsung Galaxy Google AI Pro trial
+
+- First unavailable day: 2027-08-02
+- Reported allowance: Six months of Google AI Pro with select Galaxy devices.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: US offer. Purchase and activate a qualifying Galaxy device during its offer window. Check account exclusions.
+- Overage: Check payment and automatic renewal terms before activation.
+- Notes: Redeem by August 1, 2027 at 11:59 pm Pacific. Device windows vary.
+- Official sources: [Source 1](https://www.samsung.com/us/mobile/galaxy/offers/google-ai-pro/), [Source 2](https://one.google.com/offer/terms-and-conditions/SamsungAIPro)
+
+<a id="pixel11-google-ai-pro"></a>
+
+### Pixel 11 Pro Google AI Pro trial
+
+- First unavailable day: 2027-11-01
+- Reported allowance: Six months of Google AI Pro including 5 TB of storage.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Qualifying Pixel 11 Pro, Pro XL or Pro Fold purchase. Check country and Google account eligibility.
+- Overage: Check payment and renewal terms at activation.
+- Notes: Offer deadline is October 31, 2027 at 11:59 pm Pacific.
+- Official sources: [Source 1](https://support.google.com/pixelphone/answer/13529884?hl=en)
+
+<a id="verizon-google-ai-pro-perk"></a>
+
+### Verizon Google AI Pro perk
+
+- Reported allowance: Google AI Pro for $10 per month on an eligible plan.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible US Verizon mobile or home plans. Check availability in My Verizon.
+- Overage: Monthly charge on the Verizon bill until canceled.
+- Notes: No introductory free period assumed.
+- Official sources: [Source 1](https://www.verizon.com/support/google-one-ai-perk-faqs/)
+
+<a id="logitech-perplexity-pro"></a>
+
+### Logitech Perplexity Pro membership
+
+- Reported allowance: Six complimentary months of Perplexity Pro with a qualifying purchase.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: US promotion for selected Logitech MX, Ergo or iPad keyboard products. Check account and product eligibility before buying.
+- Overage: Confirm renewal and redemption deadlines on the offer page.
+- Notes: Availability varies by country and purchase.
+- Official sources: [Source 1](https://www.logitech.com/en-us/shop/deals)
+
+<a id="amex-business-chatgpt-credit"></a>
+
+### Amex Business Platinum ChatGPT Business credit
+
+- Reported allowance: Up to $300 in statement credits per calendar year on qualifying ChatGPT Business purchases.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: Enrolled US Business Platinum cardmembers buying at least two seats in one qualifying transaction directly from OpenAI.
+- Overage: Subscription charges continue beyond the credit. Card fees apply.
+- Notes: A statement credit, separate from API credits.
+- Official sources: [Source 1](https://global.americanexpress.com/card-benefits/terms/business-platinum)
+
+<a id="amex-platinum-digital-entertainment"></a>
+
+### Amex Platinum Digital Entertainment credit
+
+- Reported allowance: Up to $25 monthly in statement credits for eligible digital entertainment purchases.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: Enrolled US Platinum cardmembers purchasing from participating partners.
+- Overage: Charges above the monthly limit remain payable. Card fees apply.
+- Notes: Review the current partner list before subscribing.
+- Official sources: [Source 1](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+
+<a id="amex-platinum-walmart-plus"></a>
+
+### Amex Platinum Walmart+ credit
+
+- Reported allowance: Up to $12.95 plus applicable taxes monthly for one auto-renewing Walmart+ membership.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: US Platinum cardmembers paying for an eligible monthly plan. Check enrollment requirements.
+- Overage: Walmart+ renews automatically. Card fees apply.
+- Notes: The benefit covers monthly membership, not a separate cash award.
+- Official sources: [Source 1](https://www.americanexpress.com/us/credit-cards/card/platinum/)
+
+<a id="walmart-plus-streaming"></a>
+
+### Walmart+ streaming choice
+
+- Reported allowance: One ad-supported streaming plan, Paramount+ Essential or Peacock Premium, included with Walmart+.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Active eligible US Walmart+ members. Separate streaming registration required.
+- Overage: Walmart+ membership fees apply.
+- Notes: Choose one service at a time and switch every 90 days.
+- Official sources: [Source 1](https://www.walmart.com/plus), [Source 2](https://www.walmart.com/help/article/walmart-streaming-benefits/35624ec8e133496ab647a398a90cf779)
+
+<a id="monzo-perks"></a>
+
+### Monzo Perks partner bundle
+
+- Reported allowance: A £9 monthly account plan with partner benefits including Greggs, Vue, Uber One and Railcard.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible UK Monzo Perks account holders. Check each partner’s conditions.
+- Overage: Monthly plan fees and individual partner terms apply.
+- Notes: Partner offers vary. Confirm activation before purchasing.
+- Official sources: [Source 1](https://monzo.com/current-account/perks)
+
+<a id="chase-reserve-apple"></a>
+
+### Chase Sapphire Reserve Apple TV and Apple Music
+
+- Activation deadline: 2027-06-22. Check your account for subscription expiry.
+- Reported allowance: Complimentary Apple TV and Apple Music. Activate by June 22, 2027.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible US primary Sapphire Reserve cardholders. Activate via Chase online or in the app.
+- Overage: Check existing subscriptions and renewal charges after the benefit ends.
+- Notes: The deadline is for activation. Card terms describe at least 12 months from activation, while the benefits page lists June 22, 2027. Confirm your actual end date in your account.
+- Official sources: [Source 1](https://www.chase.com/sapphire-cards/personal/reserve), [Source 2](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
+
+<a id="microsoft365-personal-copilot"></a>
+
+### Microsoft 365 Personal with Copilot
+
+- Reported allowance: Microsoft 365 Personal includes Copilot features and 1 TB of cloud storage.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Paid Microsoft 365 Personal subscribers. AI usage limits apply.
+- Overage: Check subscription renewal and plan quotas.
+- Notes: No separate API balance is established.
+- Official sources: [Source 1](https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-personal/cfq7ttc0k5bf)
+
+<a id="apple-one-trial"></a>
+
+### Apple One device trial
+
+- Reported allowance: Three months of Apple One with a qualifying new iPhone, iPad or Mac.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: UK device offer. Check subscription history and the activation window.
+- Overage: Check monthly renewal terms before accepting the trial.
+- Notes: Bundle and availability vary by market.
+- Official sources: [Source 1](https://www.apple.com/uk/apple-one/)
+
+<a id="spotify-student-hulu"></a>
+
+### Spotify Premium Student with Hulu
+
+- Reported allowance: US Premium Student includes Hulu with ads at $6.99 per month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible US students verified through SheerID who activate Hulu from their services page.
+- Overage: Check student renewal and the standard price when eligibility ends.
+- Notes: Cannot be combined with other Hulu plans or add-ons.
+- Official sources: [Source 1](https://support.spotify.com/us/article/hulu-premium-bundle/), [Source 2](https://support.spotify.com/us/article/premium-student/)
+
+<a id="decodo-web-data"></a>
+
+### Decodo Web Data API Free Plan
+
+- Reported allowance: Up to 10,000 Web Data API requests per month on the free starter plan.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Create a Decodo API key. Country availability may vary.
+- Overage: Check endpoint pricing before upgrading.
+- Notes: Actual request count depends on endpoint cost.
+- Official sources: [Source 1](https://decodo.com/deals/scrapingapi)
+
+<a id="scrapingant"></a>
+
+### ScrapingAnt Free Plan
+
+- Reported allowance: 10,000 free API credits every month.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: Free account. No card required to get started.
+- Overage: Review upgrade options before increasing volume.
+- Notes: Credits per request vary with rendering and other features.
+- Official sources: [Source 1](https://scrapingant.com/#pricing)
+
+<a id="valyu"></a>
+
+### Valyu Free Monthly Credits
+
+- Reported allowance: 2,000 monthly credits for a work email or 1,000 for a personal or university email.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Work addresses need no card. Personal and university accounts need a card after the first month to keep receiving credits.
+- Overage: Check source pricing and billing before paid use.
+- Notes: Not all free credits cover every data source.
+- Official sources: [Source 1](https://docs.valyu.ai/pricing)
+
+<a id="steel"></a>
+
+### Steel Launch Credits
+
+- Reported allowance: A one-time $30 grant on Launch, valid for 90 days.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: Launch accounts. No card required to start.
+- Overage: Check remaining credits and any paid top-ups before running more sessions.
+- Notes: Session and additional service pricing vary.
+- Official sources: [Source 1](https://steel.dev/docs/platform/pricing)
+
+<a id="markdown-new"></a>
+
+### markdown.new (no signup)
+
+- Reported allowance: 500 public URL conversions per IP address per day.
+- Reported offer type: Ongoing free access
+- Registration: Not required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: Public URLs only. No signup required.
+- Overage: Excess requests return HTTP 429.
+- Notes: URL to Markdown conversion, not a general web search endpoint.
+- Official sources: [Source 1](https://markdown.new/)
+
+<a id="common-crawl"></a>
+
+### Common Crawl CDXJ Index
+
+- Reported allowance: Free access to Common Crawl index files and the public CDXJ index.
+- Reported offer type: Ongoing free access
+- Registration: Not required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: Public access for archive lookups.
+- Overage: Use bulk downloads for high-volume work. Separate infrastructure costs may apply.
+- Notes: An archive of crawled pages, not a live search API.
+- Official sources: [Source 1](https://commoncrawl.org/cdxj-index)
+
+<a id="pinecone-starter"></a>
+
+### Pinecone Starter Plan
+
+- Reported allowance: Up to 2 GB storage, 2 million write units and 1 million read units monthly on Starter.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Free Pinecone Starter accounts. Check available regions.
+- Overage: Review plan limits before upgrading.
+- Notes: For searches on your own index.
+- Official sources: [Source 1](https://www.pinecone.io/pinecone-answers/)
+
+<a id="qdrant-cloud"></a>
+
+### Qdrant Cloud Free Tier
+
+- Reported allowance: One free single-node cluster with 0.5 vCPU, 1 GB RAM and 4 GB disk.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Required.
+- Last verified: 2026-12-30.
+- Eligibility: A credit card is required to create a free cluster.
+- Overage: Qdrant suspends idle free clusters after one week and deletes them after four.
+- Notes: Reactivate a suspended cluster within three weeks.
+- Official sources: [Source 1](https://qdrant.tech/pricing/), [Source 2](https://qdrant.tech/cloud/)
+
+<a id="upstash-vector"></a>
+
+### Upstash Vector Free Plan
+
+- Reported allowance: 10,000 daily queries or updates and up to 1 GB of data on Free.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Not required.
+- Last verified: 2026-12-30.
+- Eligibility: Upstash Vector free accounts.
+- Overage: Adding a credit card upgrades the index to pay as you go.
+- Notes: Separate from the Redis command allowance.
+- Official sources: [Source 1](https://upstash.com/pricing/vector)
+
+<a id="typesense-cloud"></a>
+
+### Typesense Cloud Starter Allowance
+
+- Reported allowance: One-time allowance of 720 cluster hours and 10 GB bandwidth per account.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Select configurations marked on the pricing page only.
+- Overage: Running clusters incur charges once the free allowance runs out. Stop unused clusters.
+- Notes: No monthly replenishment.
+- Official sources: [Source 1](https://cloud-help.typesense.org/article/how-does-the-free-tier-work)
+
 ## Pending review
 
 Earlier research claims are preserved here for follow-up, not presented as current recommendations. Some offers may have changed or ended. Provider names and URLs also require confirmation where noted.
@@ -3152,14 +3816,29 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 
 **Pending review — not a confirmed current free offer.**
 
-- Reported allowance: A CNY 0 trial with 2,000 Credit appeared in Alipay on 23 December 2026. Current availability is unconfirmed.
+- Reported allowance: Reported CNY 0 trial for 2,000 credits. Availability, redemption window and credit expiry remain unconfirmed.
 - Reported offer type: Application / promotion
 - Registration: Required; credit card: Unknown.
 - Last verified: Not verified.
-- Eligibility: In Alipay, search for AI 福利社 and open 写代码. Look for the CNY 0 trial. If only a paid offer appears, stop.
+- Eligibility: In Alipay 10.2.6 or later search AI福利社, then check 写代码. Mainland China only, with a verified Alipay account and linked mobile number. Hong Kong, Macao, Taiwan and foreign identities or phone numbers are excluded.
 - Overage: Check the expiry shown for the individual pack. The CNY 29.90 package is a separate purchase.
-- Notes: The public campaign page now advertises a paid package. Do not count the trial as a current grant or add it to the new-user plan.
-- Official sources: [Source 1](https://maas.antdigital.com/h5/token-plan-for-agent)
+- Notes: The general campaign runs from 2026-12-14 00:00:00 to 2027-02-28 23:59:59 Beijing time. Individual cards follow their own rules and may close earlier. Check each offer in the app. This trial is separate from the standard new-user plan.
+- Official sources: [Source 1](https://render.alipay.com/p/yuyan/180022670000250968/index.html), [Source 2](https://aipay.alipay.com/ai-benefits), [Source 3](https://maas.antdigital.com/h5/token-plan-for-agent)
+
+<a id="bell-perplexity-pro"></a>
+
+### Bell Mobility Perplexity Pro offer
+
+**Pending review — not a confirmed current free offer.**
+
+- Reported allowance: Bell lists a year of Perplexity Pro on select plans. Current redemption conditions are unresolved.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: Not verified.
+- Eligibility: Canadian Bell Mobility customers should verify the exact plan and redemption window.
+- Overage: Check renewal terms with Bell.
+- Notes: Previous subscriber promotions had different deadlines. Do not assume eligibility.
+- Official sources: [Source 1](https://www.bell.ca/Mobility/Cell_phone_plans/Mobility_only.tab)
 
 ## No confirmed free offer
 
@@ -3234,10 +3913,10 @@ Reviewed services without an established standing free offer. Account-specific p
 - Reported allowance: No standard recurring free search allowance confirmed.
 - Reported offer type: No free offer reported
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-11-06.
+- Last verified: 2026-12-30.
 - Eligibility: Check provider signup and regional terms.
 - Overage: Tool invocations and model tokens are billed.
-- Notes: Official pricing lists $5/1K web_search invocations plus model token costs. X Search has separate pricing.
+- Notes: Web Search costs $5 per 1,000 calls plus model tokens. X Search rates are $5 per 1,000 posts and $10 per 1,000 profiles.
 - Official sources: [Source 1](https://docs.x.ai/developers/pricing)
 
 <a id="glm-search"></a>

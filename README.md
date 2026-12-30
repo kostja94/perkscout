@@ -2,7 +2,7 @@
 
 Find a benefit you qualify for, see what it costs and claim it from the provider.
 
-[Browse perks](#browse-perks) **·** [Student deals](products/students.md) (5) · [Startup credits](products/startups.md) (5) · [Open source](products/oss.md) (4) · [China Zone](products/china.md) (11) **·** [All products](products/index.md)
+[Browse perks](#browse-perks) **·** [Student deals](products/students.md) (7) · [Startup credits](products/startups.md) (10) · [Open source](products/oss.md) (5) · [China Zone](products/china.md) (11) **·** [All products](products/index.md)
 
 ## Start here
 
@@ -18,30 +18,31 @@ Find a benefit you qualify for, see what it costs and claim it from the provider
 
 | I want to… | Collections |
 | --- | --- |
-| Get credits | [Sign-up bonuses](products/signup.md) (10) · [Bonus campaigns](products/campaigns.md) (5) · [Top-up bonuses](products/top-ups.md) (1) |
-| Try a product | [Free tiers](products/free-tiers.md) (46) · [Trials & starter credits](products/trials.md) (11) |
-| Save on a purchase | [Discounts & promo codes](products/discounts.md) (4) · [Limited-time offers](products/limited.md) (5) |
-| Use an invitation or a membership | [Invites & referrals](products/invites.md) (6) · [Membership perks](products/membership.md) (56) |
-| Use my school affiliation | [Student deals](products/students.md) (5) · [Educators](products/educators.md) (2) · [Research](products/research.md) (1) |
-| Apply for project funding | [Startup credits](products/startups.md) (5) · [Open source](products/oss.md) (4) |
-| Check other eligibility | [Nonprofits](products/nonprofits.md) (2) · [Teams & businesses](products/teams.md) (3) · [Community programs](products/community.md) (1) |
-| Reduce signup requirements | [No extra card](products/no-card.md) (37) · [No registration](products/no-signup.md) (3) |
+| Get credits | [Sign-up bonuses](products/signup.md) (15) · [Bonus campaigns](products/campaigns.md) (6) · [Top-up bonuses](products/top-ups.md) (1) |
+| Try a product | [Free tiers](products/free-tiers.md) (61) · [Trials & starter credits](products/trials.md) (20) |
+| Save on a purchase | [Discounts & promo codes](products/discounts.md) (6) · [Limited-time offers](products/limited.md) (9) |
+| Use an invitation or a membership | [Invites & referrals](products/invites.md) (6) · [Membership perks](products/membership.md) (67) |
+| Use my school affiliation | [Student deals](products/students.md) (7) · [Educators](products/educators.md) (2) · [Research](products/research.md) (1) |
+| Apply for project funding | [Startup credits](products/startups.md) (10) · [Open source](products/oss.md) (5) |
+| Check other eligibility | [Nonprofits](products/nonprofits.md) (2) · [Teams & businesses](products/teams.md) (3) · [Community programs](products/community.md) (5) |
+| Reduce signup requirements | [No extra card](products/no-card.md) (43) · [No registration](products/no-signup.md) (4) |
 | Browse mainland Chinese providers | [China Zone](products/china.md) (11) |
 
-Global index · Current offers: **149** · Providers: **66**
+Global index · Current offers: **190** · Providers: **97**
 
 Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.
 
 ## Ending soon
 
+- **31 Dec 2026** · [Google Custom Search JSON API](CATALOG.md#google-cse)
 - **03 Jan 2027** · [Claude holiday usage boost](CATALOG.md#claude-holiday-2026) (paid subscription required)
 - **09 Jan 2027** · [Google AI Ultra third-party coding agent pilot](CATALOG.md#google-ai-ultra-agent-pilot) (paid subscription required)
 
 ## Browse by product
 
 <table>
-<tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>14 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
-<tr><td align="center" width="25%"><a href="products/cursor.md"><img src="products/logos/cursor.svg" width="44" height="44" alt=""><br><strong>Cursor</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/perplexity.md"><img src="products/logos/perplexity.svg" width="44" height="44" alt=""><br><strong>Perplexity</strong></a><br><sub>4 offers</sub></td><td align="center" width="25%"><a href="products/meta.md"><img src="products/logos/meta.svg" width="44" height="44" alt=""><br><strong>Meta Muse</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/openrouter.md"><img src="products/logos/openrouter.svg" width="44" height="44" alt=""><br><strong>OpenRouter</strong></a><br><sub>2 offers</sub></td></tr>
+<tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>16 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>18 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
+<tr><td align="center" width="25%"><a href="products/cursor.md"><img src="products/logos/cursor.svg" width="44" height="44" alt=""><br><strong>Cursor</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/perplexity.md"><img src="products/logos/perplexity.svg" width="44" height="44" alt=""><br><strong>Perplexity</strong></a><br><sub>5 offers</sub></td><td align="center" width="25%"><a href="products/meta.md"><img src="products/logos/meta.svg" width="44" height="44" alt=""><br><strong>Meta Muse</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/openrouter.md"><img src="products/logos/openrouter.svg" width="44" height="44" alt=""><br><strong>OpenRouter</strong></a><br><sub>2 offers</sub></td></tr>
 </table>
 
 [All products](products/index.md) · [Lenny’s Product Pass](products/lenny.md) · [Revolut](products/revolut.md) · [Personal referral disclosures](products/referrals.md)
@@ -134,6 +135,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="subscription-perks"></a>[Subscription Perks](CATALOG.md#subscription-perks)
 - <a id="cloud-credits"></a>[Cloud Credits](CATALOG.md#cloud-credits)
 - <a id="developer-tools"></a>[Developer Tools](CATALOG.md#developer-tools)
+- <a id="device-bundles"></a>[Device Bundles](CATALOG.md#device-bundles)
 - <a id="browse-by-conditions"></a>[Browse by conditions](CATALOG.md#browse-by-conditions)
 - <a id="offer-details"></a>[Offer details](CATALOG.md#offer-details)
 - <a id="pending-review"></a>[Pending review](CATALOG.md#pending-review)
@@ -142,7 +144,9 @@ python scripts/build.py --query --brand OpenAI
 - <a id="search-and-fetch-audit-coverage"></a>[Search and fetch audit coverage](AUDIT.md)
 - <a id="contribute"></a>[Contribute](CONTRIBUTING.md)
 - <a id="license"></a>[License](LICENSE)
+- <a id="ai21-trial-credit"></a>[AI21 Labs trial credit](CATALOG.md#ai21-trial-credit)
 - <a id="perplexity-api-welcome"></a>[API sign-up credit](CATALOG.md#perplexity-api-welcome)
+- <a id="aws-free-tier-credits"></a>[AWS Free Tier signup and activity credits](CATALOG.md#aws-free-tier-credits)
 - <a id="github-actions"></a>[Actions compute and artifact storage](CATALOG.md#github-actions)
 - <a id="ahrefs-test"></a>[Ahrefs API test queries](CATALOG.md#ahrefs-test) (paid subscription required)
 - <a id="perplexity-airtel"></a>[Airtel India promotion](CATALOG.md#perplexity-airtel) (retired)
@@ -150,12 +154,17 @@ python scripts/build.py --query --brand OpenAI
 - <a id="aliyun-model-studio"></a>[Alibaba Cloud Model Studio free inference (Beijing)](CATALOG.md#aliyun-model-studio)
 - <a id="ant-maas-alipay-winter"></a>[Alipay AI 福利社 · 蚂蚁 MaaS 冬促体验包](CATALOG.md#ant-maas-alipay-winter) (pending review)
 - <a id="aws-activate"></a>[Amazon Web Services Activate credits for Bedrock](CATALOG.md#aws-activate)
+- <a id="amex-business-chatgpt-credit"></a>[Amex Business Platinum ChatGPT Business credit](CATALOG.md#amex-business-chatgpt-credit) (paid subscription required)
+- <a id="amex-platinum-digital-entertainment"></a>[Amex Platinum Digital Entertainment credit](CATALOG.md#amex-platinum-digital-entertainment) (paid subscription required)
+- <a id="amex-platinum-walmart-plus"></a>[Amex Platinum Walmart+ credit](CATALOG.md#amex-platinum-walmart-plus) (paid subscription required)
 - <a id="andi"></a>[Andi Search API](CATALOG.md#andi)
 - <a id="ant-maas-free"></a>[Ant Digital MaaS · 新客免费版](CATALOG.md#ant-maas-free)
 - <a id="apify"></a>[Apify](CATALOG.md#apify)
+- <a id="apple-one-trial"></a>[Apple One device trial](CATALOG.md#apple-one-trial)
 - <a id="baidu-qianfan"></a>[Baidu AI Cloud Qianfan new-user inference](CATALOG.md#baidu-qianfan)
 - <a id="baidu-search"></a>[Baidu AI Search](CATALOG.md#baidu-search) (pending review)
 - <a id="baseten-startups"></a>[Baseten Startup Model API credits](CATALOG.md#baseten-startups)
+- <a id="bell-perplexity-pro"></a>[Bell Mobility Perplexity Pro offer](CATALOG.md#bell-perplexity-pro) (paid subscription required) (pending review)
 - <a id="bing-search"></a>[Bing Search APIs](CATALOG.md#bing-search) (retired)
 - <a id="bocha"></a>[Bocha (博查)](CATALOG.md#bocha)
 - <a id="lenny-brain-fm"></a>[Brain.fm](CATALOG.md#lenny-brain-fm) (paid subscription required)
@@ -170,6 +179,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="cursor-campus"></a>[Campus promotions](CATALOG.md#cursor-campus) (pending review)
 - <a id="ceramic"></a>[Ceramic Search](CATALOG.md#ceramic)
 - <a id="cerebras-trial"></a>[Cerebras Inference trial](CATALOG.md#cerebras-trial)
+- <a id="chase-reserve-apple"></a>[Chase Sapphire Reserve Apple TV and Apple Music](CATALOG.md#chase-reserve-apple) (paid subscription required)
 - <a id="chatgpt-adobe-promo"></a>[ChatGPT Adobe plugin promotion](CATALOG.md#chatgpt-adobe-promo) (paid subscription required)
 - <a id="chatgpt-business-api"></a>[ChatGPT Business API credits](CATALOG.md#chatgpt-business-api) (paid subscription required)
 - <a id="chatgpt-desktop-referrals"></a>[ChatGPT Desktop referrals](CATALOG.md#chatgpt-desktop-referrals)
@@ -184,10 +194,13 @@ python scripts/build.py --query --brand OpenAI
 - <a id="claude-nonprofit"></a>[Claude for Nonprofits](CATALOG.md#claude-nonprofit) (paid discount)
 - <a id="claude-oss"></a>[Claude for Open Source](CATALOG.md#claude-oss)
 - <a id="claude-holiday-2026"></a>[Claude holiday usage boost](CATALOG.md#claude-holiday-2026) (paid subscription required)
+- <a id="clerk-hobby"></a>[Clerk Hobby free plan (authentication)](CATALOG.md#clerk-hobby)
 - <a id="cloudflare-browser-run"></a>[Cloudflare Browser Run](CATALOG.md#cloudflare-browser-run)
 - <a id="cloudflare-workers-ai"></a>[Cloudflare Workers AI](CATALOG.md#cloudflare-workers-ai)
+- <a id="cloudflare-for-startups"></a>[Cloudflare for Startups credits](CATALOG.md#cloudflare-for-startups)
 - <a id="codex-students"></a>[Codex for Students](CATALOG.md#codex-students)
 - <a id="cohere-trial-key"></a>[Cohere Trial API key](CATALOG.md#cohere-trial-key)
+- <a id="common-crawl"></a>[Common Crawl CDXJ Index](CATALOG.md#common-crawl)
 - <a id="consensus"></a>[Consensus API](CATALOG.md#consensus)
 - <a id="copilot-free"></a>[Copilot Free](CATALOG.md#copilot-free)
 - <a id="copilot-pro-community"></a>[Copilot Pro for teachers and maintainers](CATALOG.md#copilot-pro-community)
@@ -195,10 +208,14 @@ python scripts/build.py --query --brand OpenAI
 - <a id="cursor-build-free"></a>[Cursor / Grok Build Free](CATALOG.md#cursor-build-free)
 - <a id="lenny-customer-io"></a>[Customer.io · Essentials](CATALOG.md#lenny-customer-io) (paid subscription required)
 - <a id="cutout-pro-referral"></a>[Cutout.Pro referral rewards](CATALOG.md#cutout-pro-referral)
+- <a id="decodo-web-data"></a>[Decodo Web Data API Free Plan](CATALOG.md#decodo-web-data)
+- <a id="deepinfra-deepstart"></a>[DeepInfra DeepStart](CATALOG.md#deepinfra-deepstart)
 - <a id="deepseek-search"></a>[DeepSeek Search and Fetch](CATALOG.md#deepseek-search) (no confirmed free offer)
 - <a id="doubao-search"></a>[Doubao Search (豆包搜索)](CATALOG.md#doubao-search)
 - <a id="perplexity-education"></a>[Education Pro](CATALOG.md#perplexity-education) (paid discount)
 - <a id="lenny-elevenlabs"></a>[ElevenLabs · Creator](CATALOG.md#lenny-elevenlabs) (paid subscription required)
+- <a id="every-builder-pack"></a>[Every All Access Builder Pack](CATALOG.md#every-builder-pack) (paid subscription required)
+- <a id="every-openai-builder-pack"></a>[Every Builder Pack OpenAI offer](CATALOG.md#every-openai-builder-pack) (paid subscription required)
 - <a id="exa"></a>[Exa](CATALOG.md#exa)
 - <a id="google-one-flow"></a>[Extra Google Flow credits via Google One](CATALOG.md#google-one-flow) (paid subscription required)
 - <a id="felo-api"></a>[Felo v2 search-grounded chat and web extraction](CATALOG.md#felo-api)
@@ -220,6 +237,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="google-cse"></a>[Google Custom Search JSON API](CATALOG.md#google-cse)
 - <a id="flow-daily"></a>[Google Flow daily allowance](CATALOG.md#flow-daily)
 - <a id="gemini"></a>[Google Gemini API](CATALOG.md#gemini)
+- <a id="google-for-startups-cloud"></a>[Google for Startups Cloud Program credits](CATALOG.md#google-for-startups-cloud)
 - <a id="lenny-granola"></a>[Granola · Business](CATALOG.md#lenny-granola) (paid subscription required)
 - <a id="grok-bot-referral"></a>[Grok Bot referral credits](CATALOG.md#grok-bot-referral) (paid subscription required)
 - <a id="grok-bot-build"></a>[Grok Bot with legacy Cursor / Grok Build](CATALOG.md#grok-bot-build) (paid subscription required)
@@ -228,9 +246,11 @@ python scripts/build.py --query --brand OpenAI
 - <a id="lenny-higgsfield"></a>[Higgsfield · Pro](CATALOG.md#lenny-higgsfield) (paid subscription required)
 - <a id="huggingface-compute"></a>[Hugging Face Subscription compute credits](CATALOG.md#huggingface-compute) (paid subscription required)
 - <a id="hyperbrowser"></a>[Hyperbrowser](CATALOG.md#hyperbrowser)
+- <a id="ibm-watsonx-lite"></a>[IBM watsonx.ai free playground](CATALOG.md#ibm-watsonx-lite)
 - <a id="inference-net-welcome"></a>[Inference.net First-payment bonus](CATALOG.md#inference-net-welcome)
 - <a id="inference-net-oss"></a>[Inference.net Open-source compute grant](CATALOG.md#inference-net-oss)
 - <a id="lenny-jam"></a>[Jam · Team](CATALOG.md#lenny-jam) (paid subscription required)
+- <a id="jetbrains-student-pack"></a>[JetBrains Student Pack (free IDEs)](CATALOG.md#jetbrains-student-pack)
 - <a id="jina-reader"></a>[Jina Reader (no key)](CATALOG.md#jina-reader)
 - <a id="jina-key"></a>[Jina Search Foundation (free key)](CATALOG.md#jina-key)
 - <a id="keenable"></a>[Keenable Search API](CATALOG.md#keenable)
@@ -245,6 +265,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="lenny-linear"></a>[Linear · Business](CATALOG.md#lenny-linear) (paid subscription required)
 - <a id="liner"></a>[Liner Search API](CATALOG.md#liner) (no confirmed free offer)
 - <a id="linkup"></a>[Linkup](CATALOG.md#linkup)
+- <a id="logitech-perplexity-pro"></a>[Logitech Perplexity Pro membership](CATALOG.md#logitech-perplexity-pro)
 - <a id="lovable-referral"></a>[Lovable referral rewards](CATALOG.md#lovable-referral)
 - <a id="lovable-workspace-grants"></a>[Lovable workspace grants](CATALOG.md#lovable-workspace-grants)
 - <a id="lenny-lovable"></a>[Lovable · Pro](CATALOG.md#lenny-lovable) (paid subscription required)
@@ -257,11 +278,16 @@ python scripts/build.py --query --brand OpenAI
 - <a id="meta-muse-paid"></a>[Meta Muse Power and Max](CATALOG.md#meta-muse-paid) (paid subscription required)
 - <a id="meta-muse-free"></a>[Meta Muse free weekly usage](CATALOG.md#meta-muse-free)
 - <a id="muse-referral"></a>[Meta Muse referral rewards](CATALOG.md#muse-referral) (pending review)
+- <a id="microsoft365-personal-copilot"></a>[Microsoft 365 Personal with Copilot](CATALOG.md#microsoft365-personal-copilot) (paid subscription required)
+- <a id="azure-free-account"></a>[Microsoft Azure free account credit](CATALOG.md#azure-free-account)
+- <a id="microsoft-for-startups"></a>[Microsoft for Startups Azure credits](CATALOG.md#microsoft-for-startups)
 - <a id="mistral-search"></a>[Mistral Websearch](CATALOG.md#mistral-search) (no confirmed free offer)
 - <a id="lenny-mobbin"></a>[Mobbin · Team](CATALOG.md#lenny-mobbin) (paid subscription required)
 - <a id="modelscope-inference"></a>[ModelScope API Inference](CATALOG.md#modelscope-inference)
+- <a id="monzo-perks"></a>[Monzo Perks partner bundle](CATALOG.md#monzo-perks) (paid subscription required)
 - <a id="nvidia-build"></a>[NVIDIA Build developer API](CATALOG.md#nvidia-build)
 - <a id="nebius-token-factory"></a>[Nebius Token Factory trial](CATALOG.md#nebius-token-factory)
+- <a id="neon-free"></a>[Neon Free plan (serverless Postgres)](CATALOG.md#neon-free)
 - <a id="netlify-ai-gateway"></a>[Netlify AI Gateway](CATALOG.md#netlify-ai-gateway)
 - <a id="nimble"></a>[Nimble](CATALOG.md#nimble)
 - <a id="lenny-notion"></a>[Notion · Business](CATALOG.md#lenny-notion) (paid subscription required)
@@ -271,6 +297,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="openai-search"></a>[OpenAI Web Search](CATALOG.md#openai-search) (no confirmed free offer)
 - <a id="openrouter-search"></a>[OpenRouter Web Search](CATALOG.md#openrouter-search) (no confirmed free offer)
 - <a id="openrouter"></a>[OpenRouter free models](CATALOG.md#openrouter)
+- <a id="oracle-cloud-free-tier"></a>[Oracle Cloud Free Tier (Always Free + trial credit)](CATALOG.md#oracle-cloud-free-tier)
 - <a id="outcrawl"></a>[Outcrawl](CATALOG.md#outcrawl)
 - <a id="oxylabs"></a>[Oxylabs Web API](CATALOG.md#oxylabs)
 - <a id="lenny-pangram"></a>[Pangram · Professional](CATALOG.md#lenny-pangram) (paid subscription required)
@@ -279,15 +306,20 @@ python scripts/build.py --query --brand OpenAI
 - <a id="claude-startup-vc"></a>[Partner VC startup grants](CATALOG.md#claude-startup-vc)
 - <a id="perplexity"></a>[Perplexity Search API](CATALOG.md#perplexity) (no confirmed free offer)
 - <a id="github-codespaces"></a>[Personal Codespaces allowance](CATALOG.md#github-codespaces)
+- <a id="pinecone-starter"></a>[Pinecone Starter Plan](CATALOG.md#pinecone-starter)
+- <a id="pixel11-google-ai-pro"></a>[Pixel 11 Pro Google AI Pro trial](CATALOG.md#pixel11-google-ai-pro)
 - <a id="lenny-ploy"></a>[Ploy · Starter](CATALOG.md#lenny-ploy) (paid subscription required)
 - <a id="pollo-ai-referral"></a>[Pollo AI referral rewards](CATALOG.md#pollo-ai-referral)
+- <a id="posthog-for-startups"></a>[PostHog for Startups credits](CATALOG.md#posthog-for-startups)
 - <a id="lenny-posthog"></a>[PostHog · Scale](CATALOG.md#lenny-posthog) (paid subscription required)
 - <a id="lenny-google-ai-pro"></a>[Product Pass Insider → Google AI Pro](CATALOG.md#lenny-google-ai-pro) (paid subscription required)
 - <a id="lenny-openrouter"></a>[Product Pass Insider → OpenRouter](CATALOG.md#lenny-openrouter) (paid subscription required)
 - <a id="promeai-referral"></a>[PromeAI referral rewards](CATALOG.md#promeai-referral)
+- <a id="qdrant-cloud"></a>[Qdrant Cloud Free Tier](CATALOG.md#qdrant-cloud)
 - <a id="lenny-railway"></a>[Railway · Hobby](CATALOG.md#lenny-railway) (paid subscription required)
 - <a id="lenny-readwise"></a>[Readwise · Readwise and Reader](CATALOG.md#lenny-readwise) (paid subscription required)
 - <a id="lenny-replit"></a>[Replit · Core](CATALOG.md#lenny-replit) (paid subscription required)
+- <a id="resend-free"></a>[Resend Free plan (email API)](CATALOG.md#resend-free)
 - <a id="lenny-resend"></a>[Resend · Transactional Pro](CATALOG.md#lenny-resend) (paid subscription required)
 - <a id="revolut-go-metal"></a>[Revolut Metal in Germany](CATALOG.md#revolut-go-metal) (paid subscription required)
 - <a id="revolut-go-premium"></a>[Revolut Premium in Germany](CATALOG.md#revolut-go-premium) (paid subscription required)
@@ -295,19 +327,25 @@ python scripts/build.py --query --brand OpenAI
 - <a id="revolut-go-ultra"></a>[Revolut Ultra in Germany](CATALOG.md#revolut-go-ultra) (paid subscription required)
 - <a id="lenny-runway"></a>[Runway · Pro](CATALOG.md#lenny-runway) (paid subscription required)
 - <a id="sambanova-cloud"></a>[SambaNova Cloud Free](CATALOG.md#sambanova-cloud)
+- <a id="samsung-galaxy-google-ai-pro"></a>[Samsung Galaxy Google AI Pro trial](CATALOG.md#samsung-galaxy-google-ai-pro)
 - <a id="sarvam-signup"></a>[Sarvam AI Model APIs signup credit](CATALOG.md#sarvam-signup)
 - <a id="scraperapi"></a>[ScraperAPI](CATALOG.md#scraperapi)
+- <a id="scrapingant"></a>[ScrapingAnt Free Plan](CATALOG.md#scrapingant)
 - <a id="scrapingbee"></a>[ScrapingBee](CATALOG.md#scrapingbee)
 - <a id="search1"></a>[Search1API](CATALOG.md#search1)
 - <a id="searchx"></a>[SearchX](CATALOG.md#searchx)
 - <a id="searlo"></a>[Searlo](CATALOG.md#searlo)
+- <a id="sentry-open-source"></a>[Sentry for Open Source sponsored account](CATALOG.md#sentry-open-source)
 - <a id="lenny-sentry"></a>[Sentry · Team](CATALOG.md#lenny-sentry) (paid subscription required)
 - <a id="serpapi"></a>[SerpApi](CATALOG.md#serpapi)
 - <a id="serper"></a>[Serper](CATALOG.md#serper)
 - <a id="siliconflow-free"></a>[SiliconFlow Free inference models (China)](CATALOG.md#siliconflow-free)
+- <a id="spotify-student-hulu"></a>[Spotify Premium Student with Hulu](CATALOG.md#spotify-student-hulu) (paid subscription required)
 - <a id="perplexity-standard"></a>[Standard search](CATALOG.md#perplexity-standard)
+- <a id="steel"></a>[Steel Launch Credits](CATALOG.md#steel)
 - <a id="lenny-stripe"></a>[Stripe · Stripe Atlas](CATALOG.md#lenny-stripe) (paid subscription required) (paid discount)
 - <a id="suno-referral"></a>[Suno referral rewards](CATALOG.md#suno-referral)
+- <a id="supabase-free"></a>[Supabase Free plan](CATALOG.md#supabase-free)
 - <a id="lenny-supercut"></a>[Supercut · Pro](CATALOG.md#lenny-supercut) (paid subscription required)
 - <a id="tavily"></a>[Tavily](CATALOG.md#tavily)
 - <a id="tencent-tokenhub"></a>[Tencent Cloud TokenHub new-user trial](CATALOG.md#tencent-tokenhub)
@@ -315,14 +353,21 @@ python scripts/build.py --query --brand OpenAI
 - <a id="lenny-textexpander"></a>[TextExpander · Pro](CATALOG.md#lenny-textexpander) (paid subscription required)
 - <a id="tinyfetch"></a>[TinyFish TinyFetch](CATALOG.md#tinyfetch)
 - <a id="tinysearch"></a>[TinyFish TinySearch](CATALOG.md#tinysearch)
+- <a id="turso-free"></a>[Turso Free plan (SQLite databases)](CATALOG.md#turso-free)
+- <a id="typesense-cloud"></a>[Typesense Cloud Starter Allowance](CATALOG.md#typesense-cloud)
 - <a id="unsearch"></a>[UnSearch](CATALOG.md#unsearch)
 - <a id="unifuncs"></a>[UniFuncs](CATALOG.md#unifuncs) (no confirmed free offer)
 - <a id="upstage-startups"></a>[Upstage Startup Solar API credits](CATALOG.md#upstage-startups)
+- <a id="upstash-redis-free"></a>[Upstash Redis Free tier](CATALOG.md#upstash-redis-free)
+- <a id="upstash-vector"></a>[Upstash Vector Free Plan](CATALOG.md#upstash-vector)
+- <a id="valyu"></a>[Valyu Free Monthly Credits](CATALOG.md#valyu)
 - <a id="vercel-ai-gateway"></a>[Vercel AI Gateway](CATALOG.md#vercel-ai-gateway)
 - <a id="vercel-nemotron-free"></a>[Vercel AI Gateway free Nemotron endpoint](CATALOG.md#vercel-nemotron-free)
+- <a id="verizon-google-ai-pro-perk"></a>[Verizon Google AI Pro perk](CATALOG.md#verizon-google-ai-pro-perk) (paid subscription required)
 - <a id="volcengine-ark"></a>[Volcengine Ark free inference](CATALOG.md#volcengine-ark)
 - <a id="voyage-ai"></a>[Voyage AI retrieval models](CATALOG.md#voyage-ai)
 - <a id="lenny-waking-up"></a>[Waking Up](CATALOG.md#lenny-waking-up) (paid subscription required)
+- <a id="walmart-plus-streaming"></a>[Walmart+ streaming choice](CATALOG.md#walmart-plus-streaming) (paid subscription required)
 - <a id="lenny-warp"></a>[Warp · Build](CATALOG.md#lenny-warp) (paid subscription required) (retired)
 - <a id="webpeel"></a>[WebPeel](CATALOG.md#webpeel) (pending review)
 - <a id="lenny-wispr-flow"></a>[Wispr Flow · Pro](CATALOG.md#lenny-wispr-flow) (paid subscription required)
@@ -334,6 +379,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="glm-flash"></a>[Zhipu GLM-4.7-Flash](CATALOG.md#glm-flash)
 - <a id="zyte"></a>[Zyte API](CATALOG.md#zyte)
 - <a id="fal"></a>[fal Startup Program](CATALOG.md#fal)
+- <a id="markdown-new"></a>[markdown.new (no signup)](CATALOG.md#markdown-new)
 - <a id="lenny-n8n"></a>[n8n · Cloud Starter](CATALOG.md#lenny-n8n) (paid subscription required)
 - <a id="xai-search"></a>[xAI Web Search](CATALOG.md#xai-search) (no confirmed free offer)
 

@@ -13,7 +13,7 @@ CATEGORIES = {'web-search': 'Web Search', 'web-scraping': 'Web Scraping',
               'site-search': 'Site Search', 'web-data': 'Web Data',
               'llm': 'LLM', 'multimodal': 'Multimodal', 'embeddings': 'Embeddings',
               'subscription-perks': 'Subscription Perks', 'cloud-credits': 'Cloud Credits',
-              'developer-tools': 'Developer Tools'}
+              'developer-tools': 'Developer Tools', 'device-bundles': 'Device Bundles'}
 OFFERS = {'ongoing': 'Ongoing free access', 'recurring': 'Recurring allowance',
           'trial': 'One-time trial', 'application': 'Application / promotion',
           'discount': 'Paid discount', 'none': 'No free offer reported'}
@@ -38,7 +38,7 @@ def validate(rows):
     fields = {'id', 'name', 'categories', 'offer', 'allowance', 'registration',
               'credit_card', 'eligibility', 'overage', 'notes', 'sources', 'status', 'checked_on', 'provider', 'product'}
     for r in rows:
-        optional = {'discover', 'zone', 'ends_on', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
+        optional = {'discover', 'zone', 'ends_on', 'deadline_type', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
                     'steps', 'walkthrough', 'entry', 'report', 'review_days', 'pass_tier', 'referral'}
         assert r.get('zone', 'unconfirmed') in ('global', 'china', 'unconfirmed')
         tags = r.get('discover', [])
@@ -93,6 +93,8 @@ def validate(rows):
             assert date.fromisoformat(r['checked_on']) <= date.today(), 'Future review date'
         if r['status'] == 'pending':
             assert r['checked_on'] is None, f"Pending offer needs a null review date: {r['id']}"
+        if 'deadline_type' in r:
+            assert r['deadline_type'] == 'activation' and 'ends_on' in r
         if 'ends_on' in r:
             date.fromisoformat(r['ends_on'])
         if r['status'] == 'verified':
@@ -242,9 +244,10 @@ def collection_page(rows, slug):
     if slug == 'china':
         for item in rows:
             if item['id'] == 'ant-maas-alipay-winter' and item['status'] == 'pending':
-                lines += ['> **Historical offer · availability unconfirmed**',
+                lines += ['> **Alipay campaign · individual offers unconfirmed**',
                           f'> [Alipay AI 福利社 · 蚂蚁 MaaS](../CATALOG.md#{item["id"]}) · {item["allowance"]}',
-                          f'> {item["eligibility"]}', '']
+                          f'> {item["eligibility"]}',
+                          f'> [General rules]({item["sources"][0]}) · {item["notes"]}', '']
     if slug == 'invites':
         lines += ['[Personal invitation links and maintainer rewards](referrals.md)', '']
     lines += [f'**{len(group)} current** · Select a product for limits, billing and verification dates.', '',
@@ -256,7 +259,8 @@ def collection_page(rows, slug):
         reward = cell(r['allowance'])
         if r.get('ends_on') and 'Limited time' in r.get('discover', []):
             last = date.fromisoformat(r['ends_on']) - timedelta(days=1)
-            reward += f'<br>**Through {last:%d %b %Y}**'
+            label = 'Activate by' if r.get('deadline_type') == 'activation' else 'Through'
+            reward += f'<br>**{label} {last:%d %b %Y}**'
         gate = cell(r['eligibility'])
         if 'subscription-perks' in r['categories']:
             gate = '**Paid plan** · ' + gate
@@ -417,7 +421,11 @@ def render(rows):
         elif 'pass_tier' in r and any(x['id'] == 'lenny-product-pass' for x in active):
             result += ['[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)', '']
         if 'ends_on' in r:
-            result.append(f'- First unavailable day: {r["ends_on"]}')
+            if r.get('deadline_type') == 'activation':
+                last = date.fromisoformat(r['ends_on']) - timedelta(days=1)
+                result.append(f'- Activation deadline: {last}. Check your account for subscription expiry.')
+            else:
+                result.append(f'- First unavailable day: {r["ends_on"]}')
         for route, metering in r.get('routes', {}).items():
             result.append(f'- {route}: {metering}')
         if 'clients' in r:

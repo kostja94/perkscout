@@ -9,7 +9,7 @@ date: 2026-12-30
 
 [Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
-**4 current offers** · Check eligibility and renewal terms before signing up.
+**5 current offers** · Check eligibility and renewal terms before signing up.
 
 ## Personal accounts
 
@@ -29,6 +29,12 @@ date: 2026-12-30
 | Offer | Benefit | Eligibility |
 |---|---|---|
 | [API sign-up credit](#guide-perplexity-api-welcome) | Some new accounts receive an introductory API grant. Amount varies. | Selected new API accounts only. Check Billing for an actual grant. |
+
+## More products and plans
+
+| Offer | Benefit | Eligibility |
+|---|---|---|
+| [Logitech Perplexity Pro membership](../CATALOG.md#logitech-perplexity-pro) | Six complimentary months of Perplexity Pro with a qualifying purchase. | US promotion for selected Logitech MX, Ergo or iPad keyboard products. Check account and product eligibility before buying. |
 
 ## Redemption guides
 
@@ -89,3 +95,4 @@ date: 2026-12-30
 ## Outside the current list
 
 - [Perplexity Search API](../CATALOG.md#perplexity) (no confirmed free offer)
+- [Bell Mobility Perplexity Pro offer](../CATALOG.md#bell-perplexity-pro) (paid subscription required) (pending review)

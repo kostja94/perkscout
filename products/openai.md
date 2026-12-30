@@ -9,7 +9,7 @@ date: 2026-12-30
 
 [Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
-**14 current offers** · Check eligibility and renewal terms before signing up.
+**16 current offers** · Check eligibility and renewal terms before signing up.
 
 Personal usage credits, API grants and workspace balances have separate limits. Check where the reward lands.
 
@@ -51,6 +51,13 @@ Personal usage credits, API grants and workspace balances have separate limits. 
 |---|---|---|
 | [ChatGPT Business API credits](../CATALOG.md#chatgpt-business-api) | Paid Standard and Premium seats contribute USD 20 and 100 respectively per month, pooled up to USD 500. | Workspace owner. Annual prepaid workspaces receive an annual grant capped at USD 6,000. Eligible paid plan for at least seven days. Use the same email and own the receiving API organization with billing access. Availability varies. |
 | [ChatGPT for Academic Researchers](#guide-chatgpt-academic-researchers) | Up to three Plus seats for up to 12 months on the self-service route. | Eligible faculty or postdocs at supported institutions with a relevant publication in the past three years. Approval required. |
+
+## More products and plans
+
+| Offer | Benefit | Eligibility |
+|---|---|---|
+| [Every Builder Pack OpenAI offer](../CATALOG.md#every-openai-builder-pack) | One month of ChatGPT Business for up to two seats and $1,000 in Codex credits valid for three months from redemption. | Active Every All Access members while supplies last. Requires a ChatGPT Business workspace, including eligible existing workspaces. |
+| [Amex Business Platinum ChatGPT Business credit](../CATALOG.md#amex-business-chatgpt-credit) | Up to $300 in statement credits per calendar year on qualifying ChatGPT Business purchases. | Enrolled US Business Platinum cardmembers buying at least two seats in one qualifying transaction directly from OpenAI. |
 
 ## Redemption guides
 
