@@ -87,7 +87,7 @@ date: 2026-12-30
 1. Check the account creation cutoff and exclusions. No code is required.
 2. Review Settings → Usage. The separate December reset has already expired.
 
-**Before you continue** — Normal metering resumes after the promotion. No cash balance or API credits. Applies to eligible usage limits including Claude Code. Verified Ultra has no five-hour limit.
+**Before you continue** — Normal metering resumes after the promotion. No cash balance or API credits. Applies to five-hour and weekly limits including Claude Code, weekly only for verified Ultra. Excludes Free, API and usage credits. May change or end early. The listed cutoff is January 4 at 08:00 Beijing time.
 
 <a id="guide-claude-free"></a>
 

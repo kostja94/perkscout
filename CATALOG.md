@@ -1066,14 +1066,14 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Google Custom Search JSON API
 
-- First unavailable day: 2027-01-01
+- Recheck before listing from 2027-01-01. Exact cutoff unspecified.
 - Reported allowance: 100 queries/day for existing customers only, until shutdown on 2027-01-01.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Not required.
 - Last verified: 2026-12-30.
 - Eligibility: Existing Custom Search JSON API customers only; requires a configured engine and API key.
 - Overage: Additional requests require enabling billing: $5/1K, up to 10K/day.
-- Notes: Closed to new customers. This is a legacy Programmable Search API, not Gemini grounding.
+- Notes: Closed to new customers. Google specifies January 1, 2027 for migration and service discontinuation without giving a cutoff time or time zone.
 - Official sources: [Source 1](https://developers.google.com/custom-search/v1/overview)
 
 <a id="fal"></a>
@@ -1932,15 +1932,15 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Tencent Cloud TokenHub new-user trial
 
-- First unavailable day: 2027-01-01
-- Reported allowance: Up to 1 million text-model tokens under the event through December 31, 2026. Claimed quotas last one year.
+- Recheck before listing from 2027-01-01. Exact cutoff unspecified.
+- Reported allowance: Mainland campaign through December 31, 2026. The Chinese guide lists 1 million tokens per language model, valid for one year from claim.
 - Reported offer type: One-time trial
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-12-21.
-- Eligibility: Claim the new-user trial in Model Square. First use can claim eligible models automatically. Check the main account's shared balance before summing model grants.
+- Last verified: 2026-12-30.
+- Eligibility: Once per account per model. Check the shared main-account balance before assuming quotas add up.
 - Overage: Without postpaid billing, service stops at exhaustion. With postpaid enabled, subsequent use is billed.
-- Notes: The campaign claim deadline and the validity of an issued grant are separate.
-- Official sources: [Source 1](https://cloud.tencent.com/document/product/1823/130053)
+- Notes: The campaign may continue or change. No precise cutoff is specified. The international promotion lists 90 days. Cross-market applicability is pending verification. Check the expiry in your own console.
+- Official sources: [Source 1](https://cloud.tencent.com/document/product/1823/130053), [Source 2](https://indonesia.tencentcloud.com/act/pro/tokenhub)
 
 <a id="aliyun-model-studio"></a>
 
@@ -2369,7 +2369,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Last verified: 2026-12-30.
 - Eligibility: Eligible Pro, Max and Ultra accounts or Team and qualifying seat-based Enterprise organizations created before 21 December 2026 at 10 am Pacific. Exclusions apply.
 - Overage: Normal metering resumes after the promotion. No cash balance or API credits.
-- Notes: Applies to eligible usage limits including Claude Code. Verified Ultra has no five-hour limit.
+- Notes: Applies to five-hour and weekly limits including Claude Code, weekly only for verified Ultra. Excludes Free, API and usage credits. May change or end early. The listed cutoff is January 4 at 08:00 Beijing time.
 - Official sources: [Source 1](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
 
 <a id="claude-free"></a>

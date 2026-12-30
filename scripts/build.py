@@ -94,7 +94,7 @@ def validate(rows):
         if r['status'] == 'pending':
             assert r['checked_on'] is None, f"Pending offer needs a null review date: {r['id']}"
         if 'deadline_type' in r:
-            assert r['deadline_type'] == 'activation' and 'ends_on' in r
+            assert r['deadline_type'] in ('activation', 'review') and 'ends_on' in r
         if 'ends_on' in r:
             date.fromisoformat(r['ends_on'])
         if r['status'] == 'verified':
@@ -409,7 +409,9 @@ def render(rows):
             label = {'not-free': 'No confirmed free offer — excluded from the free catalog.',
                      'retired': 'Retired — unavailable as a current API offer.'}.get(r['status'],
                      'Pending review — not a confirmed current free offer.')
-            if expired:
+            if expired and r.get('deadline_type'):
+                label = 'Published window has passed. Pending review for any extension.'
+            elif expired:
                 label = f'Expired — unavailable since {r["ends_on"]}. Archived for reference.'
             result += [f'**{label}**', '']
             if 'report' in r:
@@ -424,6 +426,8 @@ def render(rows):
             if r.get('deadline_type') == 'activation':
                 last = date.fromisoformat(r['ends_on']) - timedelta(days=1)
                 result.append(f'- Activation deadline: {last}. Check your account for subscription expiry.')
+            elif r.get('deadline_type') == 'review':
+                result.append(f'- Recheck before listing from {r["ends_on"]}. Exact cutoff unspecified.')
             else:
                 result.append(f'- First unavailable day: {r["ends_on"]}')
         for route, metering in r.get('routes', {}).items():

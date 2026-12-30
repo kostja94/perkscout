@@ -18,6 +18,9 @@ class CatalogTests(unittest.TestCase):
         if trial['status'] == 'pending':
             self.assertNotIn('ends_on', trial)
             self.assertFalse(build.site_snapshot([trial])['rows'])
+        past = dict(by_id['tencent-tokenhub'], ends_on=date.today().isoformat())
+        self.assertFalse(build.site_snapshot([past])['rows'])
+        self.assertIn('Pending review for any extension', build.render([past if r['id'] == past['id'] else r for r in rows]).split('<a id="tencent-tokenhub"></a>')[1].split('### ', 2)[1])
         chase = dict(by_id['chase-reserve-apple'], checked_on=date.today().isoformat(),
                      ends_on=(date.today() + timedelta(days=3)).isoformat())
         page = build.collection_page([chase], 'limited')
