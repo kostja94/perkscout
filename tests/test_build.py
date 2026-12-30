@@ -11,6 +11,66 @@ from scripts import build
 
 
 class CatalogTests(unittest.TestCase):
+    def test_personal_referrals_and_home(self):
+        rows = json.loads((build.ROOT / 'data/resources.json').read_text(encoding='utf-8'))
+        row = next(r for r in rows if r['id'] == 'lovable-referral')
+        row.update(checked_on=date.today().isoformat(), status='verified')
+        home = build.render_home(rows)
+        self.assertTrue(home.startswith('# PerkScout: Free APIs, AI Credits & Subscription Perks\n'))
+        self.assertIn('products/referrals.md', home)
+        page = build.render_referrals(rows)
+        for value in ('my personal referral links', 'Your reward', 'My reward', row['referral'], row['sources'][0]):
+            self.assertIn(value, page)
+        row['ends_on'] = date.today().isoformat()
+        self.assertNotIn(row['referral'], build.render_referrals(rows))
+        with self.assertRaises(AssertionError):
+            build.validate([dict(row, referral='https://lovable.dev.example.com/invite/abc')])
+
+    def test_product_pass_coverage_and_history(self):
+        rows = self.query('--provider', "Lenny's Newsletter", '--status', 'all')
+        partners = [row for row in rows if 'pass_tier' in row]
+        self.assertEqual(len(partners), len({r['beneficiary'] for r in partners}))
+        brands = {r['beneficiary'] for r in partners}
+        self.assertTrue({'Warp', 'X', 'Google', 'OpenRouter', 'Fin', 'Stripe'} <= brands)
+        for r in rows:
+            if r['status'] == 'verified':
+                r['checked_on'] = date.today().isoformat()
+        page = build.render_hub(rows, "Lenny's Newsletter")
+        visible = page.split('## Outside the current list')[0]
+        self.assertNotIn('lenny-warp', visible)
+        self.assertNotIn('lenny-x)', visible)
+        self.assertIn('lenny-warp', page)
+        self.assertIn('lenny-x)', page)
+        self.assertIn('lenny-openrouter', visible)
+        self.assertEqual(page.count('current offers'), 0)
+        self.assertIn('current partner offers', page)
+
+    def test_product_logo_credits_and_navigation(self):
+        import hashlib
+        logos = build.ROOT / 'products/logos'
+        icons = json.loads((logos / 'sources.json').read_text(encoding='utf-8'))['icons']
+        home = build.render_home([self.row])
+        self.assertEqual({i['file'] for i in icons}, {v + '.svg' for v in build.LOGOS.values()})
+        for item in icons:
+            data = (logos / item['file']).read_text(encoding='utf-8').encode('utf-8')
+            self.assertEqual(hashlib.sha256(data).hexdigest(), item['sha256'])
+            self.assertIn('products/logos/' + item['file'], home)
+        for slug in build.HUBS.values():
+            self.assertIn(f'products/{slug}.md', home)
+
+    def test_product_and_partner_queries(self):
+        for brand, expected in [('Claude', 'claude-oss'), ('Cursor', 'cursor-build-free'),
+                                ('Perplexity', 'perplexity-hp'), ('GitHub', 'copilot-student'),
+                                ('Fin', 'lenny-fin')]:
+            rows = self.query('--brand', brand, '--status', 'all')
+            self.assertIn(expected, {r['id'] for r in rows})
+
+    def test_directories_drop_due_guides(self):
+        row = dict(self.row, provider='GitHub', entry='https://example.org', steps=['Go'],
+                   ends_on=date.today().isoformat(), id='due-guide')
+        self.assertNotIn('due-guide', build.render_directory([row]))
+        self.assertNotIn('guide-due-guide', build.render_hub([row], 'GitHub'))
+
     def test_partner_appears_once_per_brand(self):
         for brand in ('Google', "Lenny's Newsletter"):
             rows = self.query('--brand', brand, '--status', 'all')

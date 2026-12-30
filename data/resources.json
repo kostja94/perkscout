@@ -1925,6 +1925,14 @@
   },
   {
     "id": "claude-individual-api",
+    "section": "api",
+    "entry": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
+    "illustration": ["Check plan", "Choose org", "Verify grant"],
+    "steps": [
+      "After seven days on an eligible plan, open Claude → Settings → Billing and find the monthly API benefit.",
+      "Select the intended Claude Console organization. Verify your role and organization before linking.",
+      "Open Console → Billing to check the grant amount and expiry. Review auto-reload before starting API jobs."
+    ],
     "name": "Claude Max and Ultra API credits",
     "categories": [
       "llm",
@@ -1948,6 +1956,12 @@
   },
   {
     "id": "claude-team-api",
+    "section": "teams",
+    "entry": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
+    "steps": [
+      "As a Team Owner or Primary Owner, open Organization settings → Billing after the eligibility wait.",
+      "Select the intended Console organization and verify the shared grant and expiry on its Billing page."
+    ],
     "name": "Claude Team API credits",
     "categories": [
       "llm",
@@ -2022,20 +2036,41 @@
       "developer-tools"
     ],
     "offer": "application",
-    "allowance": "An inviter can earn up to 400 general workspace credits per qualifying referral. A new invitee receives 10 build-and-chat credits at signup.",
+    "allowance": "10 build-and-chat credits when you sign up through my link.",
     "registration": "required",
     "credit_card": "unknown",
-    "eligibility": "The new user must sign up through the workspace invite link. Their first paid plan must include at least 100 monthly credits and their first month must be paid. Later upgrades cannot qualify an initially ineligible referral.",
+    "eligibility": "Your signup bonus does not require a purchase. My workspace only qualifies if your first paid plan includes at least 100 monthly credits and the first month is paid. A later upgrade cannot fix an ineligible first plan.",
     "overage": "After the referral award is used or expires, ordinary workspace plan limits and billing apply.",
-    "notes": "Monthly payments earn the inviter 100 credits on the first qualifying payment and 25 on each later qualifying payment up to the cap. Annual payment grants the remaining entitlement immediately. Each reward expires 12 months after issue. The invitee bonus covers building and chatting only.",
+    "notes": "Up to 400 workspace credits. The first qualifying monthly payment earns 100, then each qualifying renewal earns 25. Annual payment releases the remaining balance. Rewards expire after 12 months.",
     "sources": [
+      "https://lovable.dev/",
       "https://docs.lovable.dev/introduction/referral-program"
     ],
     "status": "verified",
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-30",
+    "review_days": 14,
+    "referral": "https://lovable.dev/invite/IDYLXTO",
+    "entry": "https://docs.lovable.dev/introduction/referral-program",
+    "steps": [
+      "Open my invitation before creating your Lovable account.",
+      "Sign up and open your new workspace.",
+      "Check your build-and-chat balance for the 10 bonus credits."
+    ],
+    "illustration": [
+      "Open invite",
+      "Sign up",
+      "Check credits"
+    ]
   },
   {
     "id": "grok-bot-build",
+    "beneficiary": "Cursor",
+    "section": "personal",
+    "entry": "https://grok.com/help/grok-bot/plans",
+    "steps": [
+      "Check your existing paid Build plan before changing accounts. A new X subscription is unnecessary for eligible users.",
+      "Sign in to Grok Bot with the same Build account. Confirm the weekly allowance before enabling paid overages."
+    ],
     "name": "Grok Bot with legacy Cursor / Grok Build",
     "categories": [
       "developer-tools",
@@ -3121,7 +3156,7 @@
     "credit_card": "unknown",
     "eligibility": "Eligible Annual and Insider subscriptions. Listening to the podcast or holding a regular monthly plan does not qualify.",
     "overage": "Check each partner’s billing terms. Cancel the newsletter in Substack. Losing eligibility may revoke benefits.",
-    "notes": "Offer values are estimates. Availability can change before redemption.",
+    "notes": "Codes can run out. Once access begins or an offer is claimed, refunds are generally excluded subject to applicable law. Check eligibility before accessing the pass.",
     "sources": [
       "https://www.lennysproductpass.com/",
       "https://www.lennysproductpass.com/terms"
@@ -3148,6 +3183,7 @@
   },
   {
     "id": "lenny-google-ai-pro",
+    "pass_tier": "insider",
     "name": "Product Pass Insider → Google AI Pro",
     "categories": [
       "subscription-perks"
@@ -3178,6 +3214,7 @@
   },
   {
     "id": "lenny-openrouter",
+    "pass_tier": "insider",
     "name": "Product Pass Insider → OpenRouter",
     "categories": [
       "subscription-perks"
@@ -3232,5 +3269,1648 @@
       "Check reward terms in Muse before using a code."
     ],
     "report": "https://unwire.hk/2026/12/11/taobao-meta-muse-invite-token-service/ai/"
+  },
+  {
+    "id": "claude-oss",
+    "name": "Claude for Open Source",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Six months of Claude Ultra for approved contributors.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered.",
+    "overage": "Previous paid plan resumes at its prior rate unless canceled. Otherwise access returns to Free.",
+    "notes": "Approval is discretionary. This is Claude account access, separate from an API grant.",
+    "sources": [
+      "https://claude.com/contact-sales/claude-for-oss"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Anthropic",
+    "product": "Claude",
+    "section": "personal",
+    "entry": "https://claude.com/contact-sales/claude-for-oss",
+    "steps": [
+      "Choose a qualifying route on the official application, such as package adoption or accepted contributions.",
+      "Link the public projects and show your impact with releases, dependency counts or merged pull requests.",
+      "Apply and wait for approval. Check your subscription and reminder email before the six months end."
+    ],
+    "illustration": [
+      "Check criteria",
+      "Show impact",
+      "Apply"
+    ]
+  },
+  {
+    "id": "claude-holiday-2026",
+    "name": "Claude holiday usage boost",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "Included usage counts at half rate until 3 January 2027 at 4 pm Pacific time.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Eligible Pro, Max and Ultra accounts or Team and qualifying seat-based Enterprise organizations created before 21 December 2026 at 10 am Pacific. Exclusions apply.",
+    "overage": "Normal metering resumes after the promotion. No cash balance or API credits.",
+    "notes": "Applies to eligible usage limits including Claude Code. Verified Ultra has no five-hour limit.",
+    "sources": [
+      "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Anthropic",
+    "product": "Claude",
+    "section": "personal",
+    "entry": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+    "steps": [
+      "Check the account creation cutoff and exclusions. No code is required.",
+      "Review Settings → Usage. The separate December reset has already expired."
+    ],
+    "ends_on": "2027-01-04"
+  },
+  {
+    "id": "claude-free",
+    "name": "Claude Free",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "ongoing",
+    "allowance": "Limited web search, file creation, code execution and chat on a free account.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Supported regions. Usage is limited by session and week.",
+    "overage": "Wait for the relevant limit to reset or choose a paid plan.",
+    "notes": "No Claude API grant included in this listing.",
+    "sources": [
+      "https://claude.com/pricing"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Anthropic",
+    "product": "Claude",
+    "section": "personal",
+    "entry": "https://claude.com/pricing",
+    "steps": [
+      "Choose Free on the pricing page.",
+      "Sign in to Claude and check remaining usage before starting long tasks."
+    ]
+  },
+  {
+    "id": "claude-nonprofit",
+    "name": "Claude for Nonprofits",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "discount",
+    "allowance": "Eligible low- and middle-income markets can qualify for standard Team seats at USD 3 per user per month.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Verified nonprofit organizations. Team plans start at two members.",
+    "overage": "Paid discount. Check local seat quotes and billing terms before enrolling.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://claude.com/resources/articles/expanding-claude-for-nonprofits"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Anthropic",
+    "product": "Claude Team",
+    "section": "teams",
+    "entry": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
+    "steps": [
+      "Follow the nonprofit program link and verify your organization.",
+      "Check the country, seat minimum and quoted price before purchasing."
+    ]
+  },
+  {
+    "id": "claude-startup-vc",
+    "name": "Partner VC startup grants",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Up to USD 100,000 in additional Claude API credits through a participating investor.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Startups backed by a VC in the partner network. Eligibility and grant size vary.",
+    "overage": "Check the award expiry and Console billing settings before consuming the grant.",
+    "notes": "The general startup cohort is full. This separate route goes through a participating VC.",
+    "sources": [
+      "https://claude.com/programs/startups"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Anthropic",
+    "product": "Claude Platform",
+    "section": "api",
+    "entry": "https://claude.com/programs/startups",
+    "steps": [
+      "Confirm your investor participates. Ask the VC about its credit application.",
+      "Check the grant in the receiving Console organization. Third-party clouds are excluded."
+    ],
+    "review_days": 14
+  },
+  {
+    "id": "github-student-pack",
+    "name": "GitHub Student Developer Pack",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "A collection of partner benefits with individual redemption rules.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Verified students enrolled at eligible educational institutions.",
+    "overage": "Each partner sets renewal prices, expiration and eligibility.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://education.github.com/pack",
+      "https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "GitHub Education",
+    "section": "personal",
+    "entry": "https://github.com/settings/education/benefits",
+    "steps": [
+      "Sign in to your own GitHub account and open Education benefits.",
+      "Start the student application and submit the requested school evidence directly to GitHub.",
+      "After approval, open the Student Developer Pack. Check each partner’s restrictions before redeeming.",
+      "Confirm each activation and renewal date at the partner. GitHub approval alone does not activate partner plans."
+    ],
+    "illustration": [
+      "Sign in",
+      "Verify school",
+      "Pick offers",
+      "Check renewal"
+    ]
+  },
+  {
+    "id": "copilot-student",
+    "name": "Copilot Student",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Free Copilot Student features while verified.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "GitHub Education student verification required.",
+    "overage": "Check plan status and usage limits when your student status changes.",
+    "notes": "Separate from the teacher and maintainer Copilot Pro route.",
+    "sources": [
+      "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students",
+      "https://docs.github.com/en/copilot/get-started/plans"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "GitHub Copilot",
+    "section": "personal",
+    "entry": "https://github.com/settings/education/benefits",
+    "steps": [
+      "Open Education benefits and complete student verification.",
+      "Find free developer resources and select Learn more. Activate Copilot Student and save policy choices."
+    ]
+  },
+  {
+    "id": "copilot-pro-community",
+    "name": "Copilot Pro for teachers and maintainers",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Copilot Pro at no charge while eligible.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Verified teachers or qualifying maintainers of popular open-source repositories. GitHub reviews eligibility monthly.",
+    "overage": "Review your plan if eligibility lapses. Copilot Free remains an option.",
+    "notes": "Maintaining a public repository does not guarantee approval.",
+    "sources": [
+      "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "GitHub Copilot",
+    "section": "personal",
+    "entry": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+    "steps": [
+      "Open your profile → Copilot settings. Look for eligibility for free Pro access.",
+      "Select Get access to GitHub Copilot if offered. Configure the policies and save."
+    ]
+  },
+  {
+    "id": "copilot-free",
+    "name": "Copilot Free",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "Up to 2,000 inline completions per month. Chat features have separate limits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Individual GitHub accounts eligible for the Free plan.",
+    "overage": "Wait for refresh or review paid plan options.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://docs.github.com/en/copilot/get-started/plans"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "GitHub Copilot",
+    "section": "personal",
+    "entry": "https://docs.github.com/en/copilot/get-started/plans",
+    "steps": [
+      "Choose Copilot Free and sign in to the supported editor with your GitHub account.",
+      "Check the selected plan and the completion counter."
+    ]
+  },
+  {
+    "id": "github-codespaces",
+    "name": "Personal Codespaces allowance",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "Free includes 120 core-hours and 15 GB-month. Pro and verified students receive 180 core-hours and 20 GB-month monthly.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Personal account responsible for the codespace. Organization billing is separate.",
+    "overage": "Additional usage may be charged when paid billing is enabled. Stored environments can still consume storage when stopped.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+      "https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "Codespaces",
+    "section": "personal",
+    "entry": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+    "steps": [
+      "Check the billing owner and monthly allowance.",
+      "Choose the core count. Two cores use two core-hours per hour.",
+      "Stop idle environments and review storage and spending controls."
+    ],
+    "illustration": [
+      "Check owner",
+      "Choose cores",
+      "Track storage"
+    ]
+  },
+  {
+    "id": "github-actions",
+    "name": "Actions compute and artifact storage",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "recurring",
+    "allowance": "Free includes USD 12 of monthly compute and 500 MB artifact storage. Pro includes USD 18 and 1 GB.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Standard hosted runners on public repositories do not draw down included compute. Runner type matters.",
+    "overage": "Paid usage may continue after the allowance. Check budgets and storage retention.",
+    "notes": "Compute value varies by runner rate. This allowance cannot be spent on other services.",
+    "sources": [
+      "https://docs.github.com/en/billing/concepts/product-billing/github-actions"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "GitHub Actions",
+    "section": "personal",
+    "entry": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "steps": [
+      "Confirm which account pays and check the runner class.",
+      "Review compute consumption and artifact retention in billing."
+    ]
+  },
+  {
+    "id": "github-nonprofit",
+    "name": "GitHub for Nonprofits",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Free GitHub Team or 25% off Enterprise Cloud.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Verified nonprofit organizations.",
+    "overage": "Enterprise Cloud remains a paid plan. Check the quote before switching.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://docs.github.com/en/nonprofit/quickstart"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "GitHub",
+    "product": "GitHub for Nonprofits",
+    "section": "teams",
+    "entry": "https://docs.github.com/en/nonprofit/quickstart",
+    "steps": [
+      "Sign in with an account authorized to manage the organization.",
+      "Use the nonprofit portal to verify eligibility. Review the two alternatives before selecting one."
+    ]
+  },
+  {
+    "id": "cursor-build-free",
+    "name": "Cursor / Grok Build Free",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "ongoing",
+    "allowance": "Limited Agent, Chat and Tab use with first-party Grok and Composer models.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Free tier for new users. Legacy Hobby has equivalent Build access.",
+    "overage": "Wait for the allowance to reset or review upgrade prices.",
+    "notes": "No paid migration is required for this free route.",
+    "sources": [
+      "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "https://docs.grok.com/x-subscription/unify-accounts"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "xAI",
+    "product": "Grok Build",
+    "section": "personal",
+    "entry": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+    "steps": [
+      "Check whether your account shows a legacy plan or the current X Subscription.",
+      "For a new account, select Free. On an existing Hobby account, keep your current plan to retain the free route.",
+      "Use a first-party model and verify plan usage. Switching a legacy subscription is permanent."
+    ],
+    "beneficiary": "Cursor",
+    "routes": {
+      "Cursor": "Grok Build Free and legacy Hobby."
+    },
+    "illustration": [
+      "Check plan",
+      "Choose Free",
+      "Check usage"
+    ]
+  },
+  {
+    "id": "cursor-campus",
+    "name": "Campus promotions",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Occasional campus or online event promotions. No fixed free Pro term confirmed.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Event-specific. The student page lists no universal annual upgrade.",
+    "overage": "Check the offer shown at the event.",
+    "notes": "Check the terms on your account before accepting.",
+    "sources": [
+      "https://cursor.com/students"
+    ],
+    "status": "pending",
+    "checked_on": null,
+    "provider": "Cursor",
+    "product": "Cursor",
+    "section": "targeted",
+    "entry": "https://cursor.com/students",
+    "steps": [
+      "Check the campus page for a dated event."
+    ]
+  },
+  {
+    "id": "perplexity-hp",
+    "name": "HP Windows device offer",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "30 days of Pro plus 1,000 Computer credits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "New subscribers on eligible HP Windows devices. One redemption per device by 31 March 2027.",
+    "overage": "Renews at the standard Pro price after 30 days. Review renewal before confirming.",
+    "notes": "The device code cannot be entered on the web. Computer credits are separate from API billing.",
+    "sources": [
+      "https://www.perplexity.ai/en-GB/hub/partnerships-hp-consumer"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Perplexity",
+    "product": "Perplexity Pro",
+    "section": "partners",
+    "entry": "https://www.perplexity.ai/en-GB/hub/partnerships-hp-consumer",
+    "steps": [
+      "Install Perplexity Computer for Windows from the official HP offer page on the qualifying device.",
+      "Sign in and open Settings → Account → Redeem Code. Enter PERPLEXITYHP in the app.",
+      "Allow the eligibility check. Continue in the browser using the same account and confirm the first month costs zero.",
+      "Return to the app to check Pro and the bonus. Record the renewal date."
+    ],
+    "illustration": [
+      "Get the app",
+      "Enter code",
+      "Verify HP",
+      "Check Pro"
+    ],
+    "ends_on": "2027-04-01",
+    "review_days": 14
+  },
+  {
+    "id": "perplexity-education",
+    "name": "Education Pro",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "discount",
+    "allowance": "Discounted Pro for USD 10 per month, with a lower monthly equivalent on annual billing.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Students and educators verified via SheerID. Web checkout only.",
+    "overage": "Paid subscription. Check renewal price and re-verification requirements.",
+    "notes": "No automatic discount on Apple, Google Play or PayPal invoices.",
+    "sources": [
+      "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Perplexity",
+    "product": "Education Pro",
+    "section": "personal",
+    "entry": "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro",
+    "steps": [
+      "Sign in on the website. For a PayPal or mobile subscription, wait until the old subscription ends before switching.",
+      "Open Upgrade → Education and choose the correct student or faculty verification flow.",
+      "Verify through SheerID. Check the billing interval and discounted total before confirming."
+    ],
+    "illustration": [
+      "Check billing",
+      "Select role",
+      "Verify rate"
+    ]
+  },
+  {
+    "id": "perplexity-api-welcome",
+    "name": "API sign-up credit",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "trial",
+    "allowance": "Some new accounts receive an introductory API grant. Amount varies.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Selected new API accounts only. Check Billing for an actual grant.",
+    "overage": "Expires 60 days after issue. Paid balance is consumed next.",
+    "notes": "Pro and Max subscriptions do not include API credits.",
+    "sources": [
+      "https://docs.perplexity.ai/docs/getting-started/projects"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Perplexity",
+    "product": "API Platform",
+    "section": "api",
+    "entry": "https://docs.perplexity.ai/docs/getting-started/projects",
+    "steps": [
+      "Open Billing on the API platform. Confirm the grant before testing and review automatic purchases.",
+      "Check endpoint eligibility. Agent API, Orchestrator API and batch creation require purchased credits."
+    ],
+    "review_days": 14
+  },
+  {
+    "id": "perplexity-standard",
+    "name": "Standard search",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "ongoing",
+    "allowance": "Basic searches and limited Pro Searches.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Free Standard plan.",
+    "overage": "Check remaining access before upgrading.",
+    "notes": "Consumer searches do not include Search API calls.",
+    "sources": [
+      "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Perplexity",
+    "product": "Perplexity",
+    "section": "personal",
+    "entry": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+    "steps": [
+      "Use the Standard tier and inspect the account limits before starting a Pro Search."
+    ]
+  },
+  {
+    "id": "perplexity-airtel",
+    "name": "Airtel India promotion",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "none",
+    "allowance": "Former 12-month Pro offer.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Previously available to qualifying Airtel customers in India.",
+    "overage": "New redemptions ended on 16 January 2026.",
+    "notes": "Historical listing only.",
+    "sources": [
+      "https://www.perplexity.ai/help-center/en/articles/11842322-perplexity-pro-airtel-promo"
+    ],
+    "status": "retired",
+    "checked_on": "2026-12-30",
+    "provider": "Perplexity",
+    "product": "Perplexity Pro",
+    "section": "partners",
+    "entry": "https://www.perplexity.ai/help-center/en/articles/11842322-perplexity-pro-airtel-promo",
+    "steps": [
+      "Check existing subscriptions in billing."
+    ],
+    "ends_on": "2026-01-17"
+  },
+  {
+    "id": "lenny-elevenlabs",
+    "name": "ElevenLabs · Creator",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Creator.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Marked expiring soon. No public cutoff shown. Check voice and generation quotas before starting a project.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Creator",
+    "beneficiary": "ElevenLabs",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 3
+  },
+  {
+    "id": "lenny-gamma",
+    "name": "Gamma · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Choose the workspace where presentations should be upgraded.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Gamma",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-higgsfield",
+    "name": "Higgsfield · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the monthly generation allowance in your creative workspace.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Higgsfield",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-lovable",
+    "name": "Lovable · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Choose the intended workspace and check credit renewal before generating.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Lovable",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-mercury",
+    "name": "Mercury · Personal",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "Two years of Personal membership.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "The offer covers membership. Account approval and banking eligibility are separate.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Personal",
+    "beneficiary": "Mercury",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7,
+    "steps": [
+      "Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.",
+      "The offer covers membership. Account approval and banking eligibility are separate.",
+      "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
+    ],
+    "entry": "https://www.lennysproductpass.com/",
+    "illustration": [
+      "Check access",
+      "Review terms",
+      "Confirm offer"
+    ]
+  },
+  {
+    "id": "lenny-n8n",
+    "name": "n8n · Cloud Starter",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Cloud Starter.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Use a cloud workspace and review workflow execution limits.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Cloud Starter",
+    "beneficiary": "n8n",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-pangram",
+    "name": "Pangram · Professional",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Professional.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check document and seat limits in the upgraded account.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Professional",
+    "beneficiary": "Pangram",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-replit",
+    "name": "Replit · Core",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Core.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Review deployment and usage billing before running a public app.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Core",
+    "beneficiary": "Replit",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-resend",
+    "name": "Resend · Transactional Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Transactional Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Verify the sending workspace and volume caps before enabling production mail.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Transactional Pro",
+    "beneficiary": "Resend",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-runway",
+    "name": "Runway · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Marked expiring soon. No public cutoff shown. Confirm the team and inspect generation limits before rendering.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Runway",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 3
+  },
+  {
+    "id": "lenny-stripe",
+    "name": "Stripe · Stripe Atlas",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "discount",
+    "allowance": "40% off Stripe Atlas incorporation.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Review the final formation fee and ongoing obligations before proceeding.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Stripe Atlas",
+    "beneficiary": "Stripe",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7,
+    "steps": [
+      "Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.",
+      "Review the final formation fee and ongoing obligations before proceeding.",
+      "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
+    ],
+    "entry": "https://www.lennysproductpass.com/",
+    "illustration": [
+      "Check access",
+      "Review terms",
+      "Confirm offer"
+    ]
+  },
+  {
+    "id": "lenny-x",
+    "name": "X · The X Subscription",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of The X Subscription.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Insider only. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Announced for Insider but absent from the latest public product cards. No separate Cursor plan confirmed.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow"
+    ],
+    "status": "pending",
+    "checked_on": null,
+    "provider": "Lenny's Newsletter",
+    "product": "The X Subscription",
+    "beneficiary": "X",
+    "section": "partners",
+    "pass_tier": "insider",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-brain-fm",
+    "name": "Brain.fm",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Brain.fm.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Use the account where you want the listening subscription.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Brain.fm",
+    "beneficiary": "Brain.fm",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-customer-io",
+    "name": "Customer.io · Essentials",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Essentials.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check contact and sending limits before importing a list.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Essentials",
+    "beneficiary": "Customer.io",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-fin",
+    "name": "Fin · Fin AI Agent and Fin Advanced",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year with five seats and USD 100 per month in AI outcome credits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the seat count and monthly outcome budget before turning on live automation.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Fin AI Agent and Fin Advanced",
+    "beneficiary": "Fin",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7,
+    "steps": [
+      "Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.",
+      "Check the seat count and monthly outcome budget before turning on live automation.",
+      "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
+    ],
+    "entry": "https://www.lennysproductpass.com/",
+    "illustration": [
+      "Check access",
+      "Review terms",
+      "Confirm offer"
+    ]
+  },
+  {
+    "id": "lenny-framer",
+    "name": "Framer · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Confirm the site receiving the Pro upgrade before publishing.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Framer",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-granola",
+    "name": "Granola · Business",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Business for 10 seats.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the destination workspace before inviting teammates.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Business",
+    "beneficiary": "Granola",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-jam",
+    "name": "Jam · Team",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Team for 10 seats.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the number of included seats before assigning access.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Team",
+    "beneficiary": "Jam",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-langsmith",
+    "name": "LangSmith · Plus",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Plus delivered as credits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check that credits appear in the intended organization. A prior announcement flagged a temporary pause.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Plus",
+    "beneficiary": "LangSmith",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-linear",
+    "name": "Linear · Business",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Business for five seats.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Apply to the intended workspace and check the charge for additional members.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Business",
+    "beneficiary": "Linear",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-magic-patterns",
+    "name": "Magic Patterns · Starter",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Starter.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Verify the plan on the account that owns your projects.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Starter",
+    "beneficiary": "Magic Patterns",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-manus",
+    "name": "Manus",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "4,000 credits each month for one year.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the monthly balance after redemption and before running agents.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Manus",
+    "beneficiary": "Manus",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7,
+    "steps": [
+      "Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.",
+      "Check the monthly balance after redemption and before running agents.",
+      "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
+    ],
+    "entry": "https://www.lennysproductpass.com/",
+    "illustration": [
+      "Check access",
+      "Review terms",
+      "Confirm offer"
+    ]
+  },
+  {
+    "id": "lenny-mobbin",
+    "name": "Mobbin · Team",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Team for 10 seats.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Confirm team size before provisioning seats.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Team",
+    "beneficiary": "Mobbin",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-notion",
+    "name": "Notion · Business",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Business.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check workspace membership and seat billing before upgrading.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Business",
+    "beneficiary": "Notion",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-ploy",
+    "name": "Ploy · Starter",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Starter.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the destination site before connecting a domain.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Starter",
+    "beneficiary": "Ploy",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-posthog",
+    "name": "PostHog · Scale",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Scale with doubled monthly limits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Confirm the doubled thresholds and spending caps before sending events.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Scale",
+    "beneficiary": "PostHog",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7,
+    "steps": [
+      "Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.",
+      "Confirm the doubled thresholds and spending caps before sending events.",
+      "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
+    ],
+    "entry": "https://www.lennysproductpass.com/",
+    "illustration": [
+      "Check access",
+      "Review terms",
+      "Confirm offer"
+    ]
+  },
+  {
+    "id": "lenny-railway",
+    "name": "Railway · Hobby",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Hobby.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Review resource billing before deploying services.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Hobby",
+    "beneficiary": "Railway",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-readwise",
+    "name": "Readwise · Readwise and Reader",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Readwise and Reader.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check both reading and highlight access under the same login.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Readwise and Reader",
+    "beneficiary": "Readwise",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-sentry",
+    "name": "Sentry · Team",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Team delivered as credits.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the organization credit balance and event budget before sending errors.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Team",
+    "beneficiary": "Sentry",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7,
+    "steps": [
+      "Use the paid newsletter email to open Product Pass. Check the partner’s account restrictions before claiming.",
+      "Check the organization credit balance and event budget before sending errors.",
+      "Redeem through the partner link and verify the price, duration and remaining usage before proceeding."
+    ],
+    "entry": "https://www.lennysproductpass.com/",
+    "illustration": [
+      "Check access",
+      "Review terms",
+      "Confirm offer"
+    ]
+  },
+  {
+    "id": "lenny-supercut",
+    "name": "Supercut · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro for 10 seats.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Confirm included seats before inviting collaborators.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Supercut",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-textexpander",
+    "name": "TextExpander · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro for up to five users.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the included user count before adding team members.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "TextExpander",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-waking-up",
+    "name": "Waking Up",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Waking Up.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Check the subscription expiry in the receiving account.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms",
+      "https://www.lennysnewsletter.com/p/productpass-summer2026launch"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Waking Up",
+    "beneficiary": "Waking Up",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "lenny-warp",
+    "name": "Warp · Build",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "none",
+    "allowance": "One year of Build.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Deadline passed.",
+    "notes": "The listing still shows a 30 November 2026 redemption deadline.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "retired",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Build",
+    "beneficiary": "Warp",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7,
+    "ends_on": "2026-12-01"
+  },
+  {
+    "id": "lenny-wispr-flow",
+    "name": "Wispr Flow · Pro",
+    "categories": [
+      "subscription-perks"
+    ],
+    "offer": "application",
+    "allowance": "One year of Pro.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Annual + Insider. Partner restrictions and remaining codes vary.",
+    "overage": "Check renewal pricing and any usage charges at the partner before activation.",
+    "notes": "Verify Pro status in the desktop app with the same login.",
+    "sources": [
+      "https://www.lennysproductpass.com/",
+      "https://www.lennysproductpass.com/terms"
+    ],
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "provider": "Lenny's Newsletter",
+    "product": "Pro",
+    "beneficiary": "Wispr Flow",
+    "section": "partners",
+    "pass_tier": "both",
+    "review_days": 7
+  },
+  {
+    "id": "pollo-ai-referral",
+    "name": "Pollo AI referral rewards",
+    "provider": "Pollo AI",
+    "product": "Pollo AI",
+    "categories": [
+      "multimodal"
+    ],
+    "offer": "application",
+    "allowance": "50 credits for signing up through my link.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Check that the invitation shows 50 credits before creating your account. Output costs vary by model.",
+    "overage": "Check plan limits and pricing before using more than the included credits.",
+    "notes": "An unconfirmed amount. The current invitation shows your bonus only.",
+    "sources": [
+      "https://pollo.ai/"
+    ],
+    "referral": "https://pollo.ai/invitation-landing?invite_code=JMmDZs",
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "review_days": 14
+  },
+  {
+    "id": "suno-referral",
+    "name": "Suno referral rewards",
+    "provider": "Suno",
+    "product": "Suno",
+    "categories": [
+      "multimodal"
+    ],
+    "offer": "application",
+    "allowance": "250 credits after creating 10 songs.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Join through my invitation as a new user and create 10 songs. Signing up alone does not trigger the bonus.",
+    "overage": "Check plan limits and pricing before using more than the included credits.",
+    "notes": "250 credits when you complete the same milestone.",
+    "sources": [
+      "https://suno.com/"
+    ],
+    "referral": "https://suno.com/invite/@contemplativecrowd744",
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "review_days": 14
+  },
+  {
+    "id": "cutout-pro-referral",
+    "name": "Cutout.Pro referral rewards",
+    "provider": "Cutout.Pro",
+    "product": "Cutout.Pro",
+    "categories": [
+      "multimodal"
+    ],
+    "offer": "application",
+    "allowance": "Extra credits. The pricing page does not specify how many.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Register through my link. The 5 credits on the standard free plan are separate from the invitation bonus.",
+    "overage": "Check plan limits and pricing before using more than the included credits.",
+    "notes": "5 credits for a successful referral.",
+    "sources": [
+      "https://www.cutout.pro/image-pricing"
+    ],
+    "referral": "https://www.cutout.pro?vsource=cutout_share-1370384",
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "review_days": 14
+  },
+  {
+    "id": "promeai-referral",
+    "name": "PromeAI referral rewards",
+    "provider": "PromeAI",
+    "product": "PromeAI",
+    "categories": [
+      "multimodal"
+    ],
+    "offer": "application",
+    "allowance": "10 coins on signup.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Create a new account with my link. The program lists a daily limit of 100 coins. Referral coins do not expire.",
+    "overage": "Check plan limits and pricing before using more than the included credits.",
+    "notes": "10 coins per signup. At 5, 10, 20, 50 and 100 referrals I can unlock 1, 3, 7, 15 and 30 VIP days respectively.",
+    "sources": [
+      "https://www.promeai.pro/profile/referral"
+    ],
+    "referral": "https://www.promeai.pro/?vsource=i_89h4atmkw7",
+    "status": "verified",
+    "checked_on": "2026-12-30",
+    "review_days": 14
+  },
+  {
+    "id": "youmind-referral",
+    "name": "YouMind referral rewards",
+    "provider": "YouMind",
+    "product": "YouMind",
+    "categories": [
+      "developer-tools"
+    ],
+    "offer": "application",
+    "allowance": "Current signup reward unknown.",
+    "registration": "required",
+    "credit_card": "unknown",
+    "eligibility": "Check the terms after signing in before relying on any reward.",
+    "overage": "Check plan limits and pricing before using more than the included credits.",
+    "notes": "An earlier invitation showed 100 credits each at signup. The public link now requires login, so neither reward is confirmed.",
+    "sources": [
+      "https://youmind.com/"
+    ],
+    "referral": "https://youmind.com/invite/2P1ZA6",
+    "status": "pending",
+    "checked_on": null,
+    "review_days": 14
   }
 ]

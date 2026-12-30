@@ -1,0 +1,45 @@
+{
+  "notice": "Product marks identify their respective owners. No endorsement implied. See lobehub-MIT.txt for icons sourced from LobeHub.",
+  "icons": [
+    {
+      "file": "openai.svg",
+      "source": "https://openai.com/favicon.svg",
+      "sha256": "ed615b8fd9703863918daae6106396a42926fd167abc1bcad4aca860ff0f7ba6"
+    },
+    {
+      "file": "claude-ai.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.102.0/icons/claude-color.svg",
+      "sha256": "d4366130584b1027bbc376e3c06a48500d6e862403a69556726d7722610e5561"
+    },
+    {
+      "file": "github.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.102.0/icons/github.svg",
+      "sha256": "27c5f0aec8df73e4444149e8bd6e47b411d29ac23ed596447549e8121d494a03"
+    },
+    {
+      "file": "cursor.svg",
+      "source": "https://cursor.com/marketing-static/favicon-light.svg",
+      "sha256": "aa0f89ece9576acf19e8b6e94c22a36d75bd8a6ed7807802541d9e8183cb3282"
+    },
+    {
+      "file": "perplexity.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.102.0/icons/perplexity.svg",
+      "sha256": "a6427a369a06129fa34286116e2d58d3aea6ce8830cff5ad1402881739db688d"
+    },
+    {
+      "file": "google.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.102.0/icons/google.svg",
+      "sha256": "7f0fedc0f60e28d230a285d7905488674389a81e2b5822348e6547363a334bb1"
+    },
+    {
+      "file": "meta.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.102.0/icons/meta.svg",
+      "sha256": "2b000bc3e5c34257808286026657609cac831f3953a96254deb16a6df5de6538"
+    },
+    {
+      "file": "openrouter.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.102.0/icons/openrouter.svg",
+      "sha256": "3d3eec1bfce4e5876ec076c166aebcf8d86c065c6d2640cdec05795ec2205220"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ date: 2026-11-06
 
 # Contributing to PerkScout
 
+Use `pass_tier: both` for Product Pass offers open to Annual and Insider members, or `insider` for Insider exclusives. Record each partner once with its receiving brand in `beneficiary`. Compare the public offer cards with the individual deadlines before counting active products. Preserve missing or expired listings outside the current count. Use `offer: discount` for reduced prices that still require payment. Keep local icon provenance in `products/logos/sources.json`.
+
 Prioritize even small usable rewards for widely used products. For lesser-known products, look for substantial practical value such as enough credits to complete a project, several months of premium access or a useful ongoing free tier. Compare actual usage and renewal costs before quoting a headline value.
 
 Product pages and diagrams under `products/` are generated. Use `beneficiary` for the brand receiving a partner offer and `section` for its placement. Query `--brand OpenAI` for direct and partner offers. Put the official starting URL in `entry`, ordered instructions in `steps` and optional short diagram captions in `illustration` (one per step). A `report` link is secondary evidence for pending items only. Never publish private invitation links. For time-sensitive offers set `review_days` to a shorter window such as 7. This controls freshness independently of redemption and usage deadlines.
@@ -22,6 +24,8 @@ Offer values: `ongoing` (a standing free service, still subject to limits), `rec
 Registration and credit-card fields independently use `required`, `not-required`, or `unknown`. Explain phone, identity, student, organization and regional requirements in eligibility. Do not infer card requirements from API-key or Cloud-project requirements. Record quotas, reset/expiry, shared balances and overage behavior separately.
 
 Use official pricing, documentation or announcements in sources. Preserve conflicting claims as pending until resolved. `verified` means the core offer was reviewed in official material on checked_on, not that signup or an API call was tested; unknown conditions remain explicit. Pending records have checked_on null. Record the actual review date, never a future date or the date of a formatting change. Use optional `ends_on` (YYYY-MM-DD) for the first day an offer is unavailable according to an official source. Regeneration moves verified entries to pending review on that date or after 90 days, whichever comes first. The daily workflow warns within 30 days of a review deadline and opens or updates a pull request for the generated pages when the generated catalog changes. Maintainers review and merge it. Enable GitHub Actions pull request creation in the repository settings.
+
+Only the maintainer may add personal invitations in the `referral` field. Keep a direct, non-referral URL first in `sources`. Record the reader's reward in `allowance`, the maintainer's reward in `notes` and the qualifying action in `eligibility`. Mark unknown amounts explicitly. If the reader's benefit cannot be confirmed, keep the invitation pending.
 
 Keep old offers as pending or retired when policy changes rather than losing context. Do not add affiliate links, secret keys, personal account states or local filesystem paths. The project covers global providers including China; write descriptions in English and preserve the official Chinese name when useful.
 

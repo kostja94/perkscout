@@ -5,9 +5,9 @@ type: index
 date: 2026-12-30
 ---
 
-# OpenRouter benefits
+# <img src="logos/openrouter.svg" width="32" height="32" alt=""> OpenRouter benefits
 
-[Home](../README.md) · [All products](../CATALOG.md#providers) · [Review queue](../CATALOG.md#pending-review)
+[Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
 **2 current offers** · Check eligibility and renewal terms before signing up.
 

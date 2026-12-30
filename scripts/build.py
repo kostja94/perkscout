@@ -15,10 +15,15 @@ CATEGORIES = {'web-search': 'Web Search', 'web-scraping': 'Web Scraping',
               'subscription-perks': 'Subscription Perks', 'cloud-credits': 'Cloud Credits',
               'developer-tools': 'Developer Tools'}
 OFFERS = {'ongoing': 'Ongoing free access', 'recurring': 'Recurring allowance',
-          'trial': 'One-time trial', 'application': 'Application / promotion', 'none': 'No free offer reported'}
+          'trial': 'One-time trial', 'application': 'Application / promotion',
+          'discount': 'Paid discount', 'none': 'No free offer reported'}
 CONDITIONS = {'required': 'Required', 'not-required': 'Not required', 'unknown': 'Unknown'}
-HUBS = {'OpenAI': 'openai', 'Google': 'google', "Lenny's Newsletter": 'lenny',
-        'Meta': 'meta', 'Revolut': 'revolut', 'OpenRouter': 'openrouter'}
+HUBS = {'OpenAI': 'openai', 'Anthropic': 'claude', 'Google': 'google', 'GitHub': 'github',
+        'Cursor': 'cursor', 'Perplexity': 'perplexity', 'Meta': 'meta', 'OpenRouter': 'openrouter',
+        "Lenny's Newsletter": 'lenny', 'Revolut': 'revolut'}
+LOGOS = {k: 'claude-ai' if k == 'Anthropic' else v for k, v in HUBS.items()
+         if v not in ('lenny', 'revolut')}
+LABELS = {'Anthropic': 'Claude', 'Meta': 'Meta Muse'}
 SECTIONS = {'personal': 'Personal accounts', 'targeted': 'Invitation only',
             'partners': 'Partner offers', 'api': 'API benefits', 'teams': 'Teams and research',
             'other': 'More products and plans'}
@@ -31,12 +36,25 @@ def validate(rows):
               'credit_card', 'eligibility', 'overage', 'notes', 'sources', 'status', 'checked_on', 'provider', 'product'}
     for r in rows:
         optional = {'ends_on', 'clients', 'aliases', 'routes', 'section', 'beneficiary',
-                    'steps', 'illustration', 'entry', 'report', 'review_days'}
+                    'steps', 'illustration', 'entry', 'report', 'review_days', 'pass_tier', 'referral'}
+        if 'referral' in r:
+            prefixes = {'Lovable': 'https://lovable.dev/invite/', 'Suno': 'https://suno.com/invite/@',
+                        'Pollo AI': 'https://pollo.ai/invitation-landing?invite_code=',
+                        'Cutout.Pro': 'https://www.cutout.pro?vsource=cutout_share-',
+                        'PromeAI': 'https://www.promeai.pro/?vsource=i_', 'YouMind': 'https://youmind.com/invite/'}
+            prefix = prefixes[r['provider']]
+            code = r['referral'].removeprefix(prefix)
+            assert r['referral'].startswith(prefix) and code.isascii() and code.isalnum()
         assert set(r) - optional == fields, f'Unexpected fields: {r.get("id")}'
         assert r.get('section', 'other') in SECTIONS
         assert type(r.get('review_days', 90)) is int and 1 <= r.get('review_days', 90) <= 90
         if 'beneficiary' in r:
-            assert r['beneficiary'] in HUBS and r['beneficiary'] != r['provider']
+            assert isinstance(r['beneficiary'], str) and r['beneficiary'].strip() and r['beneficiary'] != r['provider']
+        if 'pass_tier' in r:
+            assert r['provider'] == "Lenny's Newsletter" and r.get('beneficiary')
+            assert r['pass_tier'] in ('both', 'insider')
+        if 'steps' in r:
+            assert 'entry' in r
         for key in ('steps', 'illustration'):
             if key in r:
                 assert isinstance(r[key], list) and r[key] and all(isinstance(v, str) and v.strip() for v in r[key])
@@ -130,6 +148,8 @@ def offer_link(row, page=''):
     link = f'[{row["name"]}]({page}#{row["id"]})'
     if 'subscription-perks' in row['categories']:
         link += ' (paid subscription required)'
+    if row['offer'] == 'discount':
+        link += ' (paid discount)'
     return link
 
 
@@ -145,46 +165,76 @@ def index_link(row, page=''):
     return offer_link(row, page) + (f' ({label})' if label else '')
 
 
+def product_grid(current):
+    items = []
+    for brand, icon in LOGOS.items():
+        label = LABELS.get(brand, brand)
+        count = sum(matches_brand(r, brand) for r in current)
+        items.append(f'<td align="center" width="25%"><a href="products/{HUBS[brand]}.md">'
+                     f'<img src="products/logos/{icon}.svg" width="44" height="44" alt=""><br>'
+                     f'<strong>{label}</strong></a><br><sub>{count} offers</sub></td>')
+    return ['<table>', *['<tr>' + ''.join(items[i:i+4]) + '</tr>' for i in range(0, len(items), 4)], '</table>']
+
+
 def render_home(rows):
     current = [row for row in rows if fresh(row)]
     providers = {row['provider'] for row in current}
     lines = [
-        '# PerkScout', '',
-        '**Find free APIs, extra credits and membership benefits by product.**', '',
-        'See who qualifies, whether you can use your own API key, and what happens when a quota runs out.', '',
-        '**[Explore the catalog →](CATALOG.md#browse)** · [Check my subscription perks](CATALOG.md#subscription-perks)', '',
-        '<a id="for-agents"></a>',
-        '**For agents:** [Raw JSON catalog](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json)'
-        ' · [Schema and review rules](CONTRIBUTING.md) · [Query examples](#query-the-catalog)', '',
-        f'Current offers: **{len(current)}** · Providers: **{len(providers)}**. See official sources and review dates in each entry.', '',
+        '# PerkScout: Free APIs, AI Credits & Subscription Perks', '',
+        '[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) '
+        '[![Validate](https://github.com/kostja94/perkscout/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/kostja94/perkscout/actions/workflows/validate.yml) '
+        '[![Stars](https://img.shields.io/github/stars/kostja94/perkscout?style=social)](https://github.com/kostja94/perkscout/stargazers) '
+        '[![Last commit](https://img.shields.io/github/last-commit/kostja94/perkscout/main)](https://github.com/kostja94/perkscout/commits/main/)', '',
+        f'Current offers: **{len(current)}** · Providers: **{len(providers)}** · [All offers →](CATALOG.md#browse)', '',
+        *product_grid(current), '',
+        '**Membership bundles**  ·  [Lenny’s Product Pass](products/lenny.md)  ·  [Revolut](products/revolut.md)', '',
+        '[All products](products/index.md)  ·  [My referral codes](products/referrals.md)  ·  [Subscription perks](CATALOG.md#subscription-perks)  ·  [Billing conditions](CATALOG.md#browse-by-conditions)', '',
     ]
-    lines += ['## Browse by product', '',
-              ' · '.join(f'[{name}](products/{slug}.md)' for name, slug in HUBS.items()),
-              '', '[All providers and products](CATALOG.md#providers) · [Pending reviews](CATALOG.md#pending-review)', '']
-    guides = [r for r in current if 'illustration' in r and r['provider'] in HUBS]
+    urgent = sorted((r for r in current if 'ends_on' in r and
+                     date.fromisoformat(r['ends_on']) <= date.today() + timedelta(days=14)),
+                    key=lambda r: r['ends_on'])
+    if urgent:
+        lines += ['## Ending soon', '']
+        for r in urgent:
+            last = date.fromisoformat(r['ends_on']) - timedelta(days=1)
+            lines.append(f'- **{last:%d %b %Y}** · {offer_link(r, "CATALOG.md")}')
+        lines.append('')
+    guides = [r for r in current if 'illustration' in r and hub_for(r) and not r.get('pass_tier')]
     if guides:
-        lines += ['### Illustrated guides', '']
-        lines += [f'- [{r["name"]}](products/{HUBS[r["provider"]]}.md#guide-{r["id"]})' for r in guides]
+        lines += ['## Step-by-step guides', '', '| I want to… | Start here |', '|---|---|']
+        groups = {'Use my student status': ('codex-students', 'github-student-pack', 'perplexity-education'),
+                  'Claim API credits': ('chatgpt-pro-api', 'claude-individual-api'),
+                  'Build software': ('claude-oss', 'github-codespaces', 'cursor-build-free'),
+                  'Redeem a partner benefit': ('chatgpt-adobe-promo', 'lenny-product-pass', 'perplexity-hp')}
+        for goal, ids in groups.items():
+            links = [f'[{r["name"]}](products/{hub_for(r)}.md#guide-{r["id"]})' for r in guides if r['id'] in ids]
+            if links:
+                lines.append(f'| {goal} | {" · ".join(links)} |')
+        for r in guides:
+            if not any(r['id'] in ids for ids in groups.values()):
+                lines.append(f'| Follow a guide | [{r["name"]}](products/{hub_for(r)}.md#guide-{r["id"]}) |')
         lines.append('')
     example = next((row for row in current if row['id'] == 'cloudflare-workers-ai'), None)
     if example:
-        lines += ['## What happens if my script keeps running?', '',
+        lines += ['<details><summary>What happens if my script keeps running?</summary>', '',
                   f'**{example["name"]}** — {example["overage"]}', '',
-                  f'[See the free allowance and how to get an API token →](CATALOG.md#{example["id"]})', '']
+                  f'[See the free allowance and how to get an API token →](CATALOG.md#{example["id"]})', '', '</details>', '']
     lines += [
-        '## Find an offer for your project', '',
+        '<details><summary>Browse APIs and infrastructure by task</summary>', '',
         '| I want to… | Start here |', '| --- | --- |',
         '| Call a language model from my app | [LLM APIs](CATALOG.md#llm) |',
         '| Add search or read a web page | [Web search](CATALOG.md#web-search) · [URL fetching](CATALOG.md#url-fetch) |',
         '| Scrape a site or automate a browser | [Web scraping](CATALOG.md#web-scraping) · [Hosted browsers](CATALOG.md#browser-infrastructure) |',
         '| Check a plan I already pay for | [Subscription perks](CATALOG.md#subscription-perks) |',
         '| Fund infrastructure for a project | [Cloud credits](CATALOG.md#cloud-credits) |', '',
-        '[Browse by provider](CATALOG.md#providers) · [Compare signup and billing conditions](CATALOG.md#browse-by-conditions)', '',
-        '## How we check offers', '',
+        '[Browse by provider](CATALOG.md#providers)', '', '</details>', '',
+        '<details><summary>Review policy and contributions</summary>', '',
         'We check eligibility, allowances and billing terms against official sources and flag unknown conditions. '
         'Entries due for another check move to [pending review](CATALOG.md#pending-review).', '',
         'Found a new offer or a billing rule that changed? [Suggest an update with the official source](CONTRIBUTING.md).', '',
-        '<a id="query-the-catalog"></a>', '<details>', '<summary>Query the catalog with Python</summary>', '',
+        '</details>', '', '<a id="for-agents"></a>', '<a id="query-the-catalog"></a>',
+        '<details><summary>For developers and agents · JSON, CLI and examples</summary>', '',
+        '[Raw JSON catalog](https://raw.githubusercontent.com/kostja94/perkscout/main/data/resources.json) · [Schema](CONTRIBUTING.md)', '',
         'From the repository root with Python 3.11+:', '',
         '```sh', 'python scripts/build.py --query --category llm --credit-card not-required',
         'python scripts/build.py --query --provider Google --client "Antigravity CLI"',
@@ -194,7 +244,7 @@ def render_home(rows):
         'The card filter means no **additional** card is required. Some offers require a paid subscription. '
         'Read `eligibility` and `overage` for the plan before concluding that calls stop at the limit. '
         'Client filters match documented access routes only.', '',
-        '</details>', '', '[Search and fetch audit](AUDIT.md) · [MIT license](LICENSE)', '',
+        '</details>', '', '[Suggest an offer](CONTRIBUTING.md) · [Audit](AUDIT.md) · [License](LICENSE) · [Logo credits](products/logos/sources.json)', '',
         '<details>', '<summary>Links from earlier catalog editions</summary>', '',
     ]
     sections = {'browse': 'Browse', 'how-to-read-this-list': 'How to read this list', **CATEGORIES,
@@ -273,8 +323,12 @@ def render(rows):
             result += [f'**{label}**', '']
             if 'report' in r:
                 result += [f'[Community report]({r["report"]}) · Reward terms unverified.', '']
-        elif r.get('steps') and r['provider'] in HUBS:
-            result += [f'[Redemption guide](products/{HUBS[r["provider"]]}.md#guide-{r["id"]})', '']
+        elif 'referral' in r:
+            result += [f'[My personal referral link and rewards for both sides](products/referrals.md#{r["id"]})', '']
+        elif r.get('steps') and hub_for(r):
+            result += [f'[Redemption guide](products/{hub_for(r)}.md#guide-{r["id"]})', '']
+        elif 'pass_tier' in r and any(x['id'] == 'lenny-product-pass' for x in active):
+            result += ['[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)', '']
         if 'ends_on' in r:
             result.append(f'- First unavailable day: {r["ends_on"]}')
         for route, metering in r.get('routes', {}).items():
@@ -286,7 +340,7 @@ def render(rows):
                    f'- Registration: {CONDITIONS[r["registration"]]}; credit card: {CONDITIONS[r["credit_card"]]}.',
                    f'- Last verified: {r["checked_on"] or "Not verified"}.',
                    f'- Eligibility: {r["eligibility"]}', f'- Overage: {r["overage"]}',
-                   f'- Notes: {r["notes"]}',
+                   f'- {"Referrer reward" if "referral" in r else "Notes"}: {r["notes"]}',
                    '- Official sources: ' + ', '.join(f'[Source {i}]({s})' for i, s in enumerate(r['sources'], 1)), '']
         return result
 
@@ -325,7 +379,64 @@ def render_audit(rows, audit):
 
 
 def matches_brand(row, brand):
+    if brand.casefold() == 'claude':
+        brand = 'Anthropic'
     return brand.casefold() in (row['provider'].casefold(), row.get('beneficiary', '').casefold())
+
+
+def hub_for(row):
+    return HUBS.get(row['provider']) or HUBS.get(row.get('beneficiary'))
+
+
+def render_directory(rows):
+    groups = {}
+    for row in rows:
+        if fresh(row):
+            for brand in {row['provider'], row.get('beneficiary', row['provider'])}:
+                groups.setdefault(brand, []).append(row)
+    out = ['---', 'title: PerkScout product directory', 'description: Find direct and bundled offers.',
+           'type: index', 'date: 2026-12-30', '---', '', '# All products', '',
+           '[Home](../README.md) · [Full catalog](../CATALOG.md) · [Bundles](lenny.md)', '',
+           'Partner benefits appear under the membership and the receiving product. Each links to one offer.', '',
+           '| Product | Current offers |', '|---|---|']
+    for brand in sorted(groups, key=lambda b: LABELS.get(b, b).casefold()):
+        name = LABELS.get(brand, brand)
+        if brand in HUBS:
+            name = f'[{name}]({HUBS[brand]}.md)'
+        entries = sorted(groups[brand], key=lambda r: r['name'].casefold())
+        links = [f'[{cell(r["name"])}](../CATALOG.md#{r["id"]})' +
+                 (' via Product Pass' if r.get('pass_tier') else '') for r in entries]
+        if brand == "Lenny's Newsletter":
+            links = ['[Compare Annual and Insider](lenny.md)']
+        out.append(f'| {cell(name)} | {" · ".join(links)} |')
+    return '\n'.join(out + [''])
+
+
+def render_referrals(rows):
+    out = ['---', 'title: My referral codes', 'description: Rewards for you and the PerkScout maintainer.',
+           'type: guide', 'date: 2026-12-30', '---', '', '# My referral codes', '',
+           'These are my personal referral links. I maintain PerkScout and may earn rewards if you use them. '
+           'Each offer also includes a direct link without my code.', '',
+           '[All products](index.md) · [Home](../README.md)', '']
+    for r in sorted(rows, key=lambda r: r['provider'].casefold()):
+        if 'referral' not in r or not fresh(r):
+            continue
+        url = r['referral']
+        code = url.rsplit('/', 1)[-1].rsplit('=', 1)[-1]
+        out += [f'<a id="{r["id"]}"></a>', '', f'## {r["provider"]}', '',
+                f'**Your reward** — {r["allowance"]}', '', f'**My reward** — {r["notes"]}', '',
+                r['eligibility'], '',
+                f'[My referral · {code}]({url}) · [Without my code]({r["sources"][0]}) · '
+                f'[Terms and sources](../CATALOG.md#{r["id"]}) · Checked {r["checked_on"]}', '']
+        if 'illustration' in r:
+            out += [f'![{" → ".join(r["illustration"])}](images/{r["id"]}.svg)', '']
+        out.extend(f'{i}. {step}' for i, step in enumerate(r.get('steps', []), 1))
+        out.append('')
+    for r in rows:
+        if 'referral' in r and r['status'] == 'pending' and r.get('ends_on', '9999') > date.today().isoformat():
+            out += [f'## {r["provider"]} (unconfirmed)', '', r['notes'], '',
+                    f'[My unverified referral link]({r["referral"]}) · [Without my code]({r["sources"][0]})', '']
+    return '\n'.join(out).rstrip() + '\n'
 
 
 def diagram(row):
@@ -348,17 +459,37 @@ def diagram(row):
 def render_hub(rows, brand):
     group = [r for r in rows if matches_brand(r, brand)]
     current = [r for r in group if fresh(r)]
-    out = ['---', f'title: {brand} benefits', 'description: Current offers and redemption guides.',
-           'type: index', 'date: 2026-12-30', '---', '', f'# {brand} benefits', '',
-           '[Home](../README.md) · [All products](../CATALOG.md#providers) · [Review queue](../CATALOG.md#pending-review)', '',
+    label = LABELS.get(brand, brand)
+    icon = f'<img src="logos/{LOGOS[brand]}.svg" width="32" height="32" alt=""> ' if brand in LOGOS else ''
+    out = ['---', f'title: {label} benefits', 'description: Current offers and redemption guides.',
+           'type: index', 'date: 2026-12-30', '---', '', f'# {icon}{label} benefits', '',
+           '[Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)', '',
            f'**{len(current)} current offers** · Check eligibility and renewal terms before signing up.', '']
     if brand == 'OpenAI':
         out += ['Personal usage credits, API grants and workspace balances have separate limits. Check where the reward lands.', '']
     if brand == 'Google':
         out += ['For Google One, check your Google AI tier first. Search for Gemini Notebook (NotebookLM) and Google Flow below.', '']
-    for key, title in SECTIONS.items():
-        entries = [r for r in current if r.get('section', 'other') == key]
+    if brand == 'Cursor':
+        out += ['Cursor plans now appear under Grok Build. Check legacy terms before switching. A plan change can be permanent.', '']
+    sections = dict(SECTIONS)
+    if brand == "Lenny's Newsletter":
+        sections.update(both='Annual and Insider', insider='Insider only')
+        counts = [sum(r.get('pass_tier') == tier for r in current) for tier in ('both', 'insider')]
+        out[-2] = f'**{sum(counts)} current partner offers** · {counts[0]} on both plans · {counts[1]} Insider exclusives'
+        out += ['Counts below exclude expired or unconfirmed offers even when they appear in advertised totals.', '']
+        out += ['A listing does not reserve a code. Starting pass access or claiming a code generally ends refund eligibility. '
+                '[Read the terms first](https://www.lennysproductpass.com/terms).', '']
+    for key, title in sections.items():
+        entries = [r for r in current if (r.get('pass_tier') if brand == "Lenny's Newsletter"
+                   and 'pass_tier' in r else r.get('section', 'other')) == key]
         if not entries:
+            continue
+        if key in ('both', 'insider'):
+            out += [f'## {title}', '', '| Product | Included benefit | Check before claiming |', '|---|---|---|']
+            for r in sorted(entries, key=lambda x: x['beneficiary'].casefold()):
+                link = '#guide-' if 'steps' in r else '../CATALOG.md#'
+                out.append(f'| [{cell(r["beneficiary"])}]({link}{r["id"]}) | {cell(r["allowance"])} | {cell(r["notes"])} |')
+            out.append('')
             continue
         out += [f'## {title}', '', '| Offer | Benefit | Eligibility |', '|---|---|---|']
         for r in entries:
@@ -384,6 +515,10 @@ def render_hub(rows, brand):
         out += ['## Outside the current list', '']
         out += [f'- {index_link(r, "../CATALOG.md")}' for r in hidden]
         out.append('')
+    archived = [r for r in group if r.get('pass_tier') and 'ends_on' in r
+                and date.fromisoformat(r['ends_on']) <= date.today()]
+    if archived:
+        out += ['## Past partner offers', ''] + [f'- {index_link(r, "../CATALOG.md")}' for r in archived] + ['']
     return '\n'.join(out)
 
 
@@ -419,6 +554,8 @@ def main():
     if any((*filters.values(), args.brand, args.category, args.client, args.status, args.id, args.product)):
         parser.error('filters require --query')
     outputs = {'README.md': render_home(rows), 'CATALOG.md': render(rows),
+               'products/index.md': render_directory(rows),
+               'products/referrals.md': render_referrals(rows),
                'AUDIT.md': render_audit(rows, read_audit(rows))}
     for brand, slug in HUBS.items():
         outputs[f'products/{slug}.md'] = render_hub(rows, brand)

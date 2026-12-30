@@ -25,7 +25,7 @@ Subscription perks require a paid plan. For bundled API credits, card requiremen
 
 Verified means we checked official terms. We have not necessarily redeemed the offer. Entries leave current listings after their review window (up to 90 days) or on the first unavailable day, whichever comes first.
 
-117 reviewed offers; 3 pending; 13 with no confirmed free offer; 1 retired. A provider may offer more than one distinct free route.
+170 reviewed offers; 6 pending; 13 with no confirmed free offer; 3 retired. A provider may offer more than one distinct free route.
 
 ## Providers
 
@@ -36,8 +36,10 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 | <a id="provider-alibaba-cloud"></a>Alibaba Cloud | Model Studio free inference (Beijing) | [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio) |
 | <a id="provider-amazon-web-services"></a>Amazon Web Services | Activate credits for Bedrock | [Amazon Web Services Activate credits for Bedrock](#aws-activate) |
 | <a id="provider-andi"></a>Andi | Andi Search API | [Andi Search API](#andi) |
-| <a id="provider-anthropic"></a>Anthropic | Claude | [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) |
+| <a id="provider-anthropic"></a>Anthropic | Claude | [Claude Free](#claude-free) · [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required) · [Claude Team API credits](#claude-team-api) (paid subscription required) · [Claude for Open Source](#claude-oss) · [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required) |
 |  | Claude API | [Claude Web Search](#claude-search) (no confirmed free offer) |
+|  | Claude Platform | [Partner VC startup grants](#claude-startup-vc) |
+|  | Claude Team | [Claude for Nonprofits](#claude-nonprofit) (paid discount) |
 | <a id="provider-apify"></a>Apify | Apify | [Apify](#apify) |
 | <a id="provider-baidu"></a>Baidu | AI Search | [Baidu AI Search](#baidu-search) (pending review) |
 | <a id="provider-baidu-ai-cloud"></a>Baidu AI Cloud | Qianfan new-user inference | [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan) |
@@ -57,11 +59,18 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 |  | Workers AI | [Cloudflare Workers AI](#cloudflare-workers-ai) |
 | <a id="provider-cohere"></a>Cohere | Trial API key | [Cohere Trial API key](#cohere-trial-key) |
 | <a id="provider-consensus"></a>Consensus | Consensus API | [Consensus API](#consensus) |
+| <a id="provider-cursor"></a>Cursor | Cursor | [Campus promotions](#cursor-campus) (pending review) |
+| <a id="provider-cutout.pro"></a>Cutout.Pro | Cutout.Pro | [Cutout.Pro referral rewards](#cutout-pro-referral) |
 | <a id="provider-deepseek"></a>DeepSeek | DeepSeek API | [DeepSeek Search and Fetch](#deepseek-search) (no confirmed free offer) |
 | <a id="provider-exa"></a>Exa | Exa | [Exa](#exa) |
 | <a id="provider-fal.ai"></a>fal.ai | fal.ai | [fal Startup Program](#fal) |
 | <a id="provider-felo"></a>Felo | Felo API | [Felo v2 search-grounded chat and web extraction](#felo-api) |
 | <a id="provider-firecrawl"></a>Firecrawl | Firecrawl | [Firecrawl](#firecrawl) |
+| <a id="provider-github"></a>GitHub | Codespaces | [Personal Codespaces allowance](#github-codespaces) |
+|  | GitHub Actions | [Actions compute and artifact storage](#github-actions) |
+|  | GitHub Copilot | [Copilot Free](#copilot-free) · [Copilot Pro for teachers and maintainers](#copilot-pro-community) · [Copilot Student](#copilot-student) |
+|  | GitHub Education | [GitHub Student Developer Pack](#github-student-pack) |
+|  | GitHub for Nonprofits | [GitHub for Nonprofits](#github-nonprofit) |
 | <a id="provider-google"></a>Google | Gemini API | [Gemini Flash free-tier grounding](#gemini-grounding-free) · [Gemini Google Search grounding](#gemini-grounding) · [Google Gemini API](#gemini) |
 |  | Gemini Notebook | [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required) |
 |  | Google AI Pro | [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required) |
@@ -79,9 +88,31 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 |  | Search Foundation | [Jina Search Foundation (free key)](#jina-key) |
 | <a id="provider-keenable"></a>Keenable | Keenable Search API | [Keenable Search API](#keenable) · [Keenable keyless access](#keenable-keyless) |
 | <a id="provider-kernel"></a>Kernel | Kernel | [Kernel](#kernel) |
-| <a id="provider-lenny's-newsletter"></a>Lenny's Newsletter | Google AI Pro | [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required) |
+| <a id="provider-lenny's-newsletter"></a>Lenny's Newsletter | Brain.fm | [Brain.fm](#lenny-brain-fm) (paid subscription required) |
+|  | Build | [Warp · Build](#lenny-warp) (paid subscription required) (retired) |
+|  | Business | [Granola · Business](#lenny-granola) (paid subscription required) · [Linear · Business](#lenny-linear) (paid subscription required) · [Notion · Business](#lenny-notion) (paid subscription required) |
+|  | Cloud Starter | [n8n · Cloud Starter](#lenny-n8n) (paid subscription required) |
+|  | Core | [Replit · Core](#lenny-replit) (paid subscription required) |
+|  | Creator | [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required) |
+|  | Essentials | [Customer.io · Essentials](#lenny-customer-io) (paid subscription required) |
+|  | Fin AI Agent and Fin Advanced | [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required) |
+|  | Google AI Pro | [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required) |
+|  | Hobby | [Railway · Hobby](#lenny-railway) (paid subscription required) |
+|  | Manus | [Manus](#lenny-manus) (paid subscription required) |
 |  | OpenRouter | [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required) |
+|  | Personal | [Mercury · Personal](#lenny-mercury) (paid subscription required) |
+|  | Plus | [LangSmith · Plus](#lenny-langsmith) (paid subscription required) |
+|  | Pro | [Framer · Pro](#lenny-framer) (paid subscription required) · [Gamma · Pro](#lenny-gamma) (paid subscription required) · [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required) · [Lovable · Pro](#lenny-lovable) (paid subscription required) · [Runway · Pro](#lenny-runway) (paid subscription required) · [Supercut · Pro](#lenny-supercut) (paid subscription required) · [TextExpander · Pro](#lenny-textexpander) (paid subscription required) · [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required) |
 |  | Product Pass | [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required) |
+|  | Professional | [Pangram · Professional](#lenny-pangram) (paid subscription required) |
+|  | Readwise and Reader | [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required) |
+|  | Scale | [PostHog · Scale](#lenny-posthog) (paid subscription required) |
+|  | Starter | [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required) · [Ploy · Starter](#lenny-ploy) (paid subscription required) |
+|  | Stripe Atlas | [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount) |
+|  | Team | [Jam · Team](#lenny-jam) (paid subscription required) · [Mobbin · Team](#lenny-mobbin) (paid subscription required) · [Sentry · Team](#lenny-sentry) (paid subscription required) |
+|  | The X Subscription | [X · The X Subscription](#lenny-x) (paid subscription required) (pending review) |
+|  | Transactional Pro | [Resend · Transactional Pro](#lenny-resend) (paid subscription required) |
+|  | Waking Up | [Waking Up](#lenny-waking-up) (paid subscription required) |
 | <a id="provider-lightpanda"></a>Lightpanda | Lightpanda Cloud | [Lightpanda Cloud](#lightpanda) |
 | <a id="provider-liner"></a>Liner | Liner Search API | [Liner Search API](#liner) (no confirmed free offer) |
 | <a id="provider-linkup"></a>Linkup | Linkup | [Linkup](#linkup) |
@@ -109,7 +140,13 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 | <a id="provider-oxylabs"></a>Oxylabs | Web API | [Oxylabs Web API](#oxylabs) |
 | <a id="provider-parallel"></a>Parallel | Parallel Developer API | [Parallel Developer API](#parallel) |
 |  | Parallel Personal MCP | [Parallel Personal MCP](#parallel-mcp) |
-| <a id="provider-perplexity"></a>Perplexity | Search API | [Perplexity Search API](#perplexity) (no confirmed free offer) |
+| <a id="provider-perplexity"></a>Perplexity | API Platform | [API sign-up credit](#perplexity-api-welcome) |
+|  | Education Pro | [Education Pro](#perplexity-education) (paid discount) |
+|  | Perplexity | [Standard search](#perplexity-standard) |
+|  | Perplexity Pro | [Airtel India promotion](#perplexity-airtel) (retired) · [HP Windows device offer](#perplexity-hp) |
+|  | Search API | [Perplexity Search API](#perplexity) (no confirmed free offer) |
+| <a id="provider-pollo-ai"></a>Pollo AI | Pollo AI | [Pollo AI referral rewards](#pollo-ai-referral) |
+| <a id="provider-promeai"></a>PromeAI | PromeAI | [PromeAI referral rewards](#promeai-referral) |
 | <a id="provider-revolut"></a>Revolut | ChatGPT Go | [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required) · [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required) · [Revolut Standard or Plus invitation](#revolut-go-invite) · [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required) |
 | <a id="provider-sambanova"></a>SambaNova | Cloud Free | [SambaNova Cloud Free](#sambanova-cloud) |
 | <a id="provider-sarvam-ai"></a>Sarvam AI | Model APIs signup credit | [Sarvam AI Model APIs signup credit](#sarvam-signup) |
@@ -121,6 +158,7 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 | <a id="provider-serpapi"></a>SerpApi | SerpApi | [SerpApi](#serpapi) |
 | <a id="provider-serper"></a>Serper | Serper | [Serper](#serper) |
 | <a id="provider-siliconflow"></a>SiliconFlow | Free inference models (China) | [SiliconFlow Free inference models (China)](#siliconflow-free) |
+| <a id="provider-suno"></a>Suno | Suno | [Suno referral rewards](#suno-referral) |
 | <a id="provider-tavily"></a>Tavily | Tavily | [Tavily](#tavily) |
 | <a id="provider-tencent-cloud"></a>Tencent Cloud | TokenHub new-user trial | [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub) |
 |  | Web Search API | [Tencent Yuanbao Search / WSA](#tencent-search) (no confirmed free offer) |
@@ -136,9 +174,11 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 | <a id="provider-voyage-ai"></a>Voyage AI | Voyage AI API | [Voyage AI retrieval models](#voyage-ai) |
 | <a id="provider-webpeel"></a>WebPeel | WebPeel | [WebPeel](#webpeel) (pending review) |
 | <a id="provider-xai"></a>xAI | Grok Bot | [Grok Bot referral credits](#grok-bot-referral) (paid subscription required) · [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required) |
+|  | Grok Build | [Cursor / Grok Build Free](#cursor-build-free) |
 |  | xAI API | [xAI Web Search](#xai-search) (no confirmed free offer) |
 | <a id="provider-you.com"></a>You.com | You.com API | [You.com API signup credits](#you-signup) |
 |  | You.com MCP | [You.com free MCP](#you) |
+| <a id="provider-youmind"></a>YouMind | YouMind | [YouMind referral rewards](#youmind-referral) (pending review) |
 | <a id="provider-zhipu-ai"></a>Zhipu AI | BigModel API | [GLM Web Search](#glm-search) (no confirmed free offer) · [Zhipu GLM-4.7-Flash](#glm-flash) |
 | <a id="provider-zyte"></a>Zyte | Zyte API | [Zyte API](#zyte) |
 
@@ -352,10 +392,14 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required)
 - [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required)
 - [Claude Team API credits](#claude-team-api) (paid subscription required)
+- [Cutout.Pro referral rewards](#cutout-pro-referral)
 - [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required)
 - [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required)
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
 - [Google Gemini API](#gemini)
+- [Pollo AI referral rewards](#pollo-ai-referral)
+- [PromeAI referral rewards](#promeai-referral)
+- [Suno referral rewards](#suno-referral)
 - [Voyage AI retrieval models](#voyage-ai)
 - [fal Startup Program](#fal)
 
@@ -367,27 +411,62 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 ## Subscription Perks
 
 - [Ahrefs API test queries](#ahrefs-test) (paid subscription required)
+- [Brain.fm](#lenny-brain-fm) (paid subscription required)
 - [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 - [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required)
 - [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required)
 - [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required)
 - [Claude Team API credits](#claude-team-api) (paid subscription required)
+- [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required)
+- [Customer.io · Essentials](#lenny-customer-io) (paid subscription required)
+- [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required)
 - [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required)
+- [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required)
+- [Framer · Pro](#lenny-framer) (paid subscription required)
+- [Gamma · Pro](#lenny-gamma) (paid subscription required)
 - [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required)
 - [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required)
 - [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required)
 - [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required)
 - [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required)
+- [Granola · Business](#lenny-granola) (paid subscription required)
 - [Grok Bot referral credits](#grok-bot-referral) (paid subscription required)
 - [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required)
+- [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required)
 - [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required)
+- [Jam · Team](#lenny-jam) (paid subscription required)
+- [LangSmith · Plus](#lenny-langsmith) (paid subscription required)
 - [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required)
+- [Linear · Business](#lenny-linear) (paid subscription required)
+- [Lovable · Pro](#lenny-lovable) (paid subscription required)
+- [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required)
+- [Manus](#lenny-manus) (paid subscription required)
+- [Mercury · Personal](#lenny-mercury) (paid subscription required)
 - [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required)
+- [Mobbin · Team](#lenny-mobbin) (paid subscription required)
+- [Notion · Business](#lenny-notion) (paid subscription required)
+- [Pangram · Professional](#lenny-pangram) (paid subscription required)
+- [Ploy · Starter](#lenny-ploy) (paid subscription required)
+- [PostHog · Scale](#lenny-posthog) (paid subscription required)
 - [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required)
 - [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required)
+- [Railway · Hobby](#lenny-railway) (paid subscription required)
+- [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required)
+- [Replit · Core](#lenny-replit) (paid subscription required)
+- [Resend · Transactional Pro](#lenny-resend) (paid subscription required)
 - [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required)
 - [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required)
 - [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required)
+- [Runway · Pro](#lenny-runway) (paid subscription required)
+- [Sentry · Team](#lenny-sentry) (paid subscription required)
+- [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount)
+- [Supercut · Pro](#lenny-supercut) (paid subscription required)
+- [TextExpander · Pro](#lenny-textexpander) (paid subscription required)
+- [Waking Up](#lenny-waking-up) (paid subscription required)
+- [Warp · Build](#lenny-warp) (paid subscription required) (retired)
+- [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required)
+- [X · The X Subscription](#lenny-x) (paid subscription required) (pending review)
+- [n8n · Cloud Starter](#lenny-n8n) (paid subscription required)
 
 ## Cloud Credits
 
@@ -399,16 +478,31 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 
 ## Developer Tools
 
+- [API sign-up credit](#perplexity-api-welcome)
+- [Actions compute and artifact storage](#github-actions)
+- [Airtel India promotion](#perplexity-airtel) (retired)
+- [Campus promotions](#cursor-campus) (pending review)
 - [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required)
 - [ChatGPT Desktop referrals](#chatgpt-desktop-referrals)
 - [ChatGPT Plus for US service members](#chatgpt-veterans)
 - [ChatGPT for Academic Researchers](#chatgpt-academic-researchers)
 - [ChatGPT subscription invitations](#chatgpt-trial-invite)
+- [Claude Free](#claude-free)
+- [Claude for Nonprofits](#claude-nonprofit) (paid discount)
+- [Claude for Open Source](#claude-oss)
 - [Codex for Students](#codex-students)
+- [Copilot Free](#copilot-free)
+- [Copilot Pro for teachers and maintainers](#copilot-pro-community)
+- [Copilot Student](#copilot-student)
+- [Cursor / Grok Build Free](#cursor-build-free)
+- [Education Pro](#perplexity-education) (paid discount)
+- [GitHub Student Developer Pack](#github-student-pack)
+- [GitHub for Nonprofits](#github-nonprofit)
 - [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required)
 - [Google Flow daily allowance](#flow-daily)
 - [Grok Bot referral credits](#grok-bot-referral) (paid subscription required)
 - [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required)
+- [HP Windows device offer](#perplexity-hp)
 - [Lovable referral rewards](#lovable-referral)
 - [Lovable workspace grants](#lovable-workspace-grants)
 - [Manus daily credits](#manus-daily)
@@ -417,7 +511,11 @@ Verified means we checked official terms. We have not necessarily redeemed the o
 - [Meta Muse free weekly usage](#meta-muse-free)
 - [Meta Muse referral rewards](#muse-referral) (pending review)
 - [OpenAI Codex for Open Source](#openai-codex-for-oss)
+- [Partner VC startup grants](#claude-startup-vc)
+- [Personal Codespaces allowance](#github-codespaces)
 - [Revolut Standard or Plus invitation](#revolut-go-invite)
+- [Standard search](#perplexity-standard)
+- [YouMind referral rewards](#youmind-referral) (pending review)
 
 ## Browse by conditions
 
@@ -425,10 +523,11 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 - **No registration:** [Jina Reader (no key)](#jina-reader), [You.com free MCP](#you), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless)
 - **No additional card required for this offer:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Bright Data shared account credits](#brightdata), [Searlo](#searlo), [SerpApi](#serpapi), [Serper](#serper), [LLMLayer](#llmlayer), [Google Custom Search JSON API](#google-cse), [You.com API signup credits](#you-signup), [Parallel Personal MCP](#parallel-mcp), [Keenable Search API](#keenable), [Keenable keyless access](#keenable-keyless), [Search1API](#search1), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Ceramic Search](#ceramic), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbeam](#browserbeam), [Apify](#apify), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browserless](#browserless), [Browse AI](#browse-ai), [Cloudflare Browser Run](#cloudflare-browser-run), [Algolia Free Plan](#algolia), [Meilisearch Cloud](#meilisearch), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Outcrawl](#outcrawl), [SambaNova Cloud Free](#sambanova-cloud)
-- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required), [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free), [SiliconFlow Free inference models (China)](#siliconflow-free)
-- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [OpenRouter free models](#openrouter), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl), [Vercel AI Gateway](#vercel-ai-gateway), [Cloudflare Workers AI](#cloudflare-workers-ai), [Netlify AI Gateway](#netlify-ai-gateway), [GroqCloud Free](#groqcloud), [ModelScope API Inference](#modelscope-inference), [Cohere Trial API key](#cohere-trial-key), [SambaNova Cloud Free](#sambanova-cloud), [OpenAI API data-sharing incentive](#openai-data-sharing), [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required), [Google Flow daily allowance](#flow-daily), [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required), [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required), [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required)
-- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup), [NVIDIA Build developer API](#nvidia-build), [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub), [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio), [Volcengine Ark free inference](#volcengine-ark), [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan), [Cerebras Inference trial](#cerebras-trial), [Sarvam AI Model APIs signup credit](#sarvam-signup), [Nebius Token Factory trial](#nebius-token-factory), [Inference.net First-payment bonus](#inference-net-welcome), [Revolut Standard or Plus invitation](#revolut-go-invite)
-- **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required), [Inference.net Open-source compute grant](#inference-net-oss), [Baseten Startup Model API credits](#baseten-startups), [Upstage Startup Solar API credits](#upstage-startups), [Amazon Web Services Activate credits for Bedrock](#aws-activate), [Codex for Students](#codex-students), [ChatGPT Plus for US service members](#chatgpt-veterans), [ChatGPT for Academic Researchers](#chatgpt-academic-researchers), [ChatGPT Desktop referrals](#chatgpt-desktop-referrals), [ChatGPT subscription invitations](#chatgpt-trial-invite), [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required), [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required), [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required), [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required), [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required)
+- **Ongoing free access:** [Jina Reader (no key)](#jina-reader), [Google Gemini API](#gemini), [Zhipu GLM-4.7-Flash](#glm-flash), [Parallel Personal MCP](#parallel-mcp), [Keenable keyless access](#keenable-keyless), [TinyFish TinySearch](#tinysearch), [TinyFish TinyFetch](#tinyfetch), [Browserbase Free Plan](#browserbase), [BuiltWith Free API](#builtwith), [Ahrefs API test queries](#ahrefs-test) (paid subscription required), [Vercel AI Gateway free Nemotron endpoint](#vercel-nemotron-free), [SiliconFlow Free inference models (China)](#siliconflow-free), [Claude Free](#claude-free), [Cursor / Grok Build Free](#cursor-build-free), [Standard search](#perplexity-standard)
+- **Recurring allowance:** [Tavily](#tavily), [Exa](#exa), [Firecrawl](#firecrawl), [Google AI Pro monthly developer credits](#google-ai-pro-cloud-credit) (paid subscription required), [OpenRouter free models](#openrouter), [SearchX](#searchx), [UnSearch](#unsearch), [Nimble](#nimble), [You.com free MCP](#you), [Parallel Developer API](#parallel), [Linkup](#linkup), [Bright Data shared account credits](#brightdata), [Brave Search API](#brave), [YouTube Data API v3](#youtube), [SerpApi](#serpapi), [Google Custom Search JSON API](#google-cse), [Keenable Search API](#keenable), [Gemini Google Search grounding](#gemini-grounding), [Gemini Flash free-tier grounding](#gemini-grounding-free), [Apify](#apify), [Browserless](#browserless), [Kernel](#kernel), [Browse AI](#browse-ai), [Lightpanda Cloud](#lightpanda), [Cloudflare Browser Run](#cloudflare-browser-run), [Doubao Search (豆包搜索)](#doubao-search), [Algolia Free Plan](#algolia), [Consensus API](#consensus), [Google AI Ultra 5x developer credits](#google-ai-ultra-5x) (paid subscription required), [Google AI Ultra 20x developer credits](#google-ai-ultra-20x) (paid subscription required), [ChatGPT Pro API credits](#chatgpt-pro-api) (paid subscription required), [ChatGPT Business API credits](#chatgpt-business-api) (paid subscription required), [Claude Max and Ultra API credits](#claude-individual-api) (paid subscription required), [Claude Team API credits](#claude-team-api) (paid subscription required), [Lovable workspace grants](#lovable-workspace-grants), [Grok Bot with legacy Cursor / Grok Build](#grok-bot-build) (paid subscription required), [Meta Muse free weekly usage](#meta-muse-free), [Meta Muse Power and Max](#meta-muse-paid) (paid subscription required), [Manus daily credits](#manus-daily), [Outcrawl](#outcrawl), [Vercel AI Gateway](#vercel-ai-gateway), [Cloudflare Workers AI](#cloudflare-workers-ai), [Netlify AI Gateway](#netlify-ai-gateway), [GroqCloud Free](#groqcloud), [ModelScope API Inference](#modelscope-inference), [Cohere Trial API key](#cohere-trial-key), [SambaNova Cloud Free](#sambanova-cloud), [OpenAI API data-sharing incentive](#openai-data-sharing), [Hugging Face Subscription compute credits](#huggingface-compute) (paid subscription required), [Google Flow daily allowance](#flow-daily), [Extra Google Flow credits via Google One](#google-one-flow) (paid subscription required), [Gemini Notebook (formerly NotebookLM) via Google One](#google-one-notebook) (paid subscription required), [Lenny’s Product Pass](#lenny-product-pass) (paid subscription required), [Copilot Free](#copilot-free), [Personal Codespaces allowance](#github-codespaces), [Actions compute and artifact storage](#github-actions)
+- **One-time trial:** [Jina Search Foundation (free key)](#jina-key), [Bocha (博查)](#bocha), [Searlo](#searlo), [Serper](#serper), [LLMLayer](#llmlayer), [You.com API signup credits](#you-signup), [Search1API](#search1), [Ceramic Search](#ceramic), [Browserbeam](#browserbeam), [ScrapingBee](#scrapingbee), [ScraperAPI](#scraperapi), [Browser Use Cloud](#browser-use), [Hyperbrowser](#hyperbrowser), [Zyte API](#zyte), [Oxylabs Web API](#oxylabs), [Andi Search API](#andi), [Meilisearch Cloud](#meilisearch), [Voyage AI retrieval models](#voyage-ai), [Google AI Ultra third-party coding agent pilot](#google-ai-ultra-agent-pilot) (paid subscription required), [Google Cloud welcome credit](#google-cloud-welcome), [Manus signup credits](#manus-signup), [NVIDIA Build developer API](#nvidia-build), [Tencent Cloud TokenHub new-user trial](#tencent-tokenhub), [Alibaba Cloud Model Studio free inference (Beijing)](#aliyun-model-studio), [Volcengine Ark free inference](#volcengine-ark), [Baidu AI Cloud Qianfan new-user inference](#baidu-qianfan), [Cerebras Inference trial](#cerebras-trial), [Sarvam AI Model APIs signup credit](#sarvam-signup), [Nebius Token Factory trial](#nebius-token-factory), [Inference.net First-payment bonus](#inference-net-welcome), [Revolut Standard or Plus invitation](#revolut-go-invite), [API sign-up credit](#perplexity-api-welcome)
+- **Application / promotion:** [fal Startup Program](#fal), [Kimi API first top-up voucher](#kimi-trial), [Felo v2 search-grounded chat and web extraction](#felo-api), [OpenAI Codex for Open Source](#openai-codex-for-oss), [Lovable referral rewards](#lovable-referral), [Grok Bot referral credits](#grok-bot-referral) (paid subscription required), [ChatGPT Adobe plugin promotion](#chatgpt-adobe-promo) (paid subscription required), [Inference.net Open-source compute grant](#inference-net-oss), [Baseten Startup Model API credits](#baseten-startups), [Upstage Startup Solar API credits](#upstage-startups), [Amazon Web Services Activate credits for Bedrock](#aws-activate), [Codex for Students](#codex-students), [ChatGPT Plus for US service members](#chatgpt-veterans), [ChatGPT for Academic Researchers](#chatgpt-academic-researchers), [ChatGPT Desktop referrals](#chatgpt-desktop-referrals), [ChatGPT subscription invitations](#chatgpt-trial-invite), [Revolut Premium in Germany](#revolut-go-premium) (paid subscription required), [Revolut Metal in Germany](#revolut-go-metal) (paid subscription required), [Revolut Ultra in Germany](#revolut-go-ultra) (paid subscription required), [Product Pass Insider → Google AI Pro](#lenny-google-ai-pro) (paid subscription required), [Product Pass Insider → OpenRouter](#lenny-openrouter) (paid subscription required), [Claude for Open Source](#claude-oss), [Claude holiday usage boost](#claude-holiday-2026) (paid subscription required), [Partner VC startup grants](#claude-startup-vc), [GitHub Student Developer Pack](#github-student-pack), [Copilot Student](#copilot-student), [Copilot Pro for teachers and maintainers](#copilot-pro-community), [GitHub for Nonprofits](#github-nonprofit), [HP Windows device offer](#perplexity-hp), [ElevenLabs · Creator](#lenny-elevenlabs) (paid subscription required), [Gamma · Pro](#lenny-gamma) (paid subscription required), [Higgsfield · Pro](#lenny-higgsfield) (paid subscription required), [Lovable · Pro](#lenny-lovable) (paid subscription required), [Mercury · Personal](#lenny-mercury) (paid subscription required), [n8n · Cloud Starter](#lenny-n8n) (paid subscription required), [Pangram · Professional](#lenny-pangram) (paid subscription required), [Replit · Core](#lenny-replit) (paid subscription required), [Resend · Transactional Pro](#lenny-resend) (paid subscription required), [Runway · Pro](#lenny-runway) (paid subscription required), [Brain.fm](#lenny-brain-fm) (paid subscription required), [Customer.io · Essentials](#lenny-customer-io) (paid subscription required), [Fin · Fin AI Agent and Fin Advanced](#lenny-fin) (paid subscription required), [Framer · Pro](#lenny-framer) (paid subscription required), [Granola · Business](#lenny-granola) (paid subscription required), [Jam · Team](#lenny-jam) (paid subscription required), [LangSmith · Plus](#lenny-langsmith) (paid subscription required), [Linear · Business](#lenny-linear) (paid subscription required), [Magic Patterns · Starter](#lenny-magic-patterns) (paid subscription required), [Manus](#lenny-manus) (paid subscription required), [Mobbin · Team](#lenny-mobbin) (paid subscription required), [Notion · Business](#lenny-notion) (paid subscription required), [Ploy · Starter](#lenny-ploy) (paid subscription required), [PostHog · Scale](#lenny-posthog) (paid subscription required), [Railway · Hobby](#lenny-railway) (paid subscription required), [Readwise · Readwise and Reader](#lenny-readwise) (paid subscription required), [Sentry · Team](#lenny-sentry) (paid subscription required), [Supercut · Pro](#lenny-supercut) (paid subscription required), [TextExpander · Pro](#lenny-textexpander) (paid subscription required), [Waking Up](#lenny-waking-up) (paid subscription required), [Wispr Flow · Pro](#lenny-wispr-flow) (paid subscription required), [Pollo AI referral rewards](#pollo-ai-referral), [Suno referral rewards](#suno-referral), [Cutout.Pro referral rewards](#cutout-pro-referral), [PromeAI referral rewards](#promeai-referral)
+- **Paid discount:** [Claude for Nonprofits](#claude-nonprofit) (paid discount), [Education Pro](#perplexity-education) (paid discount), [Stripe · Stripe Atlas](#lenny-stripe) (paid subscription required) (paid discount)
 
 ## Offer details
 
@@ -1304,6 +1403,8 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Claude Max and Ultra API credits
 
+[Redemption guide](products/claude.md#guide-claude-individual-api)
+
 - Reported allowance: Paid Max includes USD 100 and Ultra includes USD 200 per month.
 - Reported offer type: Recurring allowance
 - Registration: Required; credit card: Not required.
@@ -1316,6 +1417,8 @@ These views link to the same canonical offers; they do not maintain separate quo
 <a id="claude-team-api"></a>
 
 ### Claude Team API credits
+
+[Redemption guide](products/claude.md#guide-claude-team-api)
 
 - Reported allowance: Paid Team seats contribute USD 20 per Standard or USD 100 per Premium seat monthly, pooled up to USD 500.
 - Reported offer type: Recurring allowance
@@ -1356,18 +1459,22 @@ These views link to the same canonical offers; they do not maintain separate quo
 
 ### Lovable referral rewards
 
-- Reported allowance: An inviter can earn up to 400 general workspace credits per qualifying referral. A new invitee receives 10 build-and-chat credits at signup.
+[My personal referral link and rewards for both sides](products/referrals.md#lovable-referral)
+
+- Reported allowance: 10 build-and-chat credits when you sign up through my link.
 - Reported offer type: Application / promotion
 - Registration: Required; credit card: Unknown.
-- Last verified: 2026-12-21.
-- Eligibility: The new user must sign up through the workspace invite link. Their first paid plan must include at least 100 monthly credits and their first month must be paid. Later upgrades cannot qualify an initially ineligible referral.
+- Last verified: 2026-12-30.
+- Eligibility: Your signup bonus does not require a purchase. My workspace only qualifies if your first paid plan includes at least 100 monthly credits and the first month is paid. A later upgrade cannot fix an ineligible first plan.
 - Overage: After the referral award is used or expires, ordinary workspace plan limits and billing apply.
-- Notes: Monthly payments earn the inviter 100 credits on the first qualifying payment and 25 on each later qualifying payment up to the cap. Annual payment grants the remaining entitlement immediately. Each reward expires 12 months after issue. The invitee bonus covers building and chatting only.
-- Official sources: [Source 1](https://docs.lovable.dev/introduction/referral-program)
+- Referrer reward: Up to 400 workspace credits. The first qualifying monthly payment earns 100, then each qualifying renewal earns 25. Annual payment releases the remaining balance. Rewards expire after 12 months.
+- Official sources: [Source 1](https://lovable.dev/), [Source 2](https://docs.lovable.dev/introduction/referral-program)
 
 <a id="grok-bot-build"></a>
 
 ### Grok Bot with legacy Cursor / Grok Build
+
+[Redemption guide](products/cursor.md#guide-grok-bot-build)
 
 - Reported allowance: Weekly Grok Bot usage with paid Grok Build Pro, Pro+, Ultra or eligible Teams seats. Amount varies by plan.
 - Reported offer type: Recurring allowance
@@ -1982,7 +2089,7 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Last verified: 2026-12-30.
 - Eligibility: Eligible Annual and Insider subscriptions. Listening to the podcast or holding a regular monthly plan does not qualify.
 - Overage: Check each partner’s billing terms. Cancel the newsletter in Substack. Losing eligibility may revoke benefits.
-- Notes: Offer values are estimates. Availability can change before redemption.
+- Notes: Codes can run out. Once access begins or an offer is claimed, refunds are generally excluded subject to applicable law. Check eligibility before accessing the pass.
 - Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
 
 <a id="lenny-google-ai-pro"></a>
@@ -2014,6 +2121,804 @@ These views link to the same canonical offers; they do not maintain separate quo
 - Overage: Check the partner’s paid rates and renewal terms before redemption.
 - Notes: Official offer announced. Individual code availability has not been tested.
 - Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow)
+
+<a id="claude-oss"></a>
+
+### Claude for Open Source
+
+[Redemption guide](products/claude.md#guide-claude-oss)
+
+- Reported allowance: Six months of Claude Ultra for approved contributors.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Maintainers, core contributors and community builders. One route is 100 merged contributions to other repositories over the past year. Exceptions considered.
+- Overage: Previous paid plan resumes at its prior rate unless canceled. Otherwise access returns to Free.
+- Notes: Approval is discretionary. This is Claude account access, separate from an API grant.
+- Official sources: [Source 1](https://claude.com/contact-sales/claude-for-oss)
+
+<a id="claude-holiday-2026"></a>
+
+### Claude holiday usage boost
+
+[Redemption guide](products/claude.md#guide-claude-holiday-2026)
+
+- First unavailable day: 2027-01-04
+- Reported allowance: Included usage counts at half rate until 3 January 2027 at 4 pm Pacific time.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Eligible Pro, Max and Ultra accounts or Team and qualifying seat-based Enterprise organizations created before 21 December 2026 at 10 am Pacific. Exclusions apply.
+- Overage: Normal metering resumes after the promotion. No cash balance or API credits.
+- Notes: Applies to eligible usage limits including Claude Code. Verified Ultra has no five-hour limit.
+- Official sources: [Source 1](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
+
+<a id="claude-free"></a>
+
+### Claude Free
+
+[Redemption guide](products/claude.md#guide-claude-free)
+
+- Reported allowance: Limited web search, file creation, code execution and chat on a free account.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Supported regions. Usage is limited by session and week.
+- Overage: Wait for the relevant limit to reset or choose a paid plan.
+- Notes: No Claude API grant included in this listing.
+- Official sources: [Source 1](https://claude.com/pricing)
+
+<a id="claude-nonprofit"></a>
+
+### Claude for Nonprofits
+
+[Redemption guide](products/claude.md#guide-claude-nonprofit)
+
+- Reported allowance: Eligible low- and middle-income markets can qualify for standard Team seats at USD 3 per user per month.
+- Reported offer type: Paid discount
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Verified nonprofit organizations. Team plans start at two members.
+- Overage: Paid discount. Check local seat quotes and billing terms before enrolling.
+- Notes: Check the terms on your account before accepting.
+- Official sources: [Source 1](https://claude.com/resources/articles/expanding-claude-for-nonprofits)
+
+<a id="claude-startup-vc"></a>
+
+### Partner VC startup grants
+
+[Redemption guide](products/claude.md#guide-claude-startup-vc)
+
+- Reported allowance: Up to USD 100,000 in additional Claude API credits through a participating investor.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Startups backed by a VC in the partner network. Eligibility and grant size vary.
+- Overage: Check the award expiry and Console billing settings before consuming the grant.
+- Notes: The general startup cohort is full. This separate route goes through a participating VC.
+- Official sources: [Source 1](https://claude.com/programs/startups)
+
+<a id="github-student-pack"></a>
+
+### GitHub Student Developer Pack
+
+[Redemption guide](products/github.md#guide-github-student-pack)
+
+- Reported allowance: A collection of partner benefits with individual redemption rules.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Verified students enrolled at eligible educational institutions.
+- Overage: Each partner sets renewal prices, expiration and eligibility.
+- Notes: Check the terms on your account before accepting.
+- Official sources: [Source 1](https://education.github.com/pack), [Source 2](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students)
+
+<a id="copilot-student"></a>
+
+### Copilot Student
+
+[Redemption guide](products/github.md#guide-copilot-student)
+
+- Reported allowance: Free Copilot Student features while verified.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: GitHub Education student verification required.
+- Overage: Check plan status and usage limits when your student status changes.
+- Notes: Separate from the teacher and maintainer Copilot Pro route.
+- Official sources: [Source 1](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students), [Source 2](https://docs.github.com/en/copilot/get-started/plans)
+
+<a id="copilot-pro-community"></a>
+
+### Copilot Pro for teachers and maintainers
+
+[Redemption guide](products/github.md#guide-copilot-pro-community)
+
+- Reported allowance: Copilot Pro at no charge while eligible.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Verified teachers or qualifying maintainers of popular open-source repositories. GitHub reviews eligibility monthly.
+- Overage: Review your plan if eligibility lapses. Copilot Free remains an option.
+- Notes: Maintaining a public repository does not guarantee approval.
+- Official sources: [Source 1](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers)
+
+<a id="copilot-free"></a>
+
+### Copilot Free
+
+[Redemption guide](products/github.md#guide-copilot-free)
+
+- Reported allowance: Up to 2,000 inline completions per month. Chat features have separate limits.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Individual GitHub accounts eligible for the Free plan.
+- Overage: Wait for refresh or review paid plan options.
+- Notes: Check the terms on your account before accepting.
+- Official sources: [Source 1](https://docs.github.com/en/copilot/get-started/plans)
+
+<a id="github-codespaces"></a>
+
+### Personal Codespaces allowance
+
+[Redemption guide](products/github.md#guide-github-codespaces)
+
+- Reported allowance: Free includes 120 core-hours and 15 GB-month. Pro and verified students receive 180 core-hours and 20 GB-month monthly.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Personal account responsible for the codespace. Organization billing is separate.
+- Overage: Additional usage may be charged when paid billing is enabled. Stored environments can still consume storage when stopped.
+- Notes: Check the terms on your account before accepting.
+- Official sources: [Source 1](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), [Source 2](https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students)
+
+<a id="github-actions"></a>
+
+### Actions compute and artifact storage
+
+[Redemption guide](products/github.md#guide-github-actions)
+
+- Reported allowance: Free includes USD 12 of monthly compute and 500 MB artifact storage. Pro includes USD 18 and 1 GB.
+- Reported offer type: Recurring allowance
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Standard hosted runners on public repositories do not draw down included compute. Runner type matters.
+- Overage: Paid usage may continue after the allowance. Check budgets and storage retention.
+- Notes: Compute value varies by runner rate. This allowance cannot be spent on other services.
+- Official sources: [Source 1](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+
+<a id="github-nonprofit"></a>
+
+### GitHub for Nonprofits
+
+[Redemption guide](products/github.md#guide-github-nonprofit)
+
+- Reported allowance: Free GitHub Team or 25% off Enterprise Cloud.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Verified nonprofit organizations.
+- Overage: Enterprise Cloud remains a paid plan. Check the quote before switching.
+- Notes: Check the terms on your account before accepting.
+- Official sources: [Source 1](https://docs.github.com/en/nonprofit/quickstart)
+
+<a id="cursor-build-free"></a>
+
+### Cursor / Grok Build Free
+
+[Redemption guide](products/cursor.md#guide-cursor-build-free)
+
+- Cursor: Grok Build Free and legacy Hobby.
+- Reported allowance: Limited Agent, Chat and Tab use with first-party Grok and Composer models.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Free tier for new users. Legacy Hobby has equivalent Build access.
+- Overage: Wait for the allowance to reset or review upgrade prices.
+- Notes: No paid migration is required for this free route.
+- Official sources: [Source 1](https://docs.grok.com/build/agents-window/help/account-and-billing/pricing), [Source 2](https://docs.grok.com/x-subscription/unify-accounts)
+
+<a id="perplexity-hp"></a>
+
+### HP Windows device offer
+
+[Redemption guide](products/perplexity.md#guide-perplexity-hp)
+
+- First unavailable day: 2027-04-01
+- Reported allowance: 30 days of Pro plus 1,000 Computer credits.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: New subscribers on eligible HP Windows devices. One redemption per device by 31 March 2027.
+- Overage: Renews at the standard Pro price after 30 days. Review renewal before confirming.
+- Notes: The device code cannot be entered on the web. Computer credits are separate from API billing.
+- Official sources: [Source 1](https://www.perplexity.ai/en-GB/hub/partnerships-hp-consumer)
+
+<a id="perplexity-education"></a>
+
+### Education Pro
+
+[Redemption guide](products/perplexity.md#guide-perplexity-education)
+
+- Reported allowance: Discounted Pro for USD 10 per month, with a lower monthly equivalent on annual billing.
+- Reported offer type: Paid discount
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Students and educators verified via SheerID. Web checkout only.
+- Overage: Paid subscription. Check renewal price and re-verification requirements.
+- Notes: No automatic discount on Apple, Google Play or PayPal invoices.
+- Official sources: [Source 1](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro)
+
+<a id="perplexity-api-welcome"></a>
+
+### API sign-up credit
+
+[Redemption guide](products/perplexity.md#guide-perplexity-api-welcome)
+
+- Reported allowance: Some new accounts receive an introductory API grant. Amount varies.
+- Reported offer type: One-time trial
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Selected new API accounts only. Check Billing for an actual grant.
+- Overage: Expires 60 days after issue. Paid balance is consumed next.
+- Notes: Pro and Max subscriptions do not include API credits.
+- Official sources: [Source 1](https://docs.perplexity.ai/docs/getting-started/projects)
+
+<a id="perplexity-standard"></a>
+
+### Standard search
+
+[Redemption guide](products/perplexity.md#guide-perplexity-standard)
+
+- Reported allowance: Basic searches and limited Pro Searches.
+- Reported offer type: Ongoing free access
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Free Standard plan.
+- Overage: Check remaining access before upgrading.
+- Notes: Consumer searches do not include Search API calls.
+- Official sources: [Source 1](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
+
+<a id="lenny-elevenlabs"></a>
+
+### ElevenLabs · Creator
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Creator.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Marked expiring soon. No public cutoff shown. Check voice and generation quotas before starting a project.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-gamma"></a>
+
+### Gamma · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Choose the workspace where presentations should be upgraded.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-higgsfield"></a>
+
+### Higgsfield · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the monthly generation allowance in your creative workspace.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-lovable"></a>
+
+### Lovable · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Choose the intended workspace and check credit renewal before generating.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-mercury"></a>
+
+### Mercury · Personal
+
+[Redemption guide](products/lenny.md#guide-lenny-mercury)
+
+- Reported allowance: Two years of Personal membership.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: The offer covers membership. Account approval and banking eligibility are separate.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-n8n"></a>
+
+### n8n · Cloud Starter
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Cloud Starter.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Use a cloud workspace and review workflow execution limits.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-pangram"></a>
+
+### Pangram · Professional
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Professional.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check document and seat limits in the upgraded account.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-replit"></a>
+
+### Replit · Core
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Core.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Review deployment and usage billing before running a public app.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-resend"></a>
+
+### Resend · Transactional Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Transactional Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Verify the sending workspace and volume caps before enabling production mail.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-runway"></a>
+
+### Runway · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Marked expiring soon. No public cutoff shown. Confirm the team and inspect generation limits before rendering.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-stripe"></a>
+
+### Stripe · Stripe Atlas
+
+[Redemption guide](products/lenny.md#guide-lenny-stripe)
+
+- Reported allowance: 40% off Stripe Atlas incorporation.
+- Reported offer type: Paid discount
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Review the final formation fee and ongoing obligations before proceeding.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-brain-fm"></a>
+
+### Brain.fm
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Brain.fm.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Use the account where you want the listening subscription.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-customer-io"></a>
+
+### Customer.io · Essentials
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Essentials.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check contact and sending limits before importing a list.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-fin"></a>
+
+### Fin · Fin AI Agent and Fin Advanced
+
+[Redemption guide](products/lenny.md#guide-lenny-fin)
+
+- Reported allowance: One year with five seats and USD 100 per month in AI outcome credits.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the seat count and monthly outcome budget before turning on live automation.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-framer"></a>
+
+### Framer · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Confirm the site receiving the Pro upgrade before publishing.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-granola"></a>
+
+### Granola · Business
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Business for 10 seats.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the destination workspace before inviting teammates.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-jam"></a>
+
+### Jam · Team
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Team for 10 seats.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the number of included seats before assigning access.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-langsmith"></a>
+
+### LangSmith · Plus
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Plus delivered as credits.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check that credits appear in the intended organization. A prior announcement flagged a temporary pause.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow)
+
+<a id="lenny-linear"></a>
+
+### Linear · Business
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Business for five seats.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Apply to the intended workspace and check the charge for additional members.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-magic-patterns"></a>
+
+### Magic Patterns · Starter
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Starter.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Verify the plan on the account that owns your projects.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-manus"></a>
+
+### Manus
+
+[Redemption guide](products/lenny.md#guide-lenny-manus)
+
+- Reported allowance: 4,000 credits each month for one year.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the monthly balance after redemption and before running agents.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-mobbin"></a>
+
+### Mobbin · Team
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Team for 10 seats.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Confirm team size before provisioning seats.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-notion"></a>
+
+### Notion · Business
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Business.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check workspace membership and seat billing before upgrading.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-ploy"></a>
+
+### Ploy · Starter
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Starter.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the destination site before connecting a domain.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-posthog"></a>
+
+### PostHog · Scale
+
+[Redemption guide](products/lenny.md#guide-lenny-posthog)
+
+- Reported allowance: One year of Scale with doubled monthly limits.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Confirm the doubled thresholds and spending caps before sending events.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-railway"></a>
+
+### Railway · Hobby
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Hobby.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Review resource billing before deploying services.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-readwise"></a>
+
+### Readwise · Readwise and Reader
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Readwise and Reader.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check both reading and highlight access under the same login.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-sentry"></a>
+
+### Sentry · Team
+
+[Redemption guide](products/lenny.md#guide-lenny-sentry)
+
+- Reported allowance: One year of Team delivered as credits.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the organization credit balance and event budget before sending errors.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-supercut"></a>
+
+### Supercut · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro for 10 seats.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Confirm included seats before inviting collaborators.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-textexpander"></a>
+
+### TextExpander · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro for up to five users.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the included user count before adding team members.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="lenny-waking-up"></a>
+
+### Waking Up
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Waking Up.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Check the subscription expiry in the receiving account.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/productpass-summer2026launch)
+
+<a id="lenny-wispr-flow"></a>
+
+### Wispr Flow · Pro
+
+[How to redeem a partner code](products/lenny.md#guide-lenny-product-pass)
+
+- Reported allowance: One year of Pro.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Verify Pro status in the desktop app with the same login.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)
+
+<a id="pollo-ai-referral"></a>
+
+### Pollo AI referral rewards
+
+[My personal referral link and rewards for both sides](products/referrals.md#pollo-ai-referral)
+
+- Reported allowance: 50 credits for signing up through my link.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Check that the invitation shows 50 credits before creating your account. Output costs vary by model.
+- Overage: Check plan limits and pricing before using more than the included credits.
+- Referrer reward: An unconfirmed amount. The current invitation shows your bonus only.
+- Official sources: [Source 1](https://pollo.ai/)
+
+<a id="suno-referral"></a>
+
+### Suno referral rewards
+
+[My personal referral link and rewards for both sides](products/referrals.md#suno-referral)
+
+- Reported allowance: 250 credits after creating 10 songs.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Join through my invitation as a new user and create 10 songs. Signing up alone does not trigger the bonus.
+- Overage: Check plan limits and pricing before using more than the included credits.
+- Referrer reward: 250 credits when you complete the same milestone.
+- Official sources: [Source 1](https://suno.com/)
+
+<a id="cutout-pro-referral"></a>
+
+### Cutout.Pro referral rewards
+
+[My personal referral link and rewards for both sides](products/referrals.md#cutout-pro-referral)
+
+- Reported allowance: Extra credits. The pricing page does not specify how many.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Register through my link. The 5 credits on the standard free plan are separate from the invitation bonus.
+- Overage: Check plan limits and pricing before using more than the included credits.
+- Referrer reward: 5 credits for a successful referral.
+- Official sources: [Source 1](https://www.cutout.pro/image-pricing)
+
+<a id="promeai-referral"></a>
+
+### PromeAI referral rewards
+
+[My personal referral link and rewards for both sides](products/referrals.md#promeai-referral)
+
+- Reported allowance: 10 coins on signup.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Create a new account with my link. The program lists a daily limit of 100 coins. Referral coins do not expire.
+- Overage: Check plan limits and pricing before using more than the included credits.
+- Referrer reward: 10 coins per signup. At 5, 10, 20, 50 and 100 referrals I can unlock 1, 3, 7, 15 and 30 VIP days respectively.
+- Official sources: [Source 1](https://www.promeai.pro/profile/referral)
 
 ## Pending review
 
@@ -2065,6 +2970,51 @@ Earlier research claims are preserved here for follow-up, not presented as curre
 - Overage: Expiry and current availability are unconfirmed.
 - Notes: Official plan information does not confirm this campaign. No API grant established. Independent of weekly usage.
 - Official sources: [Source 1](https://www.meta.com/help/subscriptions/1021145227643680/)
+
+<a id="cursor-campus"></a>
+
+### Campus promotions
+
+**Pending review — not a confirmed current free offer.**
+
+- Reported allowance: Occasional campus or online event promotions. No fixed free Pro term confirmed.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: Not verified.
+- Eligibility: Event-specific. The student page lists no universal annual upgrade.
+- Overage: Check the offer shown at the event.
+- Notes: Check the terms on your account before accepting.
+- Official sources: [Source 1](https://cursor.com/students)
+
+<a id="lenny-x"></a>
+
+### X · The X Subscription
+
+**Pending review — not a confirmed current free offer.**
+
+- Reported allowance: One year of The X Subscription.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: Not verified.
+- Eligibility: Insider only. Partner restrictions and remaining codes vary.
+- Overage: Check renewal pricing and any usage charges at the partner before activation.
+- Notes: Announced for Insider but absent from the latest public product cards. No separate Cursor plan confirmed.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms), [Source 3](https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow)
+
+<a id="youmind-referral"></a>
+
+### YouMind referral rewards
+
+**Pending review — not a confirmed current free offer.**
+
+- Reported allowance: Current signup reward unknown.
+- Reported offer type: Application / promotion
+- Registration: Required; credit card: Unknown.
+- Last verified: Not verified.
+- Eligibility: Check the terms after signing in before relying on any reward.
+- Overage: Check plan limits and pricing before using more than the included credits.
+- Referrer reward: An earlier invitation showed 100 credits each at signup. The public link now requires login, so neither reward is confirmed.
+- Official sources: [Source 1](https://youmind.com/)
 
 ## No confirmed free offer
 
@@ -2281,3 +3231,35 @@ Reviewed services without an established standing free offer. Account-specific p
 - Overage: Not applicable; service retired.
 - Notes: Legacy Bing Search APIs are unavailable. Azure grounding products are separate and must not inherit old free-tier claims.
 - Official sources: [Source 1](https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement)
+
+<a id="perplexity-airtel"></a>
+
+### Airtel India promotion
+
+**Expired — unavailable since 2026-01-17. Archived for reference.**
+
+- First unavailable day: 2026-01-17
+- Reported allowance: Former 12-month Pro offer.
+- Reported offer type: No free offer reported
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Previously available to qualifying Airtel customers in India.
+- Overage: New redemptions ended on 16 January 2026.
+- Notes: Historical listing only.
+- Official sources: [Source 1](https://www.perplexity.ai/help-center/en/articles/11842322-perplexity-pro-airtel-promo)
+
+<a id="lenny-warp"></a>
+
+### Warp · Build
+
+**Expired — unavailable since 2026-12-01. Archived for reference.**
+
+- First unavailable day: 2026-12-01
+- Reported allowance: One year of Build.
+- Reported offer type: No free offer reported
+- Registration: Required; credit card: Unknown.
+- Last verified: 2026-12-30.
+- Eligibility: Annual + Insider. Partner restrictions and remaining codes vary.
+- Overage: Deadline passed.
+- Notes: The listing still shows a 30 November 2026 redemption deadline.
+- Official sources: [Source 1](https://www.lennysproductpass.com/), [Source 2](https://www.lennysproductpass.com/terms)

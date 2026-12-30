@@ -7,7 +7,7 @@ date: 2026-12-30
 
 # Revolut benefits
 
-[Home](../README.md) · [All products](../CATALOG.md#providers) · [Review queue](../CATALOG.md#pending-review)
+[Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
 **4 current offers** · Check eligibility and renewal terms before signing up.
 

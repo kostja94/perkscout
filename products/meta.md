@@ -1,13 +1,13 @@
 ---
-title: Meta benefits
+title: Meta Muse benefits
 description: Current offers and redemption guides.
 type: index
 date: 2026-12-30
 ---
 
-# Meta benefits
+# <img src="logos/meta.svg" width="32" height="32" alt=""> Meta Muse benefits
 
-[Home](../README.md) · [All products](../CATALOG.md#providers) · [Review queue](../CATALOG.md#pending-review)
+[Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
 **2 current offers** · Check eligibility and renewal terms before signing up.
 
