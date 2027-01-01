@@ -11,7 +11,7 @@ date: 2026-12-30
 
 Find ongoing access and recurring allowances. Check limits before automating.
 
-**61 current** · Select a product for limits, billing and verification dates.
+**60 current** · Select a product for limits, billing and verification dates.
 
 | Product | What you get | Who qualifies |
 | --- | --- | --- |
@@ -37,7 +37,6 @@ Find ongoing access and recurring allowances. Check limits before automating.
 | **[Exa](../CATALOG.md#exa)**<br>[Official terms](https://exa.ai/pricing) | $10/month plus a one-time $10 onboarding bonus. | Not confirmed; consult provider signup and regional terms. |
 | **[Firecrawl](../CATALOG.md#firecrawl)**<br>[Official terms](https://www.firecrawl.dev/pricing) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Not confirmed; consult provider signup and regional terms. |
 | **[Gemini Flash free-tier grounding](../CATALOG.md#gemini-grounding-free)**<br>[Official terms](https://ai.google.dev/gemini-api/docs/pricing) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Eligible free-tier project, supported Flash/Flash-Lite model and region. Not available for Pro on the free tier; verify current model availability. |
-| **[Google Custom Search JSON API](../CATALOG.md#google-cse)**<br>[Official terms](https://developers.google.com/custom-search/v1/overview) | 100 queries/day for existing customers only, until shutdown on 2027-01-01.<br>**Through 31 Dec 2026** | Existing Custom Search JSON API customers only; requires a configured engine and API key. |
 | **[Google Flow daily allowance](../CATALOG.md#flow-daily)**<br>[Official terms](https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0) | 50 Flow credits per day, including for subscribers. | Available in supported markets without a paid plan.<br>[Claim guide](google.md#guide-flow-daily) |
 | **[Google Gemini API](../CATALOG.md#gemini)**<br>[Official terms](https://ai.google.dev/gemini-api/docs/pricing) | Selected models have free input and output with model-specific minute and daily limits. Check the active project in AI Studio. | Create a project API key in Google AI Studio in a supported region. Age and model restrictions apply. |
 | **[GroqCloud Free](../CATALOG.md#groqcloud)**<br>[Official terms](https://console.groq.com/keys) | Organization-wide, model-specific limits across minute and daily windows. See the console for the current request and token limits. | Generate a GroqCloud API key on the Free plan. |

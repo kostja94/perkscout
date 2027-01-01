@@ -16,7 +16,7 @@ Mainland Chinese providers. Account and market restrictions vary by offer.
 > In Alipay 10.2.6 or later search AI福利社, then check 写代码. Mainland China only, with a verified Alipay account and linked mobile number. Hong Kong, Macao, Taiwan and foreign identities or phone numbers are excluded.
 > [General rules](https://render.alipay.com/p/yuyan/180022670000250968/index.html) · The general campaign runs from 2026-12-14 00:00:00 to 2027-02-28 23:59:59 Beijing time. Individual cards follow their own rules and may close earlier. Check each offer in the app. This trial is separate from the standard new-user plan.
 
-**11 current** · Select a product for limits, billing and verification dates.
+**10 current** · Select a product for limits, billing and verification dates.
 
 | Product | What you get | Who qualifies |
 | --- | --- | --- |
@@ -28,7 +28,6 @@ Mainland Chinese providers. Account and market restrictions vary by offer.
 | **[Kimi API first top-up voucher](../CATALOG.md#kimi-trial)**<br>[Official terms](https://www.kimi.com/en/help/kimi-api/api-free-trial) | CNY 15 after first top-up, valid for three months from issue. | On the China platform, complete identity verification, make the first top-up (minimum CNY 10) and claim the voucher in the account console. |
 | **[ModelScope API Inference](../CATALOG.md#modelscope-inference)**<br>[Official terms](https://modelscope.cn/my/myaccesstoken) | Up to 2,000 calls per day across supported models, with lower per-model limits. | Create a ModelScope access token and select a model supporting API Inference. |
 | **[SiliconFlow Free inference models (China)](../CATALOG.md#siliconflow-free)**<br>[Official terms](https://cloud.siliconflow.cn/account/ak) | Zero-priced models carry account and model rate limits. No fixed end date published. | Complete real-name verification on the China platform, generate an API key and select a free model. |
-| **[Tencent Cloud TokenHub new-user trial](../CATALOG.md#tencent-tokenhub)**<br>[Official terms](https://cloud.tencent.com/document/product/1823/130053) | Mainland campaign through December 31, 2026. The Chinese guide lists 1 million tokens per language model, valid for one year from claim.<br>**Through 31 Dec 2026** | Once per account per model. Check the shared main-account balance before assuming quotas add up. |
 | **[Volcengine Ark free inference](../CATALOG.md#volcengine-ark)**<br>[Official terms](https://console.volcengine.com/ark/region%3Acn-beijing/docs/free-inference-quota) | Model-specific trial quotas for online token inference. Check the console for grant size and expiry. | Open Ark in the Beijing console, check the eligible model and enable free-quota-only mode for the relevant inference service. |
 | **[Zhipu GLM-4.7-Flash](../CATALOG.md#glm-flash)**<br>[Official terms](https://www.zhipuai.cn/zh/news/148) | GLM-4.7-Flash text inference has zero token cost, subject to account limits. No fixed end date published. | Create a BigModel China API key and specify glm-4.7-flash. |
 

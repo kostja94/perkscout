@@ -2,23 +2,23 @@
 
 Find a benefit you qualify for, see what it costs and claim it from the provider.
 
-[Browse perks](#browse-perks) **·** [Student deals](products/students.md) (7) · [Startup credits](products/startups.md) (10) · [Open source](products/oss.md) (5) · [China Zone](products/china.md) (11) **·** [All products](products/index.md)
+[Browse perks](#browse-perks) **·** [Student deals](products/students.md) (7) · [Startup credits](products/startups.md) (10) · [Open source](products/oss.md) (5) · [China Zone](products/china.md) (10) **·** [All products](products/index.md)
 
 ## Browse perks
 
 | I want to… | Collections |
 | --- | --- |
 | Get credits | [Sign-up bonuses](products/signup.md) (15) · [Bonus campaigns](products/campaigns.md) (6) · [Top-up bonuses](products/top-ups.md) (1) |
-| Try a product | [Free tiers](products/free-tiers.md) (61) · [Trials & starter credits](products/trials.md) (20) |
-| Save on a purchase | [Discounts & promo codes](products/discounts.md) (6) · [Limited-time offers](products/limited.md) (9) |
+| Try a product | [Free tiers](products/free-tiers.md) (60) · [Trials & starter credits](products/trials.md) (20) |
+| Save on a purchase | [Discounts & promo codes](products/discounts.md) (6) · [Limited-time offers](products/limited.md) (8) |
 | Use an invitation or a membership | [Invites & referrals](products/invites.md) (6) · [Membership perks](products/membership.md) (67) |
 | Use my school affiliation | [Student deals](products/students.md) (7) · [Educators](products/educators.md) (2) · [Research](products/research.md) (1) |
 | Apply for project funding | [Startup credits](products/startups.md) (10) · [Open source](products/oss.md) (5) |
 | Check other eligibility | [Nonprofits](products/nonprofits.md) (2) · [Teams & businesses](products/teams.md) (3) · [Community programs](products/community.md) (5) |
-| Reduce signup requirements | [No extra card](products/no-card.md) (43) · [No registration](products/no-signup.md) (4) |
-| Browse mainland Chinese providers | [China Zone](products/china.md) (11) |
+| Reduce signup requirements | [No extra card](products/no-card.md) (42) · [No registration](products/no-signup.md) (4) |
+| Browse mainland Chinese providers | [China Zone](products/china.md) (10) |
 
-Global index · Current offers: **190** · Providers: **97**
+Global index · Current offers: **189** · Providers: **97**
 
 Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions, unclassified providers and past offers.
 
@@ -34,14 +34,13 @@ Collections overlap. The [full catalog](CATALOG.md#browse) includes all regions,
 
 ## Ending soon
 
-- **31 Dec 2026** · [Google Custom Search JSON API](CATALOG.md#google-cse)
 - **03 Jan 2027** · [Claude holiday usage boost](CATALOG.md#claude-holiday-2026) (paid subscription required)
 - **09 Jan 2027** · [Google AI Ultra third-party coding agent pilot](CATALOG.md#google-ai-ultra-agent-pilot) (paid subscription required)
 
 ## Browse by product
 
 <table>
-<tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>16 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>18 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
+<tr><td align="center" width="25%"><a href="products/openai.md"><img src="products/logos/openai.svg" width="44" height="44" alt=""><br><strong>OpenAI</strong></a><br><sub>16 offers</sub></td><td align="center" width="25%"><a href="products/claude.md"><img src="products/logos/claude-ai.svg" width="44" height="44" alt=""><br><strong>Claude</strong></a><br><sub>7 offers</sub></td><td align="center" width="25%"><a href="products/google.md"><img src="products/logos/google.svg" width="44" height="44" alt=""><br><strong>Google</strong></a><br><sub>17 offers</sub></td><td align="center" width="25%"><a href="products/github.md"><img src="products/logos/github.svg" width="44" height="44" alt=""><br><strong>GitHub</strong></a><br><sub>7 offers</sub></td></tr>
 <tr><td align="center" width="25%"><a href="products/cursor.md"><img src="products/logos/cursor.svg" width="44" height="44" alt=""><br><strong>Cursor</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/perplexity.md"><img src="products/logos/perplexity.svg" width="44" height="44" alt=""><br><strong>Perplexity</strong></a><br><sub>5 offers</sub></td><td align="center" width="25%"><a href="products/meta.md"><img src="products/logos/meta.svg" width="44" height="44" alt=""><br><strong>Meta Muse</strong></a><br><sub>2 offers</sub></td><td align="center" width="25%"><a href="products/openrouter.md"><img src="products/logos/openrouter.svg" width="44" height="44" alt=""><br><strong>OpenRouter</strong></a><br><sub>2 offers</sub></td></tr>
 </table>
 
@@ -234,7 +233,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="google-ai-ultra-5x"></a>[Google AI Ultra 5x developer credits](CATALOG.md#google-ai-ultra-5x) (paid subscription required)
 - <a id="google-ai-ultra-agent-pilot"></a>[Google AI Ultra third-party coding agent pilot](CATALOG.md#google-ai-ultra-agent-pilot) (paid subscription required)
 - <a id="google-cloud-welcome"></a>[Google Cloud welcome credit](CATALOG.md#google-cloud-welcome)
-- <a id="google-cse"></a>[Google Custom Search JSON API](CATALOG.md#google-cse)
+- <a id="google-cse"></a>[Google Custom Search JSON API](CATALOG.md#google-cse) (pending review)
 - <a id="flow-daily"></a>[Google Flow daily allowance](CATALOG.md#flow-daily)
 - <a id="gemini"></a>[Google Gemini API](CATALOG.md#gemini)
 - <a id="google-for-startups-cloud"></a>[Google for Startups Cloud Program credits](CATALOG.md#google-for-startups-cloud)
@@ -348,7 +347,7 @@ python scripts/build.py --query --brand OpenAI
 - <a id="supabase-free"></a>[Supabase Free plan](CATALOG.md#supabase-free)
 - <a id="lenny-supercut"></a>[Supercut · Pro](CATALOG.md#lenny-supercut) (paid subscription required)
 - <a id="tavily"></a>[Tavily](CATALOG.md#tavily)
-- <a id="tencent-tokenhub"></a>[Tencent Cloud TokenHub new-user trial](CATALOG.md#tencent-tokenhub)
+- <a id="tencent-tokenhub"></a>[Tencent Cloud TokenHub new-user trial](CATALOG.md#tencent-tokenhub) (pending review)
 - <a id="tencent-search"></a>[Tencent Yuanbao Search / WSA](CATALOG.md#tencent-search) (no confirmed free offer)
 - <a id="lenny-textexpander"></a>[TextExpander · Pro](CATALOG.md#lenny-textexpander) (paid subscription required)
 - <a id="tinyfetch"></a>[TinyFish TinyFetch](CATALOG.md#tinyfetch)

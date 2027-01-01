@@ -11,7 +11,7 @@ date: 2026-12-30
 
 No additional card is required for this offer. A paid membership may still be needed.
 
-**43 current** · Select a product for limits, billing and verification dates.
+**42 current** · Select a product for limits, billing and verification dates.
 
 | Product | What you get | Who qualifies |
 | --- | --- | --- |
@@ -33,7 +33,6 @@ No additional card is required for this offer. A paid membership may still be ne
 | **[Firecrawl](../CATALOG.md#firecrawl)**<br>[Official terms](https://www.firecrawl.dev/pricing) | 1,000 credits/month: up to 500 searches or 1,000 scraped pages. | Not confirmed; consult provider signup and regional terms. |
 | **[Gemini Flash free-tier grounding](../CATALOG.md#gemini-grounding-free)**<br>[Official terms](https://ai.google.dev/gemini-api/docs/pricing) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Eligible free-tier project, supported Flash/Flash-Lite model and region. Not available for Pro on the free tier; verify current model availability. |
 | **[Google AI Ultra third-party coding agent pilot](../CATALOG.md#google-ai-ultra-agent-pilot)**<br>[Official terms](https://aistudio.google.com/docs/google-ai-plan-in-other-apps) | One monthly Gemini quota shared across seven coding tools and their supported models through January 9, 2027. Independent of Antigravity, Gemini app and AI Studio limits.<br>**Through 09 Jan 2027** | **Paid plan** · In a supported client, select Google AI Ultra plan and sign in with the personal Gmail account of the individual Ultra subscriber or paying family manager. Shared family members, Pro, Plus and Workspace accounts are ineligible. |
-| **[Google Custom Search JSON API](../CATALOG.md#google-cse)**<br>[Official terms](https://developers.google.com/custom-search/v1/overview) | 100 queries/day for existing customers only, until shutdown on 2027-01-01.<br>**Through 31 Dec 2026** | Existing Custom Search JSON API customers only; requires a configured engine and API key. |
 | **[Google Gemini API](../CATALOG.md#gemini)**<br>[Official terms](https://ai.google.dev/gemini-api/docs/pricing) | Selected models have free input and output with model-specific minute and daily limits. Check the active project in AI Studio. | Create a project API key in Google AI Studio in a supported region. Age and model restrictions apply. |
 | **[Keenable keyless access](../CATALOG.md#keenable-keyless)**<br>[Official terms](https://docs.keenable.ai/) | Search and Fetch share 1,000 requests per hour per IP. Each endpoint also allows 10 requests per second per IP. | No API key or account; capacity shared by callers on the same public IP. |
 | **[Keenable Search API](../CATALOG.md#keenable)**<br>[Official terms](https://keenable.ai/pricing) | 100,000 requests/month per organization; search and fetch each consume one credit. | Create an organization and API key; no card needed for the free allowance. |

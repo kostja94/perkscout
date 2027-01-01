@@ -9,7 +9,7 @@ date: 2026-12-30
 
 [Home](../README.md) · [All products](index.md) · [Review queue](../CATALOG.md#pending-review)
 
-**18 current offers** · Check eligibility and renewal terms before signing up.
+**17 current offers** · Check eligibility and renewal terms before signing up.
 
 For Google One, check your Google AI tier first. Search for Gemini Notebook (NotebookLM) and Google Flow below.
 
@@ -34,7 +34,6 @@ For Google One, check your Google AI tier first. Search for Gemini Notebook (Not
 | [Google Gemini API](../CATALOG.md#gemini) | Selected models have free input and output with model-specific minute and daily limits. Check the active project in AI Studio. | Create a project API key in Google AI Studio in a supported region. Age and model restrictions apply. |
 | [Google AI Pro monthly developer credits](../CATALOG.md#google-ai-pro-cloud-credit) | Google AI Pro subscription required. USD 10 in Google Cloud credits per month, each grant valid for one year. | Link an active Google AI Pro subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method. |
 | [YouTube Data API v3](../CATALOG.md#youtube) | Default project quota per day: 100 search.list calls, 100 videos.insert calls and 10,000 units combined for other endpoints. | Enable YouTube Data API v3 in a Google Cloud project. Use an API key for public data or OAuth when user authorization is required. |
-| [Google Custom Search JSON API](../CATALOG.md#google-cse) | 100 queries/day for existing customers only, until shutdown on 2027-01-01. | Existing Custom Search JSON API customers only; requires a configured engine and API key. |
 | [Gemini Google Search grounding](../CATALOG.md#gemini-grounding) | Gemini 3+ paid tier: first 5,000 search requests/month shared across models; search fee only. | Eligible Gemini paid-tier project and supported model; billing required. |
 | [Gemini Flash free-tier grounding](../CATALOG.md#gemini-grounding-free) | Google Search: 500 requests/day shared by eligible Flash and Flash-Lite models on the free tier. | Eligible free-tier project, supported Flash/Flash-Lite model and region. Not available for Pro on the free tier; verify current model availability. |
 | [Google AI Ultra 5x developer credits](../CATALOG.md#google-ai-ultra-5x) | Paid Ultra 5x subscription required. USD 40 in Google Cloud credits each month, valid for one year per grant. | Link an active Google AI Ultra 5x subscription to your Google Developer Profile. Family sharing excludes this benefit. Claim it in My Benefits and apply it to one Cloud Billing account. Automatic application requires a valid payment method. |
